@@ -1,0 +1,12 @@
+{
+  "schema": "char2theta-review-target/v1",
+  "files": {
+    "Char2Theta/Section1/DyadicWeil.lean": "b814e66a37b60355cb16af6583a3410ffb82441d64545d6eac21ae2472f9ff79",
+    "README.md": "0f1e344cf9938e96dc935a7f055abdc00cabb148590868a14923aebb90690b02",
+    "harness/tasks.json": "5ae4435265933bcc6dc095e13c6b7d861c317365df9bf738b93bf7bdb70d62a8",
+    "harness/tasks/weil-square-defect.json": "f8606dbfb323368c37f62280adffaf81f90c6ecc3c2101192f48ad92f262def1",
+    "docs/tasks/weil-square-defect/PLAN.md": "36c7688c91669298ee08780f7a03e42f8238636a137e6c354751b1dcf1b9b49f",
+    "docs/tasks/weil-square-defect/STATUS.md": "0a6ab9f0bd40fc3d12f9220be158807bb9ad80b24a7ec76fb636cd43186f97de",
+    "docs/tasks/weil-square-defect/VERIFICATION.json": "08498221a5c910bc1301be06a93521067758412f99f22232685298c2a4a3842c"
+  }
+}

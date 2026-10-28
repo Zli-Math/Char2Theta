@@ -1,0 +1,61 @@
+{
+  "schema": "char2theta-schwartz-intertwiner-verification/v1",
+  "date": "2026-10-28",
+  "mathematical_scope": "Actual intertwiner Schwartz action and integral-preimage lattice representation; section 1.3 remains incomplete.",
+  "candidate": {
+    "status": "VERIFIED",
+    "result": "/private/tmp/char2theta-schwartz-20261028/trusted-v4/runs/20261028-121552-14fc1108/result.json",
+    "modules": 8,
+    "targets": 15,
+    "audited_declarations": 1708,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "persistent_result": "/Users/zheli/科研/AI4MATH/review/char2theta_schwartz_intertwiner_20261028/candidate-trusted-v4/runs/20261028-121552-14fc1108/result.json"
+  },
+  "installed": {
+    "status": "VERIFIED",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_schwartz_intertwiner_20261028/trusted-final/runs/20261028-124052-e980e661/result.json",
+    "modules": 8,
+    "targets": 15,
+    "audited_declarations": 1708,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "baseline_comparison": "/Users/zheli/科研/AI4MATH/review/char2theta_schwartz_intertwiner_20261028/baseline-comparison.json",
+    "all_lean_source_files_identical_to_reviewed_candidate": true,
+    "unrelated_original_files_preserved": true
+  },
+  "lsp": {
+    "log": "/private/tmp/char2theta-schwartz-20261028/lsp-session.jsonl",
+    "final_diagnostics": "no errors; one unused-section-variable warning",
+    "shutdown": "exit 0 observed, with the documented upstream asyncio cleanup warning",
+    "persistent_log": "/Users/zheli/科研/AI4MATH/review/char2theta_schwartz_intertwiner_20261028/lsp-session.jsonl"
+  },
+  "warnings": [
+    "heisenbergSymplecticAction_lattice retains the section finite-dimensional assumption, although the proof does not use it."
+  ],
+  "independent_review": {
+    "status": "passed_for_added_scope",
+    "full_section_1_3": "incomplete",
+    "report": "/Users/zheli/科研/AI4MATH/Char2Theta/docs/tasks/schwartz-intertwiner/REVIEW.md",
+    "sha256": "867ab07a815a8ee3d789877453ccbe74ef18920db6eadaf0aab75fd823dfbf27",
+    "reviewer": "isolated agent uninvolved in drafting",
+    "actual_root_rechecked": true,
+    "new_declarations_checked": 25,
+    "independent_usage_checks": 4,
+    "unresolved_findings": [
+      "P1: full section 1.3 remains incomplete",
+      "P3: optional removal of unused finite-dimensional section assumption"
+    ],
+    "persistent_evidence": "/Users/zheli/科研/AI4MATH/review/char2theta_schwartz_intertwiner_20261028/reviewer"
+  },
+  "git_actions": {
+    "commit": false,
+    "push": false
+  }
+}

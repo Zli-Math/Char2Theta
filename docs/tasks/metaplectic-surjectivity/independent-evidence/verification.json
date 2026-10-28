@@ -1,0 +1,22 @@
+{
+  "independent_project": "/private/tmp/char2theta-independent-review-20261021/project",
+  "initial_project_build_copied": false,
+  "cold_build_exit_code": 0,
+  "cold_build_unified_exec_session": 73011,
+  "pinned_packages_reused": "/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages",
+  "frozen_source_files_verified": 216,
+  "trusted_baseline_sha256": "6bdf7e0a1d0a1e83bb6054f68b136491e45e1df1fa2be3ce7eafe20a6227b2fc",
+  "root_rebind_only": true,
+  "delivery_state_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "delivery_state_root_rebind_only": true,
+  "delivery_trusted_and_source_files_identical": 219,
+  "types_and_axioms_exit_code": 0,
+  "supplemental_checks_exit_code": 0,
+  "independent_checks_exit_code": 0,
+  "full_checker_exit_code": 0,
+  "full_checker_status": "VERIFIED",
+  "target_count": 29,
+  "audit_declaration_count": 1528,
+  "original_math_declarations_byte_preserved": true,
+  "discarded_logs": "Early candidate-directory build and its shared build.log were not used as independent evidence; cold-build compiler traces and separate frozen checker run establish independent build provenance."
+}

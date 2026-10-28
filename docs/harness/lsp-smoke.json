@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "tools": 22,
+  "checked": [
+    "initialize",
+    "list_tools",
+    "valid_diagnostics",
+    "goal_state",
+    "invalid_proof_diagnostics"
+  ],
+  "goal": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"line_context\": \"  rfl\",\n  \"goals\": null,\n  \"goals_before\": [\n    \"⊢ 1 + 1 = 2\"\n  ],\n  \"goals_after\": [],\n  \"status\": null\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "line_context": "  rfl",
+      "goals": null,
+      "goals_before": [
+        "⊢ 1 + 1 = 2"
+      ],
+      "goals_after": [],
+      "status": null
+    },
+    "is_error": false,
+    "result_type": "complete"
+  },
+  "valid_diagnostics": {
+    "partial": false,
+    "still_elaborating_lines": null,
+    "success": true,
+    "timed_out": false,
+    "items": [],
+    "failed_dependencies": []
+  },
+  "invalid_diagnostics": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"partial\": false,\n  \"still_elaborating_lines\": null,\n  \"success\": false,\n  \"timed_out\": false,\n  \"items\": [\n    {\n      \"severity\": \"error\",\n      \"message\": \"Tactic `rfl` failed: The left-hand side\\n  1\\nis not definitionally equal to the right-hand side\\n  2\\n\\n⊢ 1 = 2\",\n      \"line\": 3,\n      \"column\": 3,\n      \"lean_tags\": null,\n      \"category\": \"diagnostic\",\n      \"hint\": null\n    }\n  ],\n  \"failed_dependencies\": []\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structured_content": {
+      "result": {
+        "partial": false,
+        "still_elaborating_lines": null,
+        "success": false,
+        "timed_out": false,
+        "items": [
+          {
+            "severity": "error",
+            "message": "Tactic `rfl` failed: The left-hand side\n  1\nis not definitionally equal to the right-hand side\n  2\n\n⊢ 1 = 2",
+            "line": 3,
+            "column": 3,
+            "lean_tags": null,
+            "category": "diagnostic",
+            "hint": null
+          }
+        ],
+        "failed_dependencies": []
+      }
+    },
+    "is_error": false,
+    "result_type": "complete"
+  }
+}

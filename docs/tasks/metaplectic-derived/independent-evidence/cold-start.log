@@ -1,0 +1,18 @@
+REJECTED: /private/tmp/char2theta-metaplectic-20261021/review-trusted/runs/20261021-133324-6a1ebeeb
+REJECTED: inspect-commands: exit 1
+harness inspector: unknown module prefix 'Char2Theta'
+
+No directory 'Char2Theta' or file 'Char2Theta.olean' in the search path entries:
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/Cli/.lake/build/lib/lean
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/batteries/.lake/build/lib/lean
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/Qq/.lake/build/lib/lean
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/aesop/.lake/build/lib/lean
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/proofwidgets/.lake/build/lib/lean
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/importGraph/.lake/build/lib/lean
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/plausible/.lake/build/lib/lean
+/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/mathlib/.lake/build/lib/lean
+/private/tmp/char2theta-metaplectic-20261021/review-independent/.lake/build/lib/lean
+/Users/zheli/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean
+/Users/zheli/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean
+

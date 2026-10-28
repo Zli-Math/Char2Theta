@@ -1,0 +1,108 @@
+{
+  "schema": "char2theta-run/v1",
+  "status": "VERIFIED",
+  "root": "/private/tmp/char2theta-metaplectic-20261021/candidate",
+  "state": "/private/tmp/char2theta-metaplectic-20261021/trusted-v1",
+  "events": [
+    {
+      "stage": "inspect-commands",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-metaplectic-20261021/trusted-v1/Inspect.lean",
+        "commands",
+        "Char2Theta/Section1/DyadicWeil.lean"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "inspect-imports",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-metaplectic-20261021/trusted-v1/Inspect.lean",
+        "imports",
+        "Char2Theta.lean",
+        "Char2Theta/Section1/Clifford.lean",
+        "Char2Theta/Section1/DyadicArithmetic.lean",
+        "Char2Theta/Section1/DyadicCharacter.lean",
+        "Char2Theta/Section1/DyadicFourier.lean",
+        "Char2Theta/Section1/DyadicLatticeModel.lean",
+        "Char2Theta/Section1/DyadicWeil.lean",
+        "Char2Theta/Section1/FiniteBasics.lean"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "inspect-environment",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-metaplectic-20261021/trusted-v1/Inspect.lean",
+        "environment",
+        "Char2Theta",
+        "Char2Theta",
+        "Char2Theta.Dyadic.localIntertwinerGroup",
+        "Char2Theta.Dyadic.LocalIntertwiner",
+        "Char2Theta.Dyadic.localIntertwinerProjection",
+        "Char2Theta.Dyadic.localIntertwinerOperator",
+        "Char2Theta.Dyadic.localIntertwiner_covariance",
+        "Char2Theta.Dyadic.localIntertwinerFourier",
+        "Char2Theta.Dyadic.localIntertwinerLinearChange",
+        "Char2Theta.Dyadic.localIntertwinerUpper",
+        "Char2Theta.Dyadic.localIntertwinerUpper_zero",
+        "Char2Theta.Dyadic.localIntertwinerUpper_add",
+        "Char2Theta.Dyadic.localIntertwinerUpper_neg",
+        "Char2Theta.Dyadic.localIntertwinerLower",
+        "Char2Theta.Dyadic.localIntertwinerLower_add",
+        "Char2Theta.Dyadic.localIntertwinerScalar",
+        "Char2Theta.Dyadic.localIntertwinerScalar_projection",
+        "Char2Theta.Dyadic.localIntertwinerScalar_injective",
+        "Char2Theta.Dyadic.localIntertwinerScalar_central",
+        "Char2Theta.Dyadic.localIntertwinerDerived",
+        "Char2Theta.Dyadic.derivedIntertwinerProjection",
+        "Char2Theta.Dyadic.derivedIntertwinerOperator",
+        "Char2Theta.Dyadic.localIntertwinerLinearChange_smul_upper",
+        "Char2Theta.Dyadic.localIntertwinerUpper_mem_derived",
+        "Char2Theta.Dyadic.localIntertwinerLower_mem_derived",
+        "Char2Theta.Dyadic.derivedIntertwinerUpper",
+        "Char2Theta.Dyadic.derivedIntertwinerUpper_apply_test",
+        "Char2Theta.Dyadic.derivedIntertwinerWeyl",
+        "Char2Theta.Dyadic.derivedIntertwinerWeyl_projection",
+        "Char2Theta.Dyadic.derivedIntertwinerWeyl_operator",
+        "Char2Theta.Dyadic.derivedIntertwinerWeyl_apply_test"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "audit",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "/private/tmp/char2theta-metaplectic-20261021/trusted-v1/Audit.lean"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    }
+  ],
+  "error": null
+}

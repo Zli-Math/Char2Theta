@@ -1,0 +1,114 @@
+{
+  "date": "2026-10-20",
+  "integration_tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "exit_code": 0,
+    "cases": 21,
+    "log": "tests.log",
+    "regressions": [
+      "source directory symlink rejected by full check",
+      "vendor directory symlink rejected by full check",
+      "timeout command and incomplete status recorded",
+      "real helper preserves frozen vendor inventory"
+    ]
+  },
+  "project_check": {
+    "schema": "char2theta-run/v1",
+    "status": "VERIFIED",
+    "root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_harness_implementation_20261020/trusted-v6",
+    "events": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_harness_implementation_20261020/trusted-v6/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_harness_implementation_20261020/trusted-v6/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.equation_1_1",
+          "Char2Theta.Dyadic.pairing",
+          "Char2Theta.Dyadic.localFourierOperator_sq",
+          "Char2Theta.Dyadic.localSchrodingerRepresentation",
+          "Char2Theta.Dyadic.localSchrodingerL2_stronglyContinuous"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_harness_implementation_20261020/trusted-v6/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ],
+    "error": null
+  },
+  "lsp": {
+    "version": "0.31.0",
+    "exit_code": 0,
+    "result": "lsp-smoke.json",
+    "log": "lsp-smoke.log"
+  },
+  "parser_check": "parser-smoke.json",
+  "skill_validator": {
+    "exit_code": 0,
+    "observed_stdout": "Skill is valid!"
+  },
+  "original_files_changed": [
+    ".gitignore",
+    "scripts/check.sh"
+  ],
+  "preserved": [
+    "Lean mathematical sources",
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean"
+  ],
+  "limits": [
+    "Existing dependency caches used; Mathlib was not rebuilt from an empty cache.",
+    "The current parent-directory chat does not hot-load the nested project MCP/skill. Use Char2Theta or scripts/codex-proof.py in a new session.",
+    "Upstream stdio shutdown may emit asyncio transport cleanup warnings.",
+    "Trusted state custody is external to candidate source; same-account hostile-code sandboxing is not provided."
+  ],
+  "project_check_record": "/Users/zheli/科研/AI4MATH/review/char2theta_harness_implementation_20261020/trusted-v6/runs/20261020-193647-2f16dd50/result.json"
+}

@@ -1,0 +1,11 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "docs/tasks/metaplectic-surjectivity/Checks.lean"
+  ],
+  "exit_code": 0,
+  "source_sha256": "4eae6ef2a0802a70a16d5d1fbde3ff0a2531d37d5251f80eb13de3bf7d20f819",
+  "checks_sha256": "c74fab057f6d376468c586e2c2047cd132b5bde6143415f27db58db54a77d305"
+}

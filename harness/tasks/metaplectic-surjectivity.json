@@ -1,0 +1,250 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "metaplectic-surjectivity-20261021",
+  "description": "§1.3 full surjectivity of the actual derived intertwiner projection, faithful unitary action, and exact kernel/commutant reduction. The two-element kernel theorem is not assumed or claimed.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.exists_symmetric_pivot",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_exists_symmetric_pivot",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_diagonal_mul",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_diagonal_mem_of_isSymm",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.transvection_mul_swap_isSymm",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_diagonal_mem",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_mem_of_upper_left_isUnit",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_mem_of_upper_lower",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.quadraticPolarMap_matrix",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticQuadraticShear_matrix",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticWeyl_matrix",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerLower_projection_matrix",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerProjection_surjective",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerProjection_surjective",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.conductor_four_ne_one",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.character_pairing_separates",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localSchrodingerL2Unitary_center_eq_one_iff",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localSchrodingerL2Unitary_eq_one_iff",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localSchrodingerL2Unitary_label_eq_of_eq",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerOperator_injective",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localSchrodingerCommutant",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerProjection_eq_one_iff",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerKernelEquivCommutant",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerKernelOperator",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerKernelOperator_injective",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerKernelOperator_range",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerOperator_injective",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv_mk",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "exists_symmetric_pivot"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplectic_exists_symmetric_pivot"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplectic_diagonal_mul"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplectic_diagonal_mem_of_isSymm"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "transvection_mul_swap_isSymm"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplectic_diagonal_mem"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplectic_mem_of_upper_left_isUnit"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplectic_mem_of_upper_lower"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "quadraticPolarMap_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplecticQuadraticShear_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplecticWeyl_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerLower_projection_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "derivedIntertwinerProjection_surjective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerProjection_surjective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "conductor_four_ne_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "character_pairing_separates"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localSchrodingerL2Unitary_center_eq_one_iff"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localSchrodingerL2Unitary_eq_one_iff"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localSchrodingerL2Unitary_label_eq_of_eq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerOperator_injective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerProjection_eq_one_iff"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "derivedIntertwinerKernelOperator_injective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "derivedIntertwinerKernelOperator_range"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "derivedIntertwinerOperator_injective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "derivedIntertwinerQuotientEquiv_mk"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/metaplectic-surjectivity.json",
+    "docs/tasks/metaplectic-surjectivity/PLAN.md"
+  ]
+}

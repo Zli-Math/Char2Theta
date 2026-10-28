@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-22",
+  "new_lean_theorems": 0,
+  "math_objective_completed": false,
+  "files": {
+    "STATUS.md": "99af2367c1662410b23c8588be72caf5166bf1acd724ac741b03921ec1f04c49",
+    "UNCHANGED.json": "5b780965c4f2965057e866ef904a4a4b4ee50f10982ed5ebbbe7b5c865cfef6e",
+    "REVIEW.md": "1cf71d100d49975ebdc69fbff97ee9b826236c8f4e8d6b8cae569d131475fd1e"
+  },
+  "original_source_sha256": "ae5bd240ec84f277832ddc6ded4bde03ae019e7833c1711ed0e87e4a8c388835",
+  "head": "ce6f2d755f7cf215d2549eae88d4fa5e5203cd9c",
+  "active_baseline_unchanged": "/Users/zheli/科研/AI4MATH/review/char2theta_metaplectic_commutant_20261021/trusted-v4"
+}

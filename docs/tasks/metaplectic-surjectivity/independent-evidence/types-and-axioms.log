@@ -1,0 +1,198 @@
+@Char2Theta.Dyadic.exists_symmetric_pivot : ∀ {F : Type u_1} [inst : Field F] {n : ℕ} {A C : Matrix (Fin n) (Fin n) F},
+  (∀ (x : Fin n → F), A • x = 0 → C • x = 0 → x = 0) →
+    A.transpose * C = C.transpose * A → ∃ X, X.IsSymm ∧ IsUnit (A + X * C)
+'Char2Theta.Dyadic.exists_symmetric_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Char2Theta.Dyadic.symplectic_exists_symmetric_pivot : ∀ {F : Type u_1} [inst : Field F] {n : ℕ}
+  (g : ↥(Char2Theta.Dyadic.K F n)), ∃ X, X.IsSymm ∧ IsUnit ((↑g).toBlocks₁₁ + X * (↑g).toBlocks₂₁)
+'Char2Theta.Dyadic.symplectic_exists_symmetric_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Char2Theta.Dyadic.symplectic_diagonal_mul : ∀ {F : Type u_1} [inst : Field F] {n : ℕ} (A B : Matrix (Fin n) (Fin n) F),
+  Matrix.fromBlocks (A * B) 0 0 (A * B)⁻¹.transpose =
+    Matrix.fromBlocks A 0 0 A⁻¹.transpose * Matrix.fromBlocks B 0 0 B⁻¹.transpose
+'Char2Theta.Dyadic.symplectic_diagonal_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Char2Theta.Dyadic.symplectic_diagonal_mem_of_isSymm : ∀ {F : Type u_1} [inst : Field F] {n : ℕ}
+  (H : Submonoid (Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) F)),
+  (∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → Matrix.fromBlocks 1 S 0 1 ∈ H) →
+    (∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → Matrix.fromBlocks 1 0 S 1 ∈ H) →
+      ∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → IsUnit S → Matrix.fromBlocks S 0 0 S⁻¹.transpose ∈ H
+'Char2Theta.Dyadic.symplectic_diagonal_mem_of_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Char2Theta.Dyadic.transvection_mul_swap_isSymm : ∀ {F : Type u_1} [inst : Field F] {n : ℕ}
+  (t : Matrix.TransvectionStruct (Fin n) F), (t.toMatrix * Equiv.Perm.permMatrix F (Equiv.swap t.i t.j)).IsSymm
+'Char2Theta.Dyadic.transvection_mul_swap_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Char2Theta.Dyadic.symplectic_diagonal_mem : ∀ {F : Type u_1} [inst : Field F] {n : ℕ}
+  (H : Submonoid (Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) F)),
+  (∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → Matrix.fromBlocks 1 S 0 1 ∈ H) →
+    (∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → Matrix.fromBlocks 1 0 S 1 ∈ H) →
+      ∀ (A : Matrix (Fin n) (Fin n) F), IsUnit A → Matrix.fromBlocks A 0 0 A⁻¹.transpose ∈ H
+'Char2Theta.Dyadic.symplectic_diagonal_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Char2Theta.Dyadic.symplectic_mem_of_upper_left_isUnit : ∀ {F : Type u_1} [inst : Field F] {n : ℕ}
+  (H : Submonoid (Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) F)),
+  (∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → Matrix.fromBlocks 1 S 0 1 ∈ H) →
+    (∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → Matrix.fromBlocks 1 0 S 1 ∈ H) →
+      ∀ (A B C D : Matrix (Fin n) (Fin n) F),
+        Matrix.fromBlocks A B C D ∈ Char2Theta.Dyadic.K F n → IsUnit A → Matrix.fromBlocks A B C D ∈ H
+'Char2Theta.Dyadic.symplectic_mem_of_upper_left_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Char2Theta.Dyadic.symplectic_mem_of_upper_lower : ∀ {F : Type u_1} [inst : Field F] {n : ℕ}
+  (H : Submonoid (Matrix (Fin n ⊕ Fin n) (Fin n ⊕ Fin n) F)),
+  (∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → Matrix.fromBlocks 1 S 0 1 ∈ H) →
+    (∀ (S : Matrix (Fin n) (Fin n) F), S.IsSymm → Matrix.fromBlocks 1 0 S 1 ∈ H) →
+      ∀ (g : ↥(Char2Theta.Dyadic.K F n)), ↑g ∈ H
+'Char2Theta.Dyadic.symplectic_mem_of_upper_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.quadraticPolarMap_matrix : ∀ (F : Type u_1) [inst : NormedField F] [inst_1 : NormedAlgebra ℚ_[2] F]
+  (n : ℕ) (S : Matrix (Fin n) (Fin n) F),
+  S.IsSymm →
+    Char2Theta.Dyadic.quadraticPolarMap F n (LinearMap.BilinMap.toQuadraticMap (Matrix.toBilin' S)) = S.mulVecLin
+'Char2Theta.Dyadic.quadraticPolarMap_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.symplecticQuadraticShear_matrix : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] (n : ℕ) (S : Matrix (Fin n) (Fin n) F),
+  S.IsSymm →
+    ↑(Char2Theta.Dyadic.symplecticQuadraticShear F n (LinearMap.BilinMap.toQuadraticMap (Matrix.toBilin' S))) =
+      Matrix.fromBlocks 1 S 0 1
+'Char2Theta.Dyadic.symplecticQuadraticShear_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.symplecticWeyl_matrix : ∀ (F : Type u_1) [inst : NormedField F] (n : ℕ),
+  ↑(Char2Theta.Dyadic.symplecticWeyl F n) = Matrix.fromBlocks 0 1 (-1) 0
+'Char2Theta.Dyadic.symplecticWeyl_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.localIntertwinerLower_projection_matrix : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] (n : ℕ) [inst_2 : FiniteDimensional ℚ_[2] F] [inst_3 : MeasurableSpace (Fin n → F)]
+  [inst_4 : BorelSpace (Fin n → F)] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (S : Matrix (Fin n) (Fin n) F),
+  S.IsSymm →
+    ↑((Char2Theta.Dyadic.localIntertwinerProjection F n ψ hψ)
+          (Char2Theta.Dyadic.localIntertwinerLower F n ψ hψ (-LinearMap.BilinMap.toQuadraticMap (Matrix.toBilin' S)))) =
+      Matrix.fromBlocks 1 0 S 1
+'Char2Theta.Dyadic.localIntertwinerLower_projection_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.derivedIntertwinerProjection_surjective : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] (n : ℕ) [inst_2 : FiniteDimensional ℚ_[2] F] [inst_3 : MeasurableSpace (Fin n → F)]
+  [inst_4 : BorelSpace (Fin n → F)] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ),
+  Function.Surjective ⇑(Char2Theta.Dyadic.derivedIntertwinerProjection F n ψ hψ)
+'Char2Theta.Dyadic.derivedIntertwinerProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.localIntertwinerProjection_surjective : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] (n : ℕ) [inst_2 : FiniteDimensional ℚ_[2] F] [inst_3 : MeasurableSpace (Fin n → F)]
+  [inst_4 : BorelSpace (Fin n → F)] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ),
+  Function.Surjective ⇑(Char2Theta.Dyadic.localIntertwinerProjection F n ψ hψ)
+'Char2Theta.Dyadic.localIntertwinerProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.conductor_four_ne_one : ∀ (F : Type u_1) [inst : NormedField F] [inst_1 : NormedAlgebra ℚ_[2] F]
+  [FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ),
+  Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ → ψ ≠ 1
+'Char2Theta.Dyadic.conductor_four_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.character_pairing_separates : ∀ (F : Type u_1) [inst : NormedField F] [inst_1 : NormedAlgebra ℚ_[2] F]
+  [FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ),
+  Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ →
+    ∀ (n : ℕ) (v : Char2Theta.Dyadic.W F n),
+      (∀ (w : Char2Theta.Dyadic.W F n), ψ (2 * Char2Theta.Dyadic.pairing v w) = 1) → v = 0
+'Char2Theta.Dyadic.character_pairing_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.localSchrodingerL2Unitary_center_eq_one_iff : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)] (t : F),
+  (Char2Theta.Dyadic.localSchrodingerL2Unitary F n ψ hψ) (Char2Theta.BilinearExtension.ofCenter t) = 1 ↔ ψ t = 1
+'Char2Theta.Dyadic.localSchrodingerL2Unitary_center_eq_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Char2Theta.Dyadic.localSchrodingerL2Unitary_eq_one_iff : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)] (h : Char2Theta.Dyadic.LocalHeisenberg F n),
+  (Char2Theta.Dyadic.localSchrodingerL2Unitary F n ψ hψ) h = 1 ↔ h.label = 0 ∧ ψ h.central = 1
+'Char2Theta.Dyadic.localSchrodingerL2Unitary_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.localSchrodingerL2Unitary_label_eq_of_eq : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)]
+  (h k : Char2Theta.Dyadic.LocalHeisenberg F n),
+  (Char2Theta.Dyadic.localSchrodingerL2Unitary F n ψ hψ) h = (Char2Theta.Dyadic.localSchrodingerL2Unitary F n ψ hψ) k →
+    h.label = k.label
+'Char2Theta.Dyadic.localSchrodingerL2Unitary_label_eq_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.localIntertwinerOperator_injective : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)],
+  Function.Injective ⇑(Char2Theta.Dyadic.localIntertwinerOperator F n ψ hψ)
+'Char2Theta.Dyadic.localIntertwinerOperator_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.localSchrodingerCommutant : (F : Type u_1) →
+  [inst : NormedField F] →
+    [inst_1 : NormedAlgebra ℚ_[2] F] →
+      [inst_2 : FiniteDimensional ℚ_[2] F] →
+        (ψ : AddChar F ℂˣ) →
+          Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ →
+            (n : ℕ) →
+              [inst_3 : MeasurableSpace (Fin n → F)] →
+                [inst_4 : BorelSpace (Fin n → F)] →
+                  Subgroup ↥(unitary (↥(Char2Theta.Dyadic.LocalL2 F n) →L[ℂ] ↥(Char2Theta.Dyadic.LocalL2 F n)))
+'Char2Theta.Dyadic.localSchrodingerCommutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.localIntertwinerProjection_eq_one_iff : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)]
+  (a : ↥(Char2Theta.Dyadic.LocalIntertwiner F n ψ hψ)),
+  (Char2Theta.Dyadic.localIntertwinerProjection F n ψ hψ) a = 1 ↔
+    (Char2Theta.Dyadic.localIntertwinerOperator F n ψ hψ) a ∈ Char2Theta.Dyadic.localSchrodingerCommutant F ψ hψ n
+'Char2Theta.Dyadic.localIntertwinerProjection_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.localIntertwinerKernelEquivCommutant : (F : Type u_1) →
+  [inst : NormedField F] →
+    [inst_1 : NormedAlgebra ℚ_[2] F] →
+      [inst_2 : FiniteDimensional ℚ_[2] F] →
+        (ψ : AddChar F ℂˣ) →
+          (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) →
+            (n : ℕ) →
+              [inst_3 : MeasurableSpace (Fin n → F)] →
+                [inst_4 : BorelSpace (Fin n → F)] →
+                  ↥(Char2Theta.Dyadic.localIntertwinerProjection F n ψ hψ).ker ≃*
+                    ↥(Char2Theta.Dyadic.localSchrodingerCommutant F ψ hψ n)
+'Char2Theta.Dyadic.localIntertwinerKernelEquivCommutant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.derivedIntertwinerKernelOperator : (F : Type u_1) →
+  [inst : NormedField F] →
+    [inst_1 : NormedAlgebra ℚ_[2] F] →
+      [inst_2 : FiniteDimensional ℚ_[2] F] →
+        (ψ : AddChar F ℂˣ) →
+          (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) →
+            (n : ℕ) →
+              [inst_3 : MeasurableSpace (Fin n → F)] →
+                [inst_4 : BorelSpace (Fin n → F)] →
+                  ↥(Char2Theta.Dyadic.derivedIntertwinerProjection F n ψ hψ).ker →*
+                    ↥(Char2Theta.Dyadic.localSchrodingerCommutant F ψ hψ n)
+'Char2Theta.Dyadic.derivedIntertwinerKernelOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.derivedIntertwinerKernelOperator_injective : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)],
+  Function.Injective ⇑(Char2Theta.Dyadic.derivedIntertwinerKernelOperator F ψ hψ n)
+'Char2Theta.Dyadic.derivedIntertwinerKernelOperator_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Char2Theta.Dyadic.derivedIntertwinerKernelOperator_range : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)],
+  (Char2Theta.Dyadic.derivedIntertwinerKernelOperator F ψ hψ n).range =
+    (Char2Theta.Dyadic.derivedIntertwinerOperator F n ψ hψ).range.subgroupOf
+      (Char2Theta.Dyadic.localSchrodingerCommutant F ψ hψ n)
+'Char2Theta.Dyadic.derivedIntertwinerKernelOperator_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.derivedIntertwinerOperator_injective : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)],
+  Function.Injective ⇑(Char2Theta.Dyadic.derivedIntertwinerOperator F n ψ hψ)
+'Char2Theta.Dyadic.derivedIntertwinerOperator_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv : (F : Type u_1) →
+  [inst : NormedField F] →
+    [inst_1 : NormedAlgebra ℚ_[2] F] →
+      [inst_2 : FiniteDimensional ℚ_[2] F] →
+        (ψ : AddChar F ℂˣ) →
+          (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) →
+            (n : ℕ) →
+              [inst_3 : MeasurableSpace (Fin n → F)] →
+                [inst_4 : BorelSpace (Fin n → F)] →
+                  ↥(Char2Theta.Dyadic.localIntertwinerDerived F n ψ hψ) ⧸
+                      (Char2Theta.Dyadic.derivedIntertwinerProjection F n ψ hψ).ker ≃*
+                    ↥(Char2Theta.Dyadic.K F n)
+'Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv_mk : ∀ (F : Type u_1) [inst : NormedField F]
+  [inst_1 : NormedAlgebra ℚ_[2] F] [inst_2 : FiniteDimensional ℚ_[2] F] (ψ : AddChar F ℂˣ)
+  (hψ : Char2Theta.Dyadic.HasConductorFour (Char2Theta.Dyadic.Integers F).toSubring ψ) (n : ℕ)
+  [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)]
+  (a : ↥(Char2Theta.Dyadic.localIntertwinerDerived F n ψ hψ)),
+  (Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv F ψ hψ n) ↑a =
+    (Char2Theta.Dyadic.derivedIntertwinerProjection F n ψ hψ) a
+'Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]

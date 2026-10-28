@@ -1,0 +1,9 @@
+✔ [3705/3713] Built Char2Theta.Section1.FiniteBasics (11s)
+✔ [3706/3713] Built Char2Theta.Section1.Clifford (17s)
+✔ [3707/3713] Built Char2Theta.Section1.DyadicArithmetic (17s)
+✔ [3708/3713] Built Char2Theta.Section1.DyadicCharacter (5.4s)
+✔ [3709/3713] Built Char2Theta.Section1.DyadicLatticeModel (6.0s)
+✔ [3710/3713] Built Char2Theta.Section1.DyadicFourier (15s)
+✔ [3711/3713] Built Char2Theta.Section1.DyadicWeil (43s)
+✔ [3712/3713] Built Char2Theta (3.2s)
+Build completed successfully (3713 jobs).

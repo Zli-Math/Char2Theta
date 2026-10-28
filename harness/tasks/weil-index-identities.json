@@ -1,0 +1,226 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "weil-index-identities-20261022",
+  "description": "Conjugation, congruence, square-class invariance, diagonal multiplicativity and the split-plane formula for the existing Weil index; prerequisites for the square character, not its construction.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.LocalQuadraticDatum.neg",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.LocalQuadraticDatum.congr",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.LocalQuadraticDatum.congr_dualForm",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.linearTranspose_involutive",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.linearChangeScale_neg",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.linearChangeScale_transpose",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localGaussianIntegral_neg",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_neg",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_mul_neg",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.gaussianFunctional_linearChange",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localGaussianIntegral_congr",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_congr",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_scalar_mul_sq",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.normalizedRankOneWeilIndex_mul_sq",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.normalizedRankOneWeilIndex_sq",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.rankOnePiEquiv",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.diagonalQuadraticDatum",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeFourierScale_rankOne_pow",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeFourierHaar_rankOnePi_map",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integral_rankOnePi_prod",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.gaussianTruncation_diagonal",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localGaussianIntegral_diagonal",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_eq_div_norm",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_diagonal",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_scalar_neg",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_hyperbolic_diagonal",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "congr_dualForm"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "linearTranspose_involutive"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "linearChangeScale_neg"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "linearChangeScale_transpose"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localGaussianIntegral_neg"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localWeilIndex_neg"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localWeilIndex_mul_neg"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "gaussianFunctional_linearChange"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localGaussianIntegral_congr"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localWeilIndex_congr"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localWeilIndex_scalar_mul_sq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "normalizedRankOneWeilIndex_mul_sq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "normalizedRankOneWeilIndex_sq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "latticeFourierScale_rankOne_pow"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "latticeFourierHaar_rankOnePi_map"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integral_rankOnePi_prod"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "gaussianTruncation_diagonal"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localGaussianIntegral_diagonal"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localWeilIndex_eq_div_norm"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localWeilIndex_diagonal"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localWeilIndex_scalar_neg"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localWeilIndex_hyperbolic_diagonal"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/weil-index-identities.json",
+    "docs/tasks/weil-index-identities/PLAN.md"
+  ]
+}

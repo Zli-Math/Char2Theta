@@ -1,0 +1,6 @@
+[mcp_servers.lean-lsp]
+command = "bash"
+args = ["/Users/zheli/科研/AI4MATH/Char2Theta/scripts/lean-lsp.sh"]
+cwd = "/Users/zheli/科研/AI4MATH/Char2Theta"
+startup_timeout_sec = 60
+tool_timeout_sec = 180

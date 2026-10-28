@@ -1,0 +1,195 @@
+{
+  "candidate": {
+    "schema": "char2theta-run/v1",
+    "status": "VERIFIED",
+    "root": "/private/tmp/char2theta-derived-sign-20261028/candidate",
+    "state": "/private/tmp/char2theta-derived-sign-20261028/trusted-v6",
+    "events": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/private/tmp/char2theta-derived-sign-20261028/trusted-v6/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicMetaplectic.lean",
+          "Char2Theta/Section1/DyadicPfister.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/private/tmp/char2theta-derived-sign-20261028/trusted-v6/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.Dyadic.finiteField_exists_anisotropic_binary_parameter",
+          "Char2Theta.Dyadic.finiteField_anisotropic_binary_gaussSum",
+          "Char2Theta.Dyadic.integral_residue_average",
+          "Char2Theta.Dyadic.exists_integral_binary_parameter",
+          "Char2Theta.Dyadic.binaryNormDatum_form",
+          "Char2Theta.Dyadic.binaryNormDatum_dualForm",
+          "Char2Theta.Dyadic.integralLattice_mem_iff_norm",
+          "Char2Theta.Dyadic.exists_residue_character",
+          "Char2Theta.Dyadic.localFourier_delta_zero",
+          "Char2Theta.Dyadic.localGaussianIntegral_eq_integral_lattice",
+          "Char2Theta.Dyadic.binaryNormDatum_dual_multiple_four",
+          "Char2Theta.Dyadic.localWeilIndex_binaryNorm_four",
+          "Char2Theta.Dyadic.localWeilIndex_binaryNorm_uniformizer",
+          "Char2Theta.Dyadic.exists_rankOneWeilDefect_neg_one",
+          "Char2Theta.Dyadic.localIntertwiner_abelianization_gaussian",
+          "Char2Theta.Dyadic.localIntertwiner_diagonal_defect_mem_derived",
+          "Char2Theta.Dyadic.localWeilIndex_diagonal_single",
+          "Char2Theta.Dyadic.localIntertwiner_neg_one_mem_derived",
+          "Char2Theta.Dyadic.localIntertwinerScalar_mem_derived_iff",
+          "Char2Theta.Dyadic.derivedIntertwinerEpsilon_projection",
+          "Char2Theta.Dyadic.derivedIntertwinerEpsilon_ne_one",
+          "Char2Theta.Dyadic.derivedIntertwinerProjection_ker_eq_pair",
+          "Char2Theta.Dyadic.derivedIntertwinerEpsilon_apply"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/private/tmp/char2theta-derived-sign-20261028/trusted-v6/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ],
+    "error": null
+  },
+  "audited_declarations": 1864,
+  "lsp": {
+    "final_proof_diagnostics": "success; no errors or warnings",
+    "relay_exit_code": 0,
+    "shutdown_note": "MCP asyncio transport emitted its known Event loop is closed cleanup warning after STOP; final diagnostics and full harness succeeded."
+  },
+  "preservation": {
+    "existing_theorem_and_definition_bodies_unchanged": true,
+    "other_lean_modules_unchanged": true,
+    "toolchain_dependencies_audit_checker_unchanged": true
+  },
+  "actual_project": {
+    "schema": "char2theta-run/v1",
+    "status": "VERIFIED",
+    "root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_derived_sign_20261028/trusted-final",
+    "events": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_derived_sign_20261028/trusted-final/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicMetaplectic.lean",
+          "Char2Theta/Section1/DyadicPfister.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_derived_sign_20261028/trusted-final/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.Dyadic.finiteField_exists_anisotropic_binary_parameter",
+          "Char2Theta.Dyadic.finiteField_anisotropic_binary_gaussSum",
+          "Char2Theta.Dyadic.integral_residue_average",
+          "Char2Theta.Dyadic.exists_integral_binary_parameter",
+          "Char2Theta.Dyadic.binaryNormDatum_form",
+          "Char2Theta.Dyadic.binaryNormDatum_dualForm",
+          "Char2Theta.Dyadic.integralLattice_mem_iff_norm",
+          "Char2Theta.Dyadic.exists_residue_character",
+          "Char2Theta.Dyadic.localFourier_delta_zero",
+          "Char2Theta.Dyadic.localGaussianIntegral_eq_integral_lattice",
+          "Char2Theta.Dyadic.binaryNormDatum_dual_multiple_four",
+          "Char2Theta.Dyadic.localWeilIndex_binaryNorm_four",
+          "Char2Theta.Dyadic.localWeilIndex_binaryNorm_uniformizer",
+          "Char2Theta.Dyadic.exists_rankOneWeilDefect_neg_one",
+          "Char2Theta.Dyadic.localIntertwiner_abelianization_gaussian",
+          "Char2Theta.Dyadic.localIntertwiner_diagonal_defect_mem_derived",
+          "Char2Theta.Dyadic.localWeilIndex_diagonal_single",
+          "Char2Theta.Dyadic.localIntertwiner_neg_one_mem_derived",
+          "Char2Theta.Dyadic.localIntertwinerScalar_mem_derived_iff",
+          "Char2Theta.Dyadic.derivedIntertwinerEpsilon_projection",
+          "Char2Theta.Dyadic.derivedIntertwinerEpsilon_ne_one",
+          "Char2Theta.Dyadic.derivedIntertwinerProjection_ker_eq_pair",
+          "Char2Theta.Dyadic.derivedIntertwinerEpsilon_apply"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_derived_sign_20261028/trusted-final/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ],
+    "error": null
+  },
+  "pushed": false,
+  "evidence_archive": "/Users/zheli/科研/AI4MATH/review/char2theta_derived_sign_20261028"
+}

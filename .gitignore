@@ -3,3 +3,7 @@
 *.ilean
 .DS_Store
 /docs/BUILD_LOG.txt
+.harness/
+harness/lsp/.venv/
+__pycache__/
+*.pyc

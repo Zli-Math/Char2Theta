@@ -1,0 +1,218 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "derived-sign",
+  "description": "Prove that the negative identity belongs to the original actual derived group at positive rank, and identify its projection kernel as exactly the two signs.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.finiteField_exists_anisotropic_binary_parameter",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.finiteField_anisotropic_binary_gaussSum",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integral_residue_average",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_integral_binary_parameter",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.binaryNormDatum_form",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.binaryNormDatum_dualForm",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralLattice_mem_iff_norm",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_residue_character",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localFourier_delta_zero",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localGaussianIntegral_eq_integral_lattice",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.binaryNormDatum_dual_multiple_four",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_binaryNorm_four",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_binaryNorm_uniformizer",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_rankOneWeilDefect_neg_one",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwiner_abelianization_gaussian",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwiner_diagonal_defect_mem_derived",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_diagonal_single",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwiner_neg_one_mem_derived",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerScalar_mem_derived_iff",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerEpsilon_projection",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerEpsilon_ne_one",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerProjection_ker_eq_pair",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerEpsilon_apply",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "finiteField_exists_anisotropic_binary_parameter"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "finiteField_anisotropic_binary_gaussSum"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "integral_residue_average"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "exists_integral_binary_parameter"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "binaryNormDatum_form"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "binaryNormDatum_dualForm"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "integralLattice_mem_iff_norm"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "exists_residue_character"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "localFourier_delta_zero"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "localGaussianIntegral_eq_integral_lattice"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "binaryNormDatum_dual_multiple_four"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "localWeilIndex_binaryNorm_four"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "localWeilIndex_binaryNorm_uniformizer"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "exists_rankOneWeilDefect_neg_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwiner_abelianization_gaussian"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwiner_diagonal_defect_mem_derived"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localWeilIndex_diagonal_single"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwiner_neg_one_mem_derived"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerScalar_mem_derived_iff"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "derivedIntertwinerEpsilon_projection"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "derivedIntertwinerEpsilon_ne_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "derivedIntertwinerProjection_ker_eq_pair"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "derivedIntertwinerEpsilon_apply"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/derived-sign.json",
+    "docs/tasks/derived-sign/PLAN.md"
+  ]
+}

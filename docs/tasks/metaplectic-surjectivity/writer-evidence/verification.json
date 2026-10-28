@@ -1,0 +1,10 @@
+{
+  "source_sha256": "4eae6ef2a0802a70a16d5d1fbde3ff0a2531d37d5251f80eb13de3bf7d20f819",
+  "trusted_state": "/private/tmp/char2theta-metaplectic-surjectivity-20261021/trusted-v4",
+  "candidate": "/private/tmp/char2theta-metaplectic-surjectivity-20261021/candidate",
+  "result": "/private/tmp/char2theta-metaplectic-surjectivity-20261021/trusted-v4/runs/20261021-142728-15fbc976/result.json",
+  "status": "VERIFIED",
+  "targets": 29,
+  "project_declarations": 1528,
+  "source_modules": 8
+}

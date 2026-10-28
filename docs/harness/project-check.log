@@ -1,0 +1,6 @@
+PASS contract
+PASS static-coverage (8 modules)
+PASS build
+PASS final-environment (5 targets)
+Audited 1324 declarations from Char2Theta modules (including private and generated declarations): only propext, Classical.choice, Quot.sound allowed.
+VERIFIED: /Users/zheli/科研/AI4MATH/review/char2theta_harness_implementation_20261020/trusted-v6/runs/20261020-193647-2f16dd50

@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-21",
+  "task": "symplectic-heisenberg-20261021",
+  "checker_sha256": "4b2204c077dc971257b9b86e2a6e7ba479b2593fa60e60c79217b9732ce46758",
+  "scope": "完整辛群的 Heisenberg 作用及三类算子协变；不包括 metaplectic 二重覆盖、任意辛元素的交织算子或 τ_L。",
+  "revision": "v2",
+  "trusted_state": "/private/tmp/char2theta-symplectic-action-20261021/trusted-v2",
+  "baseline_sha256": "053db137c80aaf1d9169423b1fa3e9885623250a870ac69837ede2f604e87488",
+  "previous_revision": {
+    "state": "/private/tmp/char2theta-symplectic-action-20261021/trusted-v1",
+    "baseline_sha256": "78ebd5e57757aad0be6cad1e96022aacd5c9a0a3f4322883cc20aa3c737c13f0",
+    "record": "/private/tmp/char2theta-symplectic-action-20261021/trusted-v1/runs/20261021-125744-8391571e/result.json",
+    "status": "VERIFIED",
+    "revision_reason": "Distinguish the central coordinate subgroup over general rings; add full-center identification and fixation when there are no zero divisors and 2 is nonzero."
+  },
+  "project_check": {
+    "exit_code": 0,
+    "record": "/private/tmp/char2theta-symplectic-action-20261021/trusted-v2/runs/20261021-130915-0dc44735/result.json",
+    "result": {
+      "schema": "char2theta-run/v1",
+      "status": "VERIFIED",
+      "root": "/private/tmp/char2theta-symplectic-action-20261021/candidate",
+      "state": "/private/tmp/char2theta-symplectic-action-20261021/trusted-v2",
+      "events": [
+        {
+          "stage": "inspect-commands",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--run",
+            "/private/tmp/char2theta-symplectic-action-20261021/trusted-v2/Inspect.lean",
+            "commands",
+            "Char2Theta/Section1/DyadicWeil.lean"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        },
+        {
+          "stage": "inspect-imports",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--run",
+            "/private/tmp/char2theta-symplectic-action-20261021/trusted-v2/Inspect.lean",
+            "imports",
+            "Char2Theta.lean",
+            "Char2Theta/Section1/Clifford.lean",
+            "Char2Theta/Section1/DyadicArithmetic.lean",
+            "Char2Theta/Section1/DyadicCharacter.lean",
+            "Char2Theta/Section1/DyadicFourier.lean",
+            "Char2Theta/Section1/DyadicLatticeModel.lean",
+            "Char2Theta/Section1/DyadicWeil.lean",
+            "Char2Theta/Section1/FiniteBasics.lean"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        },
+        {
+          "stage": "build",
+          "command": [
+            "lake",
+            "build"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        },
+        {
+          "stage": "inspect-environment",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--run",
+            "/private/tmp/char2theta-symplectic-action-20261021/trusted-v2/Inspect.lean",
+            "environment",
+            "Char2Theta",
+            "Char2Theta",
+            "Char2Theta.Dyadic.symplecticLinearEquiv",
+            "Char2Theta.Dyadic.heisenbergSymplecticAction",
+            "Char2Theta.Dyadic.symplecticOfLinear",
+            "Char2Theta.Dyadic.symplecticWeyl",
+            "Char2Theta.Dyadic.symplecticLinearChange",
+            "Char2Theta.Dyadic.symplecticQuadraticShear",
+            "Char2Theta.Dyadic.heisenbergSymplecticAction_apply",
+            "Char2Theta.Dyadic.heisenbergSymplecticAction_center",
+            "Char2Theta.Dyadic.heisenbergSymplecticAction_injective",
+            "Char2Theta.Dyadic.symplecticAction_ofLinear",
+            "Char2Theta.Dyadic.symplecticWeyl_action",
+            "Char2Theta.Dyadic.continuous_heisenbergSymplecticAction",
+            "Char2Theta.Dyadic.heisenbergSymplecticAction_weyl",
+            "Char2Theta.Dyadic.symplecticLinearChange_action",
+            "Char2Theta.Dyadic.symplecticQuadraticShear_action",
+            "Char2Theta.Dyadic.heisenbergSymplecticAction_linearChange",
+            "Char2Theta.Dyadic.heisenbergSymplecticAction_quadraticShear",
+            "Char2Theta.Dyadic.symplecticLinearChange_trans",
+            "Char2Theta.Dyadic.symplecticQuadraticShear_add",
+            "Char2Theta.Dyadic.localFourierL2_symplectic_covariance",
+            "Char2Theta.Dyadic.linearChangeL2_symplectic_covariance",
+            "Char2Theta.Dyadic.quadraticPhaseL2_symplectic_covariance",
+            "Char2Theta.Dyadic.localHeisenberg_mem_center_iff",
+            "Char2Theta.Dyadic.heisenbergSymplecticAction_fix_center"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        },
+        {
+          "stage": "audit",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "/private/tmp/char2theta-symplectic-action-20261021/trusted-v2/Audit.lean"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        }
+      ],
+      "error": null
+    }
+  },
+  "semantic_check": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "docs/tasks/symplectic-heisenberg/Checks.lean"
+    ],
+    "exit_code": 0,
+    "source_sha256": "f876d16cf5090d6b36375d7ffffb79b26d9e60eaa8a5ebf6f96fd4d3f2de3d3a",
+    "log_sha256": "faecd871b75e778821dd3ac0a3fcfede3ee908c408c86693c79eb37ff0b1dac2"
+  },
+  "lsp": {
+    "transport": "stdio MCP bridge using pinned project lean-lsp-mcp runtime",
+    "diagnostics": {
+      "partial": false,
+      "still_elaborating_lines": null,
+      "success": true,
+      "timed_out": false,
+      "items": [],
+      "failed_dependencies": []
+    }
+  },
+  "source_scan": {
+    "forbidden_proof_constructs": []
+  },
+  "relocation": {
+    "candidate_state": "/private/tmp/char2theta-symplectic-action-20261021/trusted-v2",
+    "prepared_state": "/private/tmp/char2theta-symplectic-action-20261021/delivery-state-v2",
+    "destination_state": "/Users/zheli/科研/AI4MATH/review/char2theta_symplectic_heisenberg_20261021/trusted-v2",
+    "root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+    "prepared_baseline_sha256": "d8a114be04430bbdbb2e9615d43f4247079f140e8a7eea2d57ca70145f39273c",
+    "change": "Only baseline.root is rebound; task, source contracts, target types and checker/Inspect/Audit are unchanged. Candidate v1 and v2 states are retained separately."
+  }
+}

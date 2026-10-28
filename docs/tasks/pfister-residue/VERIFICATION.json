@@ -1,0 +1,62 @@
+{
+  "schema": "char2theta-pfister-residue-verification/v1",
+  "date": "2026-10-28",
+  "project": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "lean": "4.32.0",
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "mathematical_scope": "Unrestricted dyadic Pfister square-one formula and rank-one multiplicativity; the full intertwiner square character and exact two-element derived kernel remain incomplete.",
+  "candidate": {
+    "status": "VERIFIED",
+    "state": "/private/tmp/char2theta-pfister-residue-20261028/trusted-v3",
+    "result": "/private/tmp/char2theta-pfister-residue-20261028/trusted-v3/runs/20261028-135237-c20854fc/result.json",
+    "modules": 9,
+    "targets": 17,
+    "audited_declarations": 1757,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "persistent_state": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_residue_20261028/candidate-trusted-v3",
+    "persistent_result": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_residue_20261028/candidate-trusted-v3/runs/20261028-135237-c20854fc/result.json"
+  },
+  "installed": {
+    "status": "VERIFIED",
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_residue_20261028/trusted-final",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_residue_20261028/trusted-final/runs/20261028-135557-c50f7da4/result.json",
+    "modules": 9,
+    "targets": 17,
+    "audited_declarations": 1757,
+    "all_lean_source_files_identical_to_candidate": true,
+    "original_lean_modules_unchanged": true,
+    "baseline_comparison": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_residue_20261028/baseline-comparison.json"
+  },
+  "lsp": {
+    "log": "/private/tmp/char2theta-pfister-residue-20261028/lsp-session.jsonl",
+    "final_diagnostics": "no errors or warnings in the complete final source",
+    "persistent_log": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_residue_20261028/lsp-session.jsonl",
+    "shutdown": "exit 0; documented upstream asyncio subprocess cleanup warning after successful final diagnostics"
+  },
+  "independent_review": {
+    "status": "passed_for_priority_arithmetic_scope",
+    "overall_user_goal": "incomplete",
+    "report": "/Users/zheli/科研/AI4MATH/Char2Theta/docs/tasks/pfister-residue/REVIEW.md",
+    "sha256": "8eae6087a1f7ceb3c4f6095b65654feb67ad56e28985476a8e7044d61853494b",
+    "isolated_context": true,
+    "actual_root_compared": true,
+    "independent_full_check": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_residue_20261028/candidate-trusted-v3/runs/20261028-135405-85ae9a39/result.json",
+    "unresolved_findings": [
+      "P1: full actual-intertwiner square character and exact two-element derived kernel remain incomplete",
+      "P3: optional clarification of finite as finitely generated in the lattice theorem docstring"
+    ],
+    "resolved_findings": [
+      "P2: outdated README fourth-root statement corrected and rechecked"
+    ],
+    "persistent_evidence": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_residue_20261028/reviewer"
+  },
+  "git_actions": {
+    "commit": false,
+    "push": false
+  },
+  "source_sha256": "4ddac7dc712300b91973e5439a0d4fbd6f5b03095411efd6422cdfeb4b5852c6"
+}

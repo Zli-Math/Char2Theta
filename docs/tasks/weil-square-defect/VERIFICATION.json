@@ -1,0 +1,46 @@
+{
+  "schema": "char2theta-delivery-verification/v1",
+  "date": "2026-10-22",
+  "project": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "git_head": "ce6f2d755f7cf215d2549eae88d4fa5e5203cd9c",
+  "user_goal_status": "incomplete: general multiplicativity of h, actual square character and derived-kernel c^2=1 not proved",
+  "verified_scope": "15 targets: 3 definitions and 12 theorems; binary relation, rank-one defect and precise Pfister obstruction",
+  "source_sha256": "b814e66a37b60355cb16af6583a3410ffb82441d64545d6eac21ae2472f9ff79",
+  "lean": "4.32.0",
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "candidate_status": "VERIFIED",
+  "final_status": "VERIFIED",
+  "modules": 8,
+  "targets": 15,
+  "audited_project_declarations": 1649,
+  "allowed_transitive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lsp_final_diagnostics": "No errors or warnings in requested range starting at line 4034. Whole-file validation supplied by full checker, not this range diagnostic.",
+  "lsp_transport": "Exit 0; upstream stdio cleanup emitted Event loop is closed warning.",
+  "independent_review": "REVIEW.md",
+  "commit_created": false,
+  "pushed": false,
+  "active_state": "/Users/zheli/科研/AI4MATH/review/char2theta_weil_square_defect_20261022/trusted-final",
+  "final_run": "/Users/zheli/科研/AI4MATH/review/char2theta_weil_square_defect_20261022/trusted-final/runs/20261022-180954-44a51eca/result.json",
+  "baseline_comparison": {
+    "task": true,
+    "source_files": true,
+    "targets": true,
+    "trusted_files": true,
+    "contracts": true
+  },
+  "original_files_checked": 356,
+  "changed_original_files": [
+    "README.md",
+    "harness/tasks.json",
+    "Char2Theta/Section1/DyadicWeil.lean"
+  ],
+  "unexpected_original_changes": [],
+  "original_snapshot": "/Users/zheli/科研/AI4MATH/review/char2theta_weil_square_defect_20261022/original",
+  "candidate_run_archive": "/Users/zheli/科研/AI4MATH/review/char2theta_weil_square_defect_20261022/candidate-trusted-v2/runs/20261022-180032-0fa2a1d7/result.json",
+  "lsp_session": "/Users/zheli/科研/AI4MATH/review/char2theta_weil_square_defect_20261022/lsp-session.jsonl",
+  "independent_review_check": "/Users/zheli/科研/AI4MATH/review/char2theta_weil_square_defect_20261022/reviewer/types-axioms.log"
+}

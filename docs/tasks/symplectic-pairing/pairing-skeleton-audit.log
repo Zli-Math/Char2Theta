@@ -1,0 +1,4 @@
+REJECTED: /Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/runs/20261020-194747-dac5a1dc
+REJECTED: audit: exit 1
+/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/Audit.lean:17:0: error: Unexpected axiom in Char2Theta.Dyadic.symplecticAction_preserves_pairing: sorryAx
+

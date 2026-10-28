@@ -1,0 +1,8 @@
+{
+  "trusted_source": "trusted-v1",
+  "delivery_state": "delivery-state-v1",
+  "baseline_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "only_changed_baseline_field": "root",
+  "nonrun_file_count": 220,
+  "other_fields_and_files_identical": true
+}

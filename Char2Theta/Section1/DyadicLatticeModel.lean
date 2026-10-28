@@ -1,5 +1,6 @@
 import Char2Theta.Section1.DyadicCharacter
 import Mathlib.LinearAlgebra.SymplecticGroup
+import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.RepresentationTheory.Subrepresentation
 
 /-!
@@ -39,6 +40,70 @@ theorem pairing_skew {O : Type*} [CommRing O] {n : ℕ} (v w : W O n) :
 
 /-- The integral symplectic group, directly from mathlib. -/
 abbrev K (O : Type*) [CommRing O] (n : ℕ) := Matrix.symplecticGroup (Fin n) O
+
+/-- The ordered basis of `W`, with the `x` coordinates before the `y` coordinates. -/
+def symplecticBasis (O : Type*) [CommRing O] (n : ℕ) :
+    Module.Basis (Fin n ⊕ Fin n) O (W O n) :=
+  (Pi.basisFun O (Fin n)).prod (Pi.basisFun O (Fin n))
+
+/-- The matrix `-J` represents the sign convention of the notes. -/
+def pairingForm (O : Type*) [CommRing O] (n : ℕ) : LinearMap.BilinForm O (W O n) :=
+  Matrix.toBilin (symplecticBasis O n) (-Matrix.J (Fin n) O)
+
+@[simp] theorem pairingForm_apply {O : Type*} [CommRing O] {n : ℕ} (v w : W O n) :
+    pairingForm O n v w = pairing v w := by
+  classical
+  simp [pairingForm, Matrix.toBilin_apply, symplecticBasis, Matrix.J,
+    Matrix.fromBlocks, Fintype.sum_sum_type, pairing, dotProduct,
+    Matrix.one_apply, sub_eq_add_neg, mul_comm]
+
+/-- Preservation of the original pairing is exactly mathlib's symplectic condition. -/
+theorem preserves_pairing_iff_matrix {O : Type*} [CommRing O] {n : ℕ}
+    (l : Module.End O (W O n)) :
+    (∀ v w, pairing (l v) (l w) = pairing v w) ↔
+      LinearMap.toMatrix (symplecticBasis O n) (symplecticBasis O n) l ∈ K O n := by
+  classical
+  rw [SymplecticGroup.mem_iff']
+  have hmatrix : LinearMap.BilinForm.toMatrix (symplecticBasis O n) (pairingForm O n) =
+      -Matrix.J (Fin n) O := by simp [pairingForm]
+  have hcomp := LinearMap.BilinForm.toMatrix_comp (symplecticBasis O n)
+    (symplecticBasis O n) (pairingForm O n) l l
+  rw [hmatrix, Matrix.mul_neg, Matrix.neg_mul] at hcomp
+  constructor
+  · intro h
+    have he : (pairingForm O n).comp l l = pairingForm O n := by
+      apply LinearMap.ext
+      intro v
+      apply LinearMap.ext
+      intro w
+      simpa only [LinearMap.BilinForm.comp_apply, pairingForm_apply] using h v w
+    have hm := congrArg (LinearMap.BilinForm.toMatrix (symplecticBasis O n)) he
+    simpa only [hcomp, hmatrix, neg_inj] using hm
+  · intro h v w
+    have he : (pairingForm O n).comp l l = pairingForm O n := by
+      apply (LinearMap.BilinForm.toMatrix (symplecticBasis O n)).injective
+      rw [hcomp, hmatrix, h]
+    simpa only [LinearMap.BilinForm.comp_apply, pairingForm_apply] using
+      LinearMap.congr_fun (LinearMap.congr_fun he v) w
+
+/-- The standard linear action of the existing matrix group on the polarized module. -/
+def symplecticAction (O : Type*) [CommRing O] (n : ℕ) : K O n →* Module.End O (W O n) :=
+  (Matrix.toLinAlgEquiv (symplecticBasis O n)).toMonoidHom.comp
+    (Matrix.symplecticGroup (Fin n) O).subtype
+
+@[simp] theorem symplecticAction_matrix {O : Type*} [CommRing O] {n : ℕ} (g : K O n) :
+    LinearMap.toMatrix (symplecticBasis O n) (symplecticBasis O n)
+      (symplecticAction O n g) = g.val := by
+  exact (LinearMap.toMatrixAlgEquiv (symplecticBasis O n)).apply_symm_apply g.val
+
+/-- Every element of `K` preserves the notes' pairing, over any commutative ring. -/
+theorem symplecticAction_preserves_pairing {O : Type*} [CommRing O] {n : ℕ}
+    (g : K O n) (v w : W O n) :
+    pairing (symplecticAction O n g v) (symplecticAction O n g w) = pairing v w := by
+  apply (preserves_pairing_iff_matrix (symplecticAction O n g)).mpr _ v w
+  rw [symplecticAction_matrix]
+  exact g.property
+
 
 /-- Entrywise reduction of a symplectic matrix through a ring homomorphism. -/
 def symplecticMap {O S : Type*} [CommRing O] [CommRing S] (n : ℕ) (f : O →+* S) :

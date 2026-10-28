@@ -1,0 +1,16 @@
+{
+  "schema": "char2theta-delivery/v1",
+  "source_version": "metaplectic-commutant-v3-source-v4-actual-root",
+  "files": {
+    "Char2Theta/Section1/DyadicWeil.lean": "ae5bd240ec84f277832ddc6ded4bde03ae019e7833c1711ed0e87e4a8c388835",
+    "README.md": "c0280a06197dc74e3a25a2bc72401651b29531f1c0e8ea8331f81eb5be9b1b68",
+    "harness/tasks.json": "9fe0de2eb2332ef2fc9509861589323d126c99a8aba58440827e1dab16bc8f29",
+    "harness/tasks/metaplectic-commutant.json": "31dffae5e072955e5f51049c925600b3e012246c96e2a64f5a001bba8a10056c",
+    "docs/tasks/metaplectic-commutant/PLAN.md": "814518db601b87ecf72b2b7620c3502204ae2dad1985279bad81729637b1408a",
+    "docs/tasks/metaplectic-commutant/REVIEW.md": "aa3f3facd36a4b51644bbd935823aea8af70daed51866ae91a9a1c90c58f14aa",
+    "docs/tasks/metaplectic-commutant/VALIDATION.json": "e0838911de4748635bfa107d4547a8024c7d494fec61adf6b4c8ae7f59a487b7",
+    "docs/tasks/metaplectic-commutant/VALIDATION.md": "8422023fce5a195272bf86f2f3ced1238e400d8db8af62d8b6e4982df7031566",
+    "docs/tasks/metaplectic-commutant/audit.log": "60e31dbd1fb3ac96064d28bb8ec8e8564efa099388a0d36773a16dab0d1c6dc8",
+    "docs/tasks/metaplectic-commutant/INSTALLED_VALIDATION.json": "d978e865b8b2859ba10695e18401415460990c517aa7461e2be5c4389c793148"
+  }
+}

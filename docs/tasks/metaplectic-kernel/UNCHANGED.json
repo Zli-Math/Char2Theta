@@ -1,0 +1,18 @@
+{
+  "checked_on": "2026-10-22",
+  "project": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "scope": "existing contracts and selected original files only; no new mathematical proof",
+  "status": "UNCHANGED",
+  "contract_count": 216,
+  "head": "ce6f2d755f7cf215d2549eae88d4fa5e5203cd9c",
+  "files": {
+    "Char2Theta/Section1/DyadicWeil.lean": "ae5bd240ec84f277832ddc6ded4bde03ae019e7833c1711ed0e87e4a8c388835",
+    "README.md": "c0280a06197dc74e3a25a2bc72401651b29531f1c0e8ea8331f81eb5be9b1b68",
+    "harness/tasks.json": "9fe0de2eb2332ef2fc9509861589323d126c99a8aba58440827e1dab16bc8f29",
+    "AGENTS.md": "da63d744d3549435633dbbbd3557dc6e735a5aa1bfb5b3e6161bbdfa54dbd976",
+    ".harness/active.json": "ffcab93851dd290dcddea63e6175051754bc590342bace45a1c9ba94e5f78bf5",
+    "Audit.lean": "a5b23dbd2e19aba66953d744c0d2cc43a5511f9bce83e7bc94b6545d6185cf31"
+  },
+  "new_complete_build": false,
+  "new_lean_theorems": 0
+}

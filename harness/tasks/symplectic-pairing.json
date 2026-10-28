@@ -1,0 +1,66 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "symplectic-pairing-20261020",
+  "description": "§1.3 原文配对与现有辛矩阵群的等价条件及其保配对线性作用。",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.pairingForm_apply",
+      "module": "Char2Theta.Section1.DyadicLatticeModel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.preserves_pairing_iff_matrix",
+      "module": "Char2Theta.Section1.DyadicLatticeModel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticAction_matrix",
+      "module": "Char2Theta.Section1.DyadicLatticeModel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticAction_preserves_pairing",
+      "module": "Char2Theta.Section1.DyadicLatticeModel"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicLatticeModel.lean",
+      "declaration": "pairingForm_apply"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicLatticeModel.lean",
+      "declaration": "preserves_pairing_iff_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicLatticeModel.lean",
+      "declaration": "symplecticAction_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicLatticeModel.lean",
+      "declaration": "symplecticAction_preserves_pairing"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "harness/tasks/symplectic-pairing.json",
+    "docs/Char2Theta.pdf",
+    "docs/tasks/symplectic-pairing/PLAN.md"
+  ]
+}

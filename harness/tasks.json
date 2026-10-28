@@ -1,0 +1,165 @@
+{
+  "schema": "char2theta-task-board/v1",
+  "tasks": [
+    {
+      "id": "project-integrity-20261020",
+      "kind": "integrity",
+      "task": "harness/tasks/project-integrity.json",
+      "status": "configured"
+    },
+    {
+      "id": "symplectic-pairing",
+      "kind": "prove",
+      "task": "harness/tasks/symplectic-pairing.json",
+      "status": "proved",
+      "source": "PDF 第 3 页 §1.3；README 两处约定的处理第 2 项",
+      "scope": "原文配对与 K 的矩阵条件等价；K 的保配对线性作用",
+      "evidence": "docs/tasks/symplectic-pairing/"
+    },
+    {
+      "id": "symplectic-heisenberg",
+      "kind": "prove",
+      "task": "harness/tasks/symplectic-heisenberg.json",
+      "status": "proved",
+      "source": "PDF 第 3 页 §1.3 与第 4 页式 (2.1) 前的 Heisenberg 乘法",
+      "scope": "完整辛群的忠实连续 Heisenberg 作用、三类辛矩阵识别及统一 L² 协变",
+      "depends_on": [
+        "symplectic-pairing"
+      ],
+      "evidence": "docs/tasks/symplectic-heisenberg/"
+    },
+    {
+      "id": "metaplectic-derived-roots",
+      "kind": "prove",
+      "task": "harness/tasks/metaplectic-derived.json",
+      "status": "proved",
+      "source": "PDF 第 3–4 页；Takeda–Wood §1.3 的导出群与根词",
+      "scope": "具体酉交织对、导出子群、上／下二次根提升、标准 Weyl 根词的 Gaussian 标量",
+      "depends_on": [
+        "symplectic-heisenberg"
+      ],
+      "evidence": "docs/tasks/metaplectic-derived/"
+    },
+    {
+      "id": "metaplectic-surjectivity",
+      "kind": "prove",
+      "task": "harness/tasks/metaplectic-surjectivity.json",
+      "status": "proved",
+      "source": "PDF 第 3–4 页 §1.3；原有实际 L² 交织群及完整辛矩阵群",
+      "scope": "完整辛群剪切生成、实际导出投影满射、Schrödinger 核、酉作用忠实性、投影核与中心化子的准确归约",
+      "depends_on": [
+        "metaplectic-derived-roots"
+      ],
+      "evidence": "docs/tasks/metaplectic-surjectivity/"
+    },
+    {
+      "id": "metaplectic-commutant",
+      "kind": "prove",
+      "task": "harness/tasks/metaplectic-commutant.json",
+      "status": "proved",
+      "source": "PDF 第 3–4 页 §1.3；实际 Schrödinger 作用及交织群",
+      "scope": "完整 L² 有界中心化子标量性、环境核等于标量单位圆、实际导出核标量性与中心性",
+      "depends_on": [
+        "metaplectic-surjectivity"
+      ],
+      "evidence": "docs/tasks/metaplectic-commutant/"
+    },
+    {
+      "id": "weil-index-identities",
+      "kind": "prove",
+      "task": "harness/tasks/weil-index-identities.json",
+      "status": "proved",
+      "source": "原文 §1.3 的 Gaussian 算术前置；Chinello–Turchetti §3–4 与 dyadic Addendum",
+      "scope": "共轭、线性换元、平方类不变性、自对偶 Haar 坐标乘积、对角乘法性及双曲平面指数；不包含平方特征或导出核二阶约束",
+      "depends_on": [
+        "metaplectic-derived-roots"
+      ],
+      "evidence": "docs/tasks/weil-index-identities/"
+    },
+    {
+      "id": "weil-square-defect",
+      "kind": "prove",
+      "task": "harness/tasks/weil-square-defect.json",
+      "status": "proved",
+      "source": "原文 §1.3 的 Weil 指数算术；Chinello–Turchetti §4.3 与 dyadic Addendum",
+      "scope": "二元换元、秩一乘法缺陷和 Pfister 平方公式的精确归约；不含一般 h 乘法性、实际平方特征或导出核 c²=1",
+      "depends_on": [
+        "weil-index-identities"
+      ],
+      "evidence": "docs/tasks/weil-square-defect/"
+    },
+    {
+      "id": "pfister-residue",
+      "kind": "prove",
+      "task": "harness/tasks/pfister-residue.json",
+      "status": "proved",
+      "source": "§1.3 的 Weil 指数与 metaplectic 算术前置",
+      "scope": "任意双 Pfister 型指数平方为一，h 的乘法性、阶数约束、二符号 cocycle、对角型平方公式及线性换元行列式特征；完整交织群平方特征及核恰为 ±1 仍待证明",
+      "depends_on": [
+        "weil-square-defect"
+      ],
+      "evidence": "docs/tasks/pfister-residue/"
+    },
+    {
+      "id": "square-character",
+      "kind": "prove",
+      "task": "harness/tasks/square-character.json",
+      "status": "proved",
+      "source": "§1.3 的实际交织群与导出核",
+      "scope": "在原 LocalIntertwiner 上构造唯一平方特征，证明标量限制 c²、上根取值一及导出核包含于 ±1；正秩下负恒等元存在性尚未证明",
+      "depends_on": [
+        "pfister-residue",
+        "metaplectic-commutant",
+        "metaplectic-surjectivity"
+      ],
+      "evidence": "docs/tasks/square-character/"
+    },
+    {
+      "id": "derived-sign",
+      "kind": "prove",
+      "task": "harness/tasks/derived-sign.json",
+      "status": "proved",
+      "source": "PDF 第 3 页 §1.3；n≥1 及非平凡核元的负恒等作用",
+      "scope": "负 Gauss 和、负秩一指数缺陷、原实际导出群的负恒等元、正秩精确二符号核及 ε 的完整 L² 作用",
+      "depends_on": [
+        "square-character",
+        "pfister-residue",
+        "metaplectic-surjectivity"
+      ],
+      "evidence": "docs/tasks/derived-sign/"
+    },
+    {
+      "id": "metaplectic-cover",
+      "kind": "formalize",
+      "status": "in_progress",
+      "source": "README 第一节覆盖情况及原文相关定义",
+      "scope": "原实际导出群向完整辛群满射且正秩下核恰为两符号，非平凡核元作用为负恒等。完整规范提升识别及统一原文接口仍待完成；尚未证明拓扑覆盖性质。",
+      "depends_on": [
+        "metaplectic-derived-roots",
+        "metaplectic-surjectivity",
+        "metaplectic-commutant",
+        "weil-index-identities",
+        "square-character",
+        "derived-sign"
+      ]
+    },
+    {
+      "id": "weil-representation",
+      "kind": "formalize",
+      "status": "backlog",
+      "depends_on": [
+        "metaplectic-cover"
+      ],
+      "scope": "完整 Weil 表示；先确定群、作用、标量和原文关系"
+    },
+    {
+      "id": "tau-L",
+      "kind": "formalize",
+      "status": "backlog",
+      "depends_on": [
+        "weil-representation"
+      ],
+      "scope": "原文指定 K̃ 上的 τ_L 及相应 K-type 条件"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "char2theta-run/v1",
+  "status": "VERIFIED",
+  "root": "/private/tmp/char2theta-metaplectic-final-20261021/candidate",
+  "state": "/private/tmp/char2theta-metaplectic-final-20261021/trusted-v3",
+  "events": [
+    {
+      "stage": "inspect-imports",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-metaplectic-final-20261021/trusted-v3/Inspect.lean",
+        "imports",
+        "Char2Theta.lean",
+        "Char2Theta/Section1/Clifford.lean",
+        "Char2Theta/Section1/DyadicArithmetic.lean",
+        "Char2Theta/Section1/DyadicCharacter.lean",
+        "Char2Theta/Section1/DyadicFourier.lean",
+        "Char2Theta/Section1/DyadicLatticeModel.lean",
+        "Char2Theta/Section1/DyadicWeil.lean",
+        "Char2Theta/Section1/FiniteBasics.lean"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "inspect-environment",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-metaplectic-final-20261021/trusted-v3/Inspect.lean",
+        "environment",
+        "Char2Theta",
+        "Char2Theta",
+        "Char2Theta.Dyadic.integratedSchrodinger_integrable",
+        "Char2Theta.Dyadic.integratedSchrodinger_add",
+        "Char2Theta.Dyadic.integratedSchrodinger_smul",
+        "Char2Theta.Dyadic.integratedSchrodinger_norm_le",
+        "Char2Theta.Dyadic.integratedSchrodinger",
+        "Char2Theta.Dyadic.integratedSchrodinger_commute",
+        "Char2Theta.Dyadic.integratedSchrodinger_inner_test",
+        "Char2Theta.Dyadic.localInverseModulationParameter",
+        "Char2Theta.Dyadic.localTranslationParameter",
+        "Char2Theta.Dyadic.localInverseModulationParameter_continuous",
+        "Char2Theta.Dyadic.localTranslationParameter_continuous",
+        "Char2Theta.Dyadic.schwartzMultiplicationL2",
+        "Char2Theta.Dyadic.schwartzMultiplicationL2_apply_test",
+        "Char2Theta.Dyadic.schwartzConvolutionL2",
+        "Char2Theta.Dyadic.exists_schwartz_difference_cutoff",
+        "Char2Theta.Dyadic.schwartz_rankOne_factorization",
+        "Char2Theta.Dyadic.schrodinger_commute_rankOne",
+        "Char2Theta.Dyadic.localSchrodinger_commutant_scalar",
+        "Char2Theta.Dyadic.localSchrodingerCommutant_eq_scalar",
+        "Char2Theta.Dyadic.localIntertwinerProjection_ker_eq_scalar_range",
+        "Char2Theta.Dyadic.derivedIntertwinerKernel_scalar",
+        "Char2Theta.Dyadic.derivedIntertwinerKernel_central"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "audit",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "/private/tmp/char2theta-metaplectic-final-20261021/trusted-v3/Audit.lean"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    }
+  ],
+  "error": null
+}

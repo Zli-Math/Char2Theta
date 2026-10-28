@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-lake build
-lake env lean Audit.lean
+exec python3 scripts/harness.py check "$@"

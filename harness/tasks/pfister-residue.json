@@ -1,0 +1,170 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "pfister-residue-20261028",
+  "description": "Prove the unrestricted dyadic Pfister Weil-index square formula and rank-one multiplicativity through local quadratic forms.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.finiteField_anisotropic_finrank_le_two",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integers_norm_le_one",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.anisotropicIntegerLattice_isLattice",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.anisotropic_dimension_le_four",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.pfister_represents_neg_one",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_pfister_sq",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.rankOneWeilSquare_mul",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residue_eq_zero_iff_norm_lt_one",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.norm_le_uniformizer_of_lt_one",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_residue_quadratic",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.coe_rankOneWeilSquareHom",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.rankOneWeilSquare_sq",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.normalizedRankOneWeilIndex_pow_four",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.rankOneWeilDefect_sq",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.rankOneWeilDefect_eq_one_or_neg_one",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_diagonal_sq",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    },
+    {
+      "name": "Char2Theta.Dyadic.coe_linearChangeWeilSquare",
+      "module": "Char2Theta.Section1.DyadicPfister"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "finiteField_anisotropic_finrank_le_two"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "integers_norm_le_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "anisotropicIntegerLattice_isLattice"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "anisotropic_dimension_le_four"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "pfister_represents_neg_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "localWeilIndex_pfister_sq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "rankOneWeilSquare_mul"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "residue_eq_zero_iff_norm_lt_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "norm_le_uniformizer_of_lt_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "exists_residue_quadratic"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "coe_rankOneWeilSquareHom"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "rankOneWeilSquare_sq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "normalizedRankOneWeilIndex_pow_four"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "rankOneWeilDefect_sq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "rankOneWeilDefect_eq_one_or_neg_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "localWeilIndex_diagonal_sq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicPfister.lean",
+      "declaration": "coe_linearChangeWeilSquare"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/pfister-residue.json",
+    "docs/tasks/pfister-residue/PLAN.md"
+  ]
+}

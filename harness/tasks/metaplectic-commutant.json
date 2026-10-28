@@ -1,0 +1,190 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "metaplectic-commutant-20261021",
+  "description": "Scalarity of the actual full L² Schrödinger commutant through compactly integrated operators; exact ambient scalar kernel and centrality of the derived kernel. The order-two kernel and its nontriviality are subsequent goals.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.integratedSchrodinger_integrable",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integratedSchrodinger_add",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integratedSchrodinger_smul",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integratedSchrodinger_norm_le",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integratedSchrodinger",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integratedSchrodinger_commute",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integratedSchrodinger_inner_test",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localInverseModulationParameter",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localTranslationParameter",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localInverseModulationParameter_continuous",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localTranslationParameter_continuous",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.schwartzMultiplicationL2",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.schwartzMultiplicationL2_apply_test",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.schwartzConvolutionL2",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_schwartz_difference_cutoff",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.schwartz_rankOne_factorization",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.schrodinger_commute_rankOne",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localSchrodinger_commutant_scalar",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localSchrodingerCommutant_eq_scalar",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerProjection_ker_eq_scalar_range",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerKernel_scalar",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerKernel_central",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integratedSchrodinger_integrable"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integratedSchrodinger_add"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integratedSchrodinger_smul"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integratedSchrodinger_norm_le"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integratedSchrodinger_commute"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integratedSchrodinger_inner_test"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localInverseModulationParameter_continuous"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localTranslationParameter_continuous"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "schwartzMultiplicationL2_apply_test"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "exists_schwartz_difference_cutoff"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "schwartz_rankOne_factorization"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "schrodinger_commute_rankOne"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localSchrodinger_commutant_scalar"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localSchrodingerCommutant_eq_scalar"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerProjection_ker_eq_scalar_range"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "derivedIntertwinerKernel_scalar"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "derivedIntertwinerKernel_central"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/metaplectic-commutant.json",
+    "docs/tasks/metaplectic-commutant/PLAN.md"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "original_baseline_root": "/private/tmp/char2theta-symplectic-action-20261021/candidate",
+  "review_root": "/private/tmp/char2theta-review-symplectic-action-20261021/project-v2",
+  "original_baseline_sha256": "053db137c80aaf1d9169423b1fa3e9885623250a870ac69837ede2f604e87488",
+  "rebound_baseline_sha256": "9781c4b296ccc9e445284b66e0726ba66399338725cef1529a0e3d261afd0b67",
+  "changed_baseline_keys": [
+    "root"
+  ],
+  "trusted_files_verified": {
+    "checker.py": "4b2204c077dc971257b9b86e2a6e7ba479b2593fa60e60c79217b9732ce46758",
+    "Inspect.lean": "4363da3399d4b5a36af1677629c2507265f06e1141e1f26dbb2771051e92fa04",
+    "Audit.lean": "a5b23dbd2e19aba66953d744c0d2cc43a5511f9bce83e7bc94b6545d6185cf31"
+  },
+  "candidate_source_matches_copy": {
+    "Char2Theta.lean": true,
+    "Char2Theta/Section1/Clifford.lean": true,
+    "Char2Theta/Section1/DyadicArithmetic.lean": true,
+    "Char2Theta/Section1/DyadicCharacter.lean": true,
+    "Char2Theta/Section1/DyadicFourier.lean": true,
+    "Char2Theta/Section1/DyadicLatticeModel.lean": true,
+    "Char2Theta/Section1/DyadicWeil.lean": true,
+    "Char2Theta/Section1/FiniteBasics.lean": true
+  },
+  "fresh_project_build": true,
+  "cached_dependency_packages": "/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages",
+  "final_run": "/private/tmp/char2theta-review-symplectic-action-20261021/trusted-v2/runs/20261021-131110-b547db6e/result.json",
+  "full_check_status": "VERIFIED",
+  "all_contract_files_match_verified_copy": true,
+  "reproduction": {
+    "full_check": [
+      "python3",
+      "/private/tmp/char2theta-review-symplectic-action-20261021/trusted-v2/checker.py",
+      "check",
+      "--root",
+      "/private/tmp/char2theta-review-symplectic-action-20261021/project-v2",
+      "--state",
+      "/private/tmp/char2theta-review-symplectic-action-20261021/trusted-v2",
+      "--timeout",
+      "1200"
+    ],
+    "semantic_check": [
+      "lake",
+      "env",
+      "lean",
+      "docs/tasks/symplectic-heisenberg/IndependentChecks.lean"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "Char2Theta/Section1/DyadicWeil.lean": "499ece5432d453da4040b3c38d3e32b93d991bb845cfc97816fc46dc0d22bb27",
+  "README.md": "4230cda5abd3499d86e0be857b692da4e648066ce8e1e78d88abbbe975fa1b47",
+  "harness/tasks.json": "44d72eb55eac3bc7d8519c1664184980696c1f8df182d062feea93ffd565c194",
+  "harness/tasks/weil-index-identities.json": "b8a0a9aabdcfabe91d6f039e24b5cb64b4d74a5648866dd37d4af429bdc26a4c",
+  "docs/tasks/weil-index-identities/PLAN.md": "389e68efadccef22312dc9f58cc1c96b234efdcf2d101c738bc93f2af890fb83",
+  "docs/tasks/weil-index-identities/STATUS.md": "b68dd4139d3e1e0567970b8571312d8f76dc175369802aaab16d91c60f8d497e"
+}

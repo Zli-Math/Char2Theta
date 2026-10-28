@@ -1,0 +1,52 @@
+{
+  "task": "metaplectic-derived-roots-20261021",
+  "status": "VERIFIED",
+  "source_sha256": "c06973018e875e399e5b1aaa6b3a7db975969a3fb1177614c8264bcf0d110a52",
+  "task_sha256": "5d3c1e8d1c6392104174e713a4e3646352c16c28544c63a2be33a631067ec2ec",
+  "plan_sha256": "0a125e26b5c27686cd111ad1d6ba34e989c8020f824f03c36ecc2d0b58f19543",
+  "pdf_sha256": "72b87df00a4f1026d83162ae55318ec7918fc45fd164556b5bdcb7086c8cfddc",
+  "target_count": 29,
+  "editable_theorem_proofs": 15,
+  "audited_project_declarations": 1472,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "candidate_external_state": "/private/tmp/char2theta-metaplectic-20261021/trusted-v1",
+  "candidate_baseline_sha256": "0f9ecaec277b7d6212d91f90a99080353cc74b518a65cfc8a5553354ea9e595a",
+  "delivery_external_state": "/Users/zheli/科研/AI4MATH/review/char2theta_metaplectic_derived_20261021/trusted-v1",
+  "delivery_baseline_sha256": "9eeaa73824e1e6a58362113bfd7c3242afddc10bbc8edca4adf1e30b6d5055fb",
+  "relocation_changed_fields": [
+    "baseline.root"
+  ],
+  "trusted_files": {
+    "checker.py": "4b2204c077dc971257b9b86e2a6e7ba479b2593fa60e60c79217b9732ce46758",
+    "Inspect.lean": "4363da3399d4b5a36af1677629c2507265f06e1141e1f26dbb2771051e92fa04",
+    "Audit.lean": "a5b23dbd2e19aba66953d744c0d2cc43a5511f9bce83e7bc94b6545d6185cf31"
+  },
+  "check_run": "/private/tmp/char2theta-metaplectic-20261021/trusted-v1/runs/20261021-133149-f91e517a",
+  "check_result": "check-result.json",
+  "source_lsp": "lsp-diagnostics.json",
+  "semantic_check": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "docs/tasks/metaplectic-derived/Checks.lean"
+    ],
+    "exit_code": 0,
+    "source_sha256": "bd55bff3e6c240703f01e90ff56d7af9545fb8a4c9fbf7f73cea0b7ae0d021bf",
+    "log_sha256": "6ec925fabaabdeed5cd7f177d4e5458947db9f0d547cc7e332cb9354ebeb3fad",
+    "diagnostics": "semantic-lsp-diagnostics.json"
+  },
+  "scope": "Concrete unitary intertwining pairs, actual derived subgroup, upper/lower quadratic lift membership, and the standard Weyl root-word scalar.",
+  "remaining": [
+    "Surjectivity of derived projection to the full symplectic group",
+    "Kernel exactly {+1,-1} and genuine central action",
+    "Topological double covering",
+    "Identification with the literature model and all canonical lifts"
+  ],
+  "independent_review": "See REVIEW.md and the independent evidence files; this author validation does not substitute for independent review.",
+  "git_actions": "No commit or push."
+}

@@ -1,0 +1,16 @@
+{
+  "source_changes_since_full_independent_run": [
+    {
+      "path": "/tasks/3/status",
+      "before": "in_progress",
+      "after": "proved"
+    },
+    {
+      "path": "/tasks/4/scope",
+      "before": "具体导出群、二次根提升及标准 Weyl 根词已开展；投影满射、二重核和完整规范提升识别仍待证明",
+      "after": "具体导出群、二次根提升及标准 Weyl 根词已证明；投影满射、二重核和完整规范提升识别仍待证明"
+    }
+  ],
+  "other_recorded_source_hashes_unchanged": true,
+  "final_task_board_sha256": "75291e1218e9be09e06154212ada6c5a108ac500ce5e0cdd80deb4730be7f59d"
+}

@@ -1,0 +1,7 @@
+'Char2Theta.Dyadic.heisenbergSymplecticAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Theta.Dyadic.heisenbergSymplecticAction_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Theta.Dyadic.continuous_heisenbergSymplecticAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Theta.Dyadic.localFourierL2_symplectic_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Theta.Dyadic.quadraticPhaseL2_symplectic_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Theta.Dyadic.localHeisenberg_mem_center_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Char2Theta.Dyadic.heisenbergSymplecticAction_fix_center' depends on axioms: [propext, Classical.choice, Quot.sound]

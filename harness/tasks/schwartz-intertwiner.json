@@ -1,0 +1,154 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "schwartz-intertwiner-20261028",
+  "description": "Unconditional Schwartz\u2013Bruhat action of every actual unitary intertwining pair; the metaplectic kernel theorem remains required. Integral-preimage lattice stability and representation are included.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.localIntertwiner_test_exists",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartzMap_toL2",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartzMap_one",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartzMap_mul",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartz_injective",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartz_scalar",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartz_fourier",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartz_upper",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartz_covariance",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.mem_lattice_iff_heisenberg_fixed",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticAction_integral",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenbergSymplecticAction_lattice",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwiner_lattice_stable",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralIntertwinerLatticeRepresentation_apply",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralDerivedIntertwinerLatticeRepresentation_apply",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwiner_test_exists"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerSchwartzMap_toL2"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerSchwartzMap_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerSchwartzMap_mul"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerSchwartz_injective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerSchwartz_scalar"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerSchwartz_fourier"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerSchwartz_upper"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwinerSchwartz_covariance"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "mem_lattice_iff_heisenberg_fixed"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "symplecticAction_integral"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "heisenbergSymplecticAction_lattice"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "localIntertwiner_lattice_stable"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integralIntertwinerLatticeRepresentation_apply"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "integralDerivedIntertwinerLatticeRepresentation_apply"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/schwartz-intertwiner.json",
+    "docs/tasks/schwartz-intertwiner/PLAN.md"
+  ]
+}

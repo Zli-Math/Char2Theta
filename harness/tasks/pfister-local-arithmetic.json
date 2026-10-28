@@ -1,0 +1,58 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "pfister-local-arithmetic-20261027",
+  "description": "Arithmetic prerequisites for the Pfister square formula; the arbitrary-coefficient Pfister formula and multiplicativity remain the original unresolved goals.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.exists_small_quadratic_root",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.anisotropic_polar_norm_sq_le",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    },
+    {
+      "name": "Char2Theta.Dyadic.anisotropic_norm_add_le_max",
+      "module": "Char2Theta.Section1.DyadicWeil"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "exists_small_quadratic_root"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "anisotropic_polar_norm_sq_le"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicWeil.lean",
+      "declaration": "anisotropic_norm_add_le_max"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/pfister-local-arithmetic.json",
+    "docs/tasks/pfister-local-arithmetic/PLAN.md"
+  ]
+}

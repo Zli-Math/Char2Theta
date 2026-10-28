@@ -1,0 +1,23 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"partial\": false,\n  \"still_elaborating_lines\": null,\n  \"success\": true,\n  \"timed_out\": false,\n  \"items\": [],\n  \"failed_dependencies\": []\n}",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structured_content": {
+    "result": {
+      "partial": false,
+      "still_elaborating_lines": null,
+      "success": true,
+      "timed_out": false,
+      "items": [],
+      "failed_dependencies": []
+    }
+  },
+  "is_error": false,
+  "result_type": "complete"
+}

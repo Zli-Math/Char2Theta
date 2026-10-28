@@ -1,0 +1,45 @@
+{
+  "partial": false,
+  "still_elaborating_lines": null,
+  "success": true,
+  "timed_out": false,
+  "items": [
+    {
+      "severity": "info",
+      "message": "'Char2Theta.Dyadic.localIntertwinerGroup' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "line": 53,
+      "column": 1,
+      "lean_tags": null,
+      "category": "diagnostic",
+      "hint": null
+    },
+    {
+      "severity": "info",
+      "message": "'Char2Theta.Dyadic.localIntertwinerScalar_injective' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "line": 54,
+      "column": 1,
+      "lean_tags": null,
+      "category": "diagnostic",
+      "hint": null
+    },
+    {
+      "severity": "info",
+      "message": "'Char2Theta.Dyadic.localIntertwinerUpper_mem_derived' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "line": 55,
+      "column": 1,
+      "lean_tags": null,
+      "category": "diagnostic",
+      "hint": null
+    },
+    {
+      "severity": "info",
+      "message": "'Char2Theta.Dyadic.derivedIntertwinerWeyl_operator' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "line": 56,
+      "column": 1,
+      "lean_tags": null,
+      "category": "diagnostic",
+      "hint": null
+    }
+  ],
+  "failed_dependencies": []
+}

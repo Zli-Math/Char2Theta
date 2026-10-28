@@ -1,0 +1,108 @@
+{
+  "schema": "char2theta-run/v1",
+  "status": "VERIFIED",
+  "root": "/private/tmp/char2theta-independent-review-20261021/project",
+  "state": "/private/tmp/char2theta-independent-review-20261021/trusted",
+  "events": [
+    {
+      "stage": "inspect-commands",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-independent-review-20261021/trusted/Inspect.lean",
+        "commands",
+        "Char2Theta/Section1/DyadicWeil.lean"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "inspect-imports",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-independent-review-20261021/trusted/Inspect.lean",
+        "imports",
+        "Char2Theta.lean",
+        "Char2Theta/Section1/Clifford.lean",
+        "Char2Theta/Section1/DyadicArithmetic.lean",
+        "Char2Theta/Section1/DyadicCharacter.lean",
+        "Char2Theta/Section1/DyadicFourier.lean",
+        "Char2Theta/Section1/DyadicLatticeModel.lean",
+        "Char2Theta/Section1/DyadicWeil.lean",
+        "Char2Theta/Section1/FiniteBasics.lean"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "inspect-environment",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-independent-review-20261021/trusted/Inspect.lean",
+        "environment",
+        "Char2Theta",
+        "Char2Theta",
+        "Char2Theta.Dyadic.exists_symmetric_pivot",
+        "Char2Theta.Dyadic.symplectic_exists_symmetric_pivot",
+        "Char2Theta.Dyadic.symplectic_diagonal_mul",
+        "Char2Theta.Dyadic.symplectic_diagonal_mem_of_isSymm",
+        "Char2Theta.Dyadic.transvection_mul_swap_isSymm",
+        "Char2Theta.Dyadic.symplectic_diagonal_mem",
+        "Char2Theta.Dyadic.symplectic_mem_of_upper_left_isUnit",
+        "Char2Theta.Dyadic.symplectic_mem_of_upper_lower",
+        "Char2Theta.Dyadic.quadraticPolarMap_matrix",
+        "Char2Theta.Dyadic.symplecticQuadraticShear_matrix",
+        "Char2Theta.Dyadic.symplecticWeyl_matrix",
+        "Char2Theta.Dyadic.localIntertwinerLower_projection_matrix",
+        "Char2Theta.Dyadic.derivedIntertwinerProjection_surjective",
+        "Char2Theta.Dyadic.localIntertwinerProjection_surjective",
+        "Char2Theta.Dyadic.conductor_four_ne_one",
+        "Char2Theta.Dyadic.character_pairing_separates",
+        "Char2Theta.Dyadic.localSchrodingerL2Unitary_center_eq_one_iff",
+        "Char2Theta.Dyadic.localSchrodingerL2Unitary_eq_one_iff",
+        "Char2Theta.Dyadic.localSchrodingerL2Unitary_label_eq_of_eq",
+        "Char2Theta.Dyadic.localIntertwinerOperator_injective",
+        "Char2Theta.Dyadic.localSchrodingerCommutant",
+        "Char2Theta.Dyadic.localIntertwinerProjection_eq_one_iff",
+        "Char2Theta.Dyadic.localIntertwinerKernelEquivCommutant",
+        "Char2Theta.Dyadic.derivedIntertwinerKernelOperator",
+        "Char2Theta.Dyadic.derivedIntertwinerKernelOperator_injective",
+        "Char2Theta.Dyadic.derivedIntertwinerKernelOperator_range",
+        "Char2Theta.Dyadic.derivedIntertwinerOperator_injective",
+        "Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv",
+        "Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv_mk"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "audit",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "/private/tmp/char2theta-independent-review-20261021/trusted/Audit.lean"
+      ],
+      "exit_code": 0,
+      "timed_out": false
+    }
+  ],
+  "error": null
+}

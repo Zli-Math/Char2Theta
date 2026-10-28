@@ -1,0 +1,26 @@
+test_added_hypothesis_rejected (test_harness.HarnessIntegration.test_added_hypothesis_rejected) ... ok
+test_candidate_audit_tamper_rejected (test_harness.HarnessIntegration.test_candidate_audit_tamper_rejected) ... ok
+test_candidate_checker_tamper_rejected_by_snapshot (test_harness.HarnessIntegration.test_candidate_checker_tamper_rejected_by_snapshot) ... ok
+test_cannot_overwrite_baseline (test_harness.HarnessIntegration.test_cannot_overwrite_baseline) ... ok
+test_changed_elaborated_type_checked_after_build (test_harness.HarnessIntegration.test_changed_elaborated_type_checked_after_build) ... ok
+test_context_change_rejected (test_harness.HarnessIntegration.test_context_change_rejected) ... ok
+test_custom_axiom_rejected_by_original_audit (test_harness.HarnessIntegration.test_custom_axiom_rejected_by_original_audit) ... ok
+test_definition_change_rejected (test_harness.HarnessIntegration.test_definition_change_rejected) ... ok
+test_helper_does_not_pollute_frozen_vendor_inventory (test_harness.HarnessIntegration.test_helper_does_not_pollute_frozen_vendor_inventory) ... ok
+test_invalid_syntax_fails_closed (test_harness.HarnessIntegration.test_invalid_syntax_fails_closed) ... ok
+test_new_unimported_file_rejected (test_harness.HarnessIntegration.test_new_unimported_file_rejected) ... ok
+test_positive_proof_edit (test_harness.HarnessIntegration.test_positive_proof_edit) ... ok
+test_removed_import_rejected (test_harness.HarnessIntegration.test_removed_import_rejected) ... ok
+test_removed_target_checked_after_build (test_harness.HarnessIntegration.test_removed_target_checked_after_build) ... ok
+test_sorry_rejected_by_real_axiom_audit (test_harness.HarnessIntegration.test_sorry_rejected_by_real_axiom_audit) ... ok
+test_standalone_delivery_file_rejected (test_harness.HarnessIntegration.test_standalone_delivery_file_rejected) ... ok
+test_symlink_contract_input_rejected (test_harness.HarnessIntegration.test_symlink_contract_input_rejected) ... ok
+test_symlink_source_directory_rejected_by_full_check (test_harness.HarnessIntegration.test_symlink_source_directory_rejected_by_full_check) ... ok
+test_symlink_vendor_directory_rejected_by_full_check (test_harness.HarnessIntegration.test_symlink_vendor_directory_rejected_by_full_check) ... ok
+test_timeout_records_command_and_incomplete_status (test_harness.HarnessIntegration.test_timeout_records_command_and_incomplete_status) ... ok
+test_unlisted_proof_change_rejected (test_harness.HarnessIntegration.test_unlisted_proof_change_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 64.317s
+
+OK

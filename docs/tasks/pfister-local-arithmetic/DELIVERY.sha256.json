@@ -1,0 +1,18 @@
+{
+  "schema": "char2theta-delivery-sha256/v1",
+  "date": "2026-10-27",
+  "project": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "user_goal_status": "incomplete: arbitrary-coefficient Pfister square-one formula and general multiplicativity of h not proved",
+  "files": {
+    "Char2Theta/Section1/DyadicWeil.lean": "b745368fd45405199c718134764857236bf558fff173b26432ea15b9610872df",
+    "README.md": "a7bf49a7a649b2dec2303b69217a3c46f59901c373bec90ef83090248e4a88fa",
+    "docs/tasks/pfister-local-arithmetic/PLAN.md": "82de80bc0910066975f878832b3d3a6e5d03a43cb5e22c90ba5b84b296181f5b",
+    "docs/tasks/pfister-local-arithmetic/REVIEW.md": "52ac256ae8ebb97ffdda5b5dcec818ef0f100b782f4624b0f1fec434646cf934",
+    "docs/tasks/pfister-local-arithmetic/REVIEW_TARGET.sha256.json": "582508aa1cdd42895b1b0ad109e1b81d62fbc543ecf5819c75a00454ec29e2b0",
+    "docs/tasks/pfister-local-arithmetic/STATUS.md": "a0b4fa9b619764159e8fc7448c27e7e0c15d1172e6f79f96f382745265cbf809",
+    "docs/tasks/pfister-local-arithmetic/VERIFICATION.json": "e0920357ddaaf02c0ed968739833c7731733d0b8772957bd504b7e2ca79eec34",
+    "harness/tasks/pfister-local-arithmetic.json": "0d16b6d0664604fe5f433e785fafc08433873f86a97ab3a45a568f9b15c3c32f"
+  },
+  "commit_created": false,
+  "pushed": false
+}

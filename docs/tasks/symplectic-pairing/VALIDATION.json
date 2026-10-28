@@ -1,0 +1,140 @@
+{
+  "date": "2026-10-20",
+  "task": "symplectic-pairing-20261020",
+  "trusted_state": "/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2",
+  "baseline_sha256": "b9f8db039c256c34980f59a6271b865c6d43aee978222b1c77f4a4ccc0fdd493",
+  "project_check": {
+    "command": "python3 /Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/checker.py check --root /Users/zheli/科研/AI4MATH/Char2Theta --state /Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2",
+    "exit_code": 0,
+    "record": "/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/runs/20261020-195145-b08f319d/result.json",
+    "result": {
+      "schema": "char2theta-run/v1",
+      "status": "VERIFIED",
+      "root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+      "state": "/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2",
+      "events": [
+        {
+          "stage": "inspect-commands",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--run",
+            "/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/Inspect.lean",
+            "commands",
+            "Char2Theta/Section1/DyadicLatticeModel.lean"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        },
+        {
+          "stage": "inspect-imports",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--run",
+            "/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/Inspect.lean",
+            "imports",
+            "Char2Theta.lean",
+            "Char2Theta/Section1/Clifford.lean",
+            "Char2Theta/Section1/DyadicArithmetic.lean",
+            "Char2Theta/Section1/DyadicCharacter.lean",
+            "Char2Theta/Section1/DyadicFourier.lean",
+            "Char2Theta/Section1/DyadicLatticeModel.lean",
+            "Char2Theta/Section1/DyadicWeil.lean",
+            "Char2Theta/Section1/FiniteBasics.lean"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        },
+        {
+          "stage": "build",
+          "command": [
+            "lake",
+            "build"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        },
+        {
+          "stage": "inspect-environment",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "--run",
+            "/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/Inspect.lean",
+            "environment",
+            "Char2Theta",
+            "Char2Theta",
+            "Char2Theta.Dyadic.pairingForm_apply",
+            "Char2Theta.Dyadic.preserves_pairing_iff_matrix",
+            "Char2Theta.Dyadic.symplecticAction_matrix",
+            "Char2Theta.Dyadic.symplecticAction_preserves_pairing"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        },
+        {
+          "stage": "audit",
+          "command": [
+            "lake",
+            "env",
+            "lean",
+            "/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/Audit.lean"
+          ],
+          "exit_code": 0,
+          "timed_out": false
+        }
+      ],
+      "error": null
+    }
+  },
+  "skeleton_negative_audit": {
+    "exit_code": 1,
+    "record": "/Users/zheli/科研/AI4MATH/review/char2theta_pairing_20261020/trusted-v2/runs/20261020-194747-dac5a1dc/result.json",
+    "status": "REJECTED",
+    "reason": "sorryAx",
+    "log": "pairing-skeleton-audit.log"
+  },
+  "single_file": {
+    "command": "lake env lean Char2Theta/Section1/DyadicLatticeModel.lean",
+    "exit_code": 0,
+    "log": "pairing-file.log"
+  },
+  "usage_checks": {
+    "command": "lake env lean docs/tasks/symplectic-pairing/Checks.lean",
+    "exit_code": 0,
+    "examples": 9,
+    "log": "pairing-usage.log"
+  },
+  "lsp": {
+    "diagnostics": "lsp-diagnostics.json",
+    "errors": 0,
+    "warnings": 0,
+    "used_successfully": [
+      "lean_goal",
+      "lean_local_search",
+      "lean_diagnostic_messages"
+    ],
+    "multi_attempt": "A multiline insertion gave a parse error; a second attempt did not return and was interrupted. Proofs were checked by direct edits, live diagnostics, the Lean compiler and the frozen full gate."
+  },
+  "scope": "Original pairing / matrix-group bridge and its standard linear action only; no metaplectic double cover, canonical lifts, full Heisenberg symplectic action, Weil representation or tau_L claimed.",
+  "preservation": "Every pre-existing Lean declaration is byte-identical; existing toolchain, locks, Audit.lean, checker and vendor unchanged.",
+  "limits": [
+    "Existing dependency caches reused; Mathlib not rebuilt from empty caches.",
+    "External state custody is unchanged; no hostile-code OS isolation claimed."
+  ],
+  "files_touched": [
+    "Char2Theta/Section1/DyadicLatticeModel.lean",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/symplectic-pairing.json",
+    "docs/tasks/symplectic-pairing/"
+  ],
+  "scratch_files_created": [
+    ".harness/PairingDraft.lean (removed after use)",
+    "/private/tmp/char2theta-pairing-20261020/ (PDF excerpts/rendering and MCP client/results)"
+  ]
+}

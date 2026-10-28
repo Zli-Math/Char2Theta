@@ -1,0 +1,24 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "project-integrity-20261020",
+  "description": "冻结当前已完成形式化的全部源码，验证基础目标和项目验收链。",
+  "mode": "integrity",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {"name": "Char2Theta.equation_1_1", "module": "Char2Theta.Section1.Clifford"},
+    {"name": "Char2Theta.Dyadic.pairing", "module": "Char2Theta.Section1.DyadicLatticeModel"},
+    {"name": "Char2Theta.Dyadic.localFourierOperator_sq", "module": "Char2Theta.Section1.DyadicFourier"},
+    {"name": "Char2Theta.Dyadic.localSchrodingerRepresentation", "module": "Char2Theta.Section1.DyadicWeil"},
+    {"name": "Char2Theta.Dyadic.localSchrodingerL2_stronglyContinuous", "module": "Char2Theta.Section1.DyadicWeil"}
+  ],
+  "editable_proofs": [],
+  "protected_files": [
+    "lean-toolchain", "lakefile.toml", "lake-manifest.json", "Audit.lean", "AGENTS.md",
+    "scripts/check.sh", "scripts/harness.py", "harness/Inspect.lean",
+    "harness/tasks/project-integrity.json", "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml", "harness/lsp/uv.lock", "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh", "scripts/codex-proof.py", ".codex/config.toml", ".agents/skills/char2theta-proof/SKILL.md"
+  ]
+}

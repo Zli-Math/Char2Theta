@@ -1,0 +1,59 @@
+import Char2Theta
+#check @Char2Theta.Dyadic.exists_symmetric_pivot
+#print axioms Char2Theta.Dyadic.exists_symmetric_pivot
+#check @Char2Theta.Dyadic.symplectic_exists_symmetric_pivot
+#print axioms Char2Theta.Dyadic.symplectic_exists_symmetric_pivot
+#check @Char2Theta.Dyadic.symplectic_diagonal_mul
+#print axioms Char2Theta.Dyadic.symplectic_diagonal_mul
+#check @Char2Theta.Dyadic.symplectic_diagonal_mem_of_isSymm
+#print axioms Char2Theta.Dyadic.symplectic_diagonal_mem_of_isSymm
+#check @Char2Theta.Dyadic.transvection_mul_swap_isSymm
+#print axioms Char2Theta.Dyadic.transvection_mul_swap_isSymm
+#check @Char2Theta.Dyadic.symplectic_diagonal_mem
+#print axioms Char2Theta.Dyadic.symplectic_diagonal_mem
+#check @Char2Theta.Dyadic.symplectic_mem_of_upper_left_isUnit
+#print axioms Char2Theta.Dyadic.symplectic_mem_of_upper_left_isUnit
+#check @Char2Theta.Dyadic.symplectic_mem_of_upper_lower
+#print axioms Char2Theta.Dyadic.symplectic_mem_of_upper_lower
+#check @Char2Theta.Dyadic.quadraticPolarMap_matrix
+#print axioms Char2Theta.Dyadic.quadraticPolarMap_matrix
+#check @Char2Theta.Dyadic.symplecticQuadraticShear_matrix
+#print axioms Char2Theta.Dyadic.symplecticQuadraticShear_matrix
+#check @Char2Theta.Dyadic.symplecticWeyl_matrix
+#print axioms Char2Theta.Dyadic.symplecticWeyl_matrix
+#check @Char2Theta.Dyadic.localIntertwinerLower_projection_matrix
+#print axioms Char2Theta.Dyadic.localIntertwinerLower_projection_matrix
+#check @Char2Theta.Dyadic.derivedIntertwinerProjection_surjective
+#print axioms Char2Theta.Dyadic.derivedIntertwinerProjection_surjective
+#check @Char2Theta.Dyadic.localIntertwinerProjection_surjective
+#print axioms Char2Theta.Dyadic.localIntertwinerProjection_surjective
+#check @Char2Theta.Dyadic.conductor_four_ne_one
+#print axioms Char2Theta.Dyadic.conductor_four_ne_one
+#check @Char2Theta.Dyadic.character_pairing_separates
+#print axioms Char2Theta.Dyadic.character_pairing_separates
+#check @Char2Theta.Dyadic.localSchrodingerL2Unitary_center_eq_one_iff
+#print axioms Char2Theta.Dyadic.localSchrodingerL2Unitary_center_eq_one_iff
+#check @Char2Theta.Dyadic.localSchrodingerL2Unitary_eq_one_iff
+#print axioms Char2Theta.Dyadic.localSchrodingerL2Unitary_eq_one_iff
+#check @Char2Theta.Dyadic.localSchrodingerL2Unitary_label_eq_of_eq
+#print axioms Char2Theta.Dyadic.localSchrodingerL2Unitary_label_eq_of_eq
+#check @Char2Theta.Dyadic.localIntertwinerOperator_injective
+#print axioms Char2Theta.Dyadic.localIntertwinerOperator_injective
+#check @Char2Theta.Dyadic.localSchrodingerCommutant
+#print axioms Char2Theta.Dyadic.localSchrodingerCommutant
+#check @Char2Theta.Dyadic.localIntertwinerProjection_eq_one_iff
+#print axioms Char2Theta.Dyadic.localIntertwinerProjection_eq_one_iff
+#check @Char2Theta.Dyadic.localIntertwinerKernelEquivCommutant
+#print axioms Char2Theta.Dyadic.localIntertwinerKernelEquivCommutant
+#check @Char2Theta.Dyadic.derivedIntertwinerKernelOperator
+#print axioms Char2Theta.Dyadic.derivedIntertwinerKernelOperator
+#check @Char2Theta.Dyadic.derivedIntertwinerKernelOperator_injective
+#print axioms Char2Theta.Dyadic.derivedIntertwinerKernelOperator_injective
+#check @Char2Theta.Dyadic.derivedIntertwinerKernelOperator_range
+#print axioms Char2Theta.Dyadic.derivedIntertwinerKernelOperator_range
+#check @Char2Theta.Dyadic.derivedIntertwinerOperator_injective
+#print axioms Char2Theta.Dyadic.derivedIntertwinerOperator_injective
+#check @Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv
+#print axioms Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv
+#check @Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv_mk
+#print axioms Char2Theta.Dyadic.derivedIntertwinerQuotientEquiv_mk

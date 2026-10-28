@@ -1,0 +1,66 @@
+{
+  "schema": "char2theta-delivery-verification/v1",
+  "date": "2026-10-27",
+  "project": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "git_head": "ce6f2d755f7cf215d2549eae88d4fa5e5203cd9c",
+  "user_goal_status": "incomplete: arbitrary-coefficient Pfister square-one formula and general multiplicativity of h not proved",
+  "verified_scope": "Three auxiliary arithmetic theorems: small quadratic root, anisotropic polar bound, anisotropic ultrametric inequality",
+  "source_sha256": "b745368fd45405199c718134764857236bf558fff173b26432ea15b9610872df",
+  "lean": "4.32.0",
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "candidate_status": "VERIFIED",
+  "final_status": "VERIFIED",
+  "modules": 8,
+  "targets": 3,
+  "audited_project_declarations": 1654,
+  "allowed_transitive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lsp_final_diagnostics": "No errors or warnings in requested range starting at line 4260; whole-file validation by full checker.",
+  "lsp_transport": "Exit 0, no cleanup warning.",
+  "candidate_run": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_local_arithmetic_20261027/candidate-trusted-v1/runs/20261027-160939-9f898771/result.json",
+  "independent_review": "REVIEW.md: auxiliary proofs reviewed; original goals remain incomplete (P1)",
+  "commit_created": false,
+  "pushed": false,
+  "changed_original_files": [
+    "Char2Theta/Section1/DyadicWeil.lean",
+    "README.md"
+  ],
+  "unexpected_original_changes": [],
+  "final_run": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_local_arithmetic_20261027/trusted-final/runs/20261027-162130-92cba52a/result.json",
+  "active_state": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_local_arithmetic_20261027/trusted-final",
+  "original_snapshot": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_local_arithmetic_20261027/original",
+  "lsp_session": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_local_arithmetic_20261027/lsp-session.jsonl",
+  "independent_review_check": "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_local_arithmetic_20261027/reviewer/lean-check.log",
+  "baseline_comparison": {
+    "task": true,
+    "source_files": true,
+    "targets": true,
+    "trusted_files": true,
+    "nonproof_contracts_equal": true,
+    "full_source_hash_changes": [
+      "Char2Theta/Section1/DyadicWeil.lean"
+    ],
+    "source_hash_change_reason": "Original frozen skeleton versus completed editable proof bodies; skeleton_sha256 and proof allowlists are identical."
+  },
+  "original_files_checked": 363,
+  "installed_sources_identical_to_verified_candidate": [
+    "Char2Theta/Section1/DyadicArithmetic.lean",
+    "Char2Theta/Section1/DyadicFourier.lean",
+    "Char2Theta/Section1/FiniteBasics.lean",
+    "Char2Theta/Section1/DyadicLatticeModel.lean",
+    "Char2Theta/Section1/DyadicWeil.lean",
+    "Char2Theta/Section1/DyadicCharacter.lean",
+    "Char2Theta/Section1/Clifford.lean",
+    "Char2Theta.lean"
+  ],
+  "cross_root_contract_attempt": {
+    "status": "REJECTED before source checking: frozen baseline bound to candidate path",
+    "evidence": [
+      "/Users/zheli/科研/AI4MATH/review/char2theta_pfister_local_arithmetic_20261027/cross-root-contract-attempt.json"
+    ],
+    "resolution": "No baseline was edited. Original candidate full checker is VERIFIED; all installed Lean sources are byte-identical to that candidate; proof allowlists, non-proof skeleton hashes, targets and protected file hashes match the separately verified actual-root baseline."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": "derived-sign-20261028-v6",
+  "files": {
+    "Char2Theta/Section1/DyadicPfister.lean": "1bb90562650a7d6ff92397712003334246fcfada27aad261c58598f2500db196",
+    "Char2Theta/Section1/DyadicMetaplectic.lean": "2ef587b64a3e2bd07f5d4a390ab7cc3221b28a98d64520cf8fd89eadad146581",
+    "README.md": "83c939ce0054a4c383ae4bf0b2a0ba04b489c283956e9a889c168ce1b1596870",
+    "harness/tasks.json": "329e3e1e9ec4430363f638e03849ad8c40ead6d928671e54be5d9e30b4aac494",
+    "harness/tasks/derived-sign.json": "0d5e4bf6858af03afde85d0883cdbfad1ab5957490f7323e107ae8fa66729fad",
+    "docs/tasks/derived-sign/PLAN.md": "b74db4274397623eb03130ba1e04578df2e2f97c15f2d308c002cc5e5a6542f5",
+    "docs/tasks/derived-sign/STATUS.md": "13cacda323bee54b0964ac31a424e1032cfa300f628b6bddd7eb0eb97055ecf1"
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "file": "Char2Theta/Section1/Clifford.lean",
+    "commands": 225
+  },
+  {
+    "file": "Char2Theta/Section1/DyadicArithmetic.lean",
+    "commands": 146
+  },
+  {
+    "file": "Char2Theta/Section1/DyadicCharacter.lean",
+    "commands": 98
+  },
+  {
+    "file": "Char2Theta/Section1/DyadicFourier.lean",
+    "commands": 190
+  },
+  {
+    "file": "Char2Theta/Section1/DyadicLatticeModel.lean",
+    "commands": 190
+  },
+  {
+    "file": "Char2Theta/Section1/DyadicWeil.lean",
+    "commands": 260
+  },
+  {
+    "file": "Char2Theta/Section1/FiniteBasics.lean",
+    "commands": 68
+  }
+]

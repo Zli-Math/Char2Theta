@@ -1,0 +1,23 @@
+{
+  "schema": "char2theta-run/v1",
+  "status": "REJECTED",
+  "root": "/private/tmp/char2theta-metaplectic-20261021/review-independent",
+  "state": "/private/tmp/char2theta-metaplectic-20261021/review-trusted",
+  "events": [
+    {
+      "stage": "inspect-commands",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--run",
+        "/private/tmp/char2theta-metaplectic-20261021/review-trusted/Inspect.lean",
+        "commands",
+        "Char2Theta/Section1/DyadicWeil.lean"
+      ],
+      "exit_code": 1,
+      "timed_out": false
+    }
+  ],
+  "error": "inspect-commands: exit 1\nharness inspector: unknown module prefix 'Char2Theta'\n\nNo directory 'Char2Theta' or file 'Char2Theta.olean' in the search path entries:\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/Cli/.lake/build/lib/lean\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/batteries/.lake/build/lib/lean\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/Qq/.lake/build/lib/lean\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/aesop/.lake/build/lib/lean\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/proofwidgets/.lake/build/lib/lean\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/importGraph/.lake/build/lib/lean\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/plausible/.lake/build/lib/lean\n/Users/zheli/科研/AI4MATH/Char2Theta/.lake/packages/mathlib/.lake/build/lib/lean\n/private/tmp/char2theta-metaplectic-20261021/review-independent/.lake/build/lib/lean\n/Users/zheli/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean\n/Users/zheli/.elan/toolchains/leanprover--lean4---v4.32.0/lib/lean\n"
+}

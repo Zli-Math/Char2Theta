@@ -1,0 +1,6 @@
+PASS contract
+PASS static-coverage (8 modules)
+PASS build
+PASS final-environment (24 targets)
+Audited 1395 declarations from Char2Theta modules (including private and generated declarations): only propext, Classical.choice, Quot.sound allowed.
+VERIFIED: /private/tmp/char2theta-symplectic-action-20261021/trusted-v2/runs/20261021-130915-0dc44735

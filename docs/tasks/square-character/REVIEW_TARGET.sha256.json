@@ -1,0 +1,12 @@
+{
+  "version": "square-character-20261028-v8",
+  "files": {
+    "Char2Theta.lean": "660c224589159baeacf47d2c97abb8c5f500f560d58cfb7401818bd2f2cf0238",
+    "Char2Theta/Section1/DyadicMetaplectic.lean": "3fa2dc3d238dd2683b853dd0a34e44a7a5f65a25e2b925d43d6653e79a553f5f",
+    "README.md": "9d347f0ca7efd94775f73b5e0a6666bdae3533695ca989a362a21b4f611dc569",
+    "harness/tasks.json": "44c984eff2aa375d717b999f52ffc63e0caa161f045a4c51906e975d7e18746b",
+    "harness/tasks/square-character.json": "36f91859b5202d36985676b0de8203c13492ce36ee2eb365576f5efcb0a5325f",
+    "docs/tasks/square-character/PLAN.md": "5279c49c2c351bdc387bb85c110d83e847ecd0ecefd83a6cef2c9fe1198fe58c",
+    "docs/tasks/square-character/STATUS.md": "edfb8bb8a9f18c4e537df0c60d2e0c602e6233f7269537e58790126600567e41"
+  }
+}

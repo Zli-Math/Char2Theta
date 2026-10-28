@@ -1,0 +1,30 @@
+localFourierL2_symplectic_covariance : ∀ (F : Type u_1) [inst : NormedField F] [inst_1 : NormedAlgebra ℚ_[2] F] (n : ℕ)
+  [inst_2 : FiniteDimensional ℚ_[2] F] [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)]
+  (ψ : AddChar F ℂˣ) (hψ : HasConductorFour (Integers F).toSubring ψ) (h : LocalHeisenberg F n) (u : ↥(LocalL2 F n)),
+  (localFourierL2 F n ψ hψ) ((localSchrodingerL2 F n ψ hψ h) u) =
+    (localSchrodingerL2 F n ψ hψ (((heisenbergSymplecticAction F n) (symplecticWeyl F n)) h))
+      ((localFourierL2 F n ψ hψ) u)
+linearChangeL2_symplectic_covariance : ∀ (F : Type u_1) [inst : NormedField F] [inst_1 : NormedAlgebra ℚ_[2] F] (n : ℕ)
+  [inst_2 : FiniteDimensional ℚ_[2] F] [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)]
+  (ψ : AddChar F ℂˣ) (hψ : HasConductorFour (Integers F).toSubring ψ) (e : (Fin n → F) ≃ₗ[F] Fin n → F)
+  (h : LocalHeisenberg F n) (u : ↥(LocalL2 F n)),
+  (linearChangeL2 F n e) ((localSchrodingerL2 F n ψ hψ h) u) =
+    (localSchrodingerL2 F n ψ hψ (((heisenbergSymplecticAction F n) (symplecticLinearChange F n e)) h))
+      ((linearChangeL2 F n e) u)
+quadraticPhaseL2_symplectic_covariance : ∀ (F : Type u_1) [inst : NormedField F] [inst_1 : NormedAlgebra ℚ_[2] F]
+  (n : ℕ) [inst_2 : FiniteDimensional ℚ_[2] F] [inst_3 : MeasurableSpace (Fin n → F)] [inst_4 : BorelSpace (Fin n → F)]
+  (ψ : AddChar F ℂˣ) (hψ : HasConductorFour (Integers F).toSubring ψ) (Q : QuadraticForm F (Fin n → F))
+  (h : LocalHeisenberg F n) (u : ↥(LocalL2 F n)),
+  (quadraticPhaseL2 F n ψ hψ Q) ((localSchrodingerL2 F n ψ hψ h) u) =
+    (localSchrodingerL2 F n ψ hψ (((heisenbergSymplecticAction F n) (symplecticQuadraticShear F n Q)) h))
+      ((quadraticPhaseL2 F n ψ hψ Q) u)
+'IndependentSymplecticReview.rankOnePolar_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentSymplecticReview.every_element_central_mod_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentSymplecticReview.centralCounterexample2_not_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IndependentSymplecticReview.centralCounterexample4_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentSymplecticReview.centralCounterexample4_not_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IndependentSymplecticReview.reversed_product_is_different' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,322 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "square-character-20261028",
+  "description": "Construct the square character on the actual intertwiner group and constrain its derived scalar kernel.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.linearTranspose_det",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.LocalQuadraticDatum.exists_diagonal_congr",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.diagonalQuadraticDatum_polar_det",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilIndex_sq_det",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_exists_simultaneous_symmetric_pivot",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_hom_of_thick_chart",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_bigCell_thick",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwiner_exists_unique_scalar",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerLinearChange_trans",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerLinearChange_upper",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerFourier_linearChange",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerFourier_quadratic_bruhat",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBigCell_thick",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.linearTranspose_matrix",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticLinearChange_matrix",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticQuadraticShear_polar_matrix",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_bruhat_matrix",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_bigCell_decomposition",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_bruhat_unique",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBruhatWord_mem_bigCell",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBigCell_exists_bruhat",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBruhatWord_scalar_unique",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerFourier_inv",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_quadraticDatum_of_isUnit_polar",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBruhatWord_mul_datum",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBruhatWord_mul",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilScalar_sq_det",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localWeilScalar_bruhat_square",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBigCellSquare_bruhat",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBigCellSquare_mul",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_localIntertwinerSquareCharacter",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSquareCharacter_scalar",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerDerived_scalar_sq",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerKernel_eq_one_or_neg_one",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSquareCharacter_unique",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSquareCharacter_upper",
+      "module": "Char2Theta.Section1.DyadicMetaplectic"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "linearTranspose_det"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "LocalQuadraticDatum.exists_diagonal_congr"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "diagonalQuadraticDatum_polar_det"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localWeilIndex_sq_det"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "symplectic_exists_simultaneous_symmetric_pivot"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "exists_hom_of_thick_chart"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "symplectic_bigCell_thick"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwiner_exists_unique_scalar"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerLinearChange_trans"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerLinearChange_upper"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerFourier_linearChange"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerFourier_quadratic_bruhat"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerBigCell_thick"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "linearTranspose_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "symplecticLinearChange_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "symplecticQuadraticShear_polar_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "symplectic_bruhat_matrix"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "symplectic_bigCell_decomposition"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "symplectic_bruhat_unique"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerBruhatWord_mem_bigCell"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerBigCell_exists_bruhat"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerBruhatWord_scalar_unique"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerFourier_inv"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "exists_quadraticDatum_of_isUnit_polar"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerBruhatWord_mul_datum"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerBruhatWord_mul"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localWeilScalar_sq_det"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localWeilScalar_bruhat_square"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerBigCellSquare_bruhat"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerBigCellSquare_mul"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "exists_localIntertwinerSquareCharacter"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerSquareCharacter_scalar"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerDerived_scalar_sq"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "derivedIntertwinerKernel_eq_one_or_neg_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerSquareCharacter_unique"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicMetaplectic.lean",
+      "declaration": "localIntertwinerSquareCharacter_upper"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/square-character.json",
+    "docs/tasks/square-character/PLAN.md"
+  ]
+}

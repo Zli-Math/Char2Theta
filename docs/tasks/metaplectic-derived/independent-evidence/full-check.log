@@ -1,0 +1,6 @@
+PASS contract
+PASS static-coverage (8 modules)
+PASS build
+PASS final-environment (29 targets)
+Audited 1472 declarations from Char2Theta modules (including private and generated declarations): only propext, Classical.choice, Quot.sound allowed.
+VERIFIED: /private/tmp/char2theta-metaplectic-20261021/review-reproduction/trusted/runs/20261021-133848-e5222b13

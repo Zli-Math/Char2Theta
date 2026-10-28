@@ -1,0 +1,14 @@
+{
+  "schema": "char2theta-review-target/v1",
+  "files": {
+    "Char2Theta/Section1/DyadicWeil.lean": "b745368fd45405199c718134764857236bf558fff173b26432ea15b9610872df",
+    "README.md": "a7bf49a7a649b2dec2303b69217a3c46f59901c373bec90ef83090248e4a88fa",
+    "docs/tasks/pfister-local-arithmetic/PLAN.md": "82de80bc0910066975f878832b3d3a6e5d03a43cb5e22c90ba5b84b296181f5b",
+    "docs/tasks/pfister-local-arithmetic/STATUS.md": "a0b4fa9b619764159e8fc7448c27e7e0c15d1172e6f79f96f382745265cbf809",
+    "harness/tasks/pfister-local-arithmetic.json": "0d16b6d0664604fe5f433e785fafc08433873f86a97ab3a45a568f9b15c3c32f",
+    "lean-toolchain": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e",
+    "lake-manifest.json": "b2463f1eb88a58669c907eead78567c2a98bbc14f97cf8d8bab48289e3eae2fb",
+    "lakefile.toml": "0f4423951dfe5a3a6b044508e8958b953c061a1a9e26e54914dced0d5f880341",
+    "Audit.lean": "a5b23dbd2e19aba66953d744c0d2cc43a5511f9bce83e7bc94b6545d6185cf31"
+  }
+}

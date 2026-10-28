@@ -1,0 +1,17 @@
+{
+  "schema": "char2theta-delivery/v1",
+  "root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "head": "ce6f2d755f7cf215d2549eae88d4fa5e5203cd9c",
+  "mathematical_goal": "incomplete; square character and c^2=1 remain unproved",
+  "files": {
+    "Char2Theta/Section1/DyadicWeil.lean": "499ece5432d453da4040b3c38d3e32b93d991bb845cfc97816fc46dc0d22bb27",
+    "README.md": "4230cda5abd3499d86e0be857b692da4e648066ce8e1e78d88abbbe975fa1b47",
+    "harness/tasks.json": "44d72eb55eac3bc7d8519c1664184980696c1f8df182d062feea93ffd565c194",
+    "harness/tasks/weil-index-identities.json": "b8a0a9aabdcfabe91d6f039e24b5cb64b4d74a5648866dd37d4af429bdc26a4c",
+    "docs/tasks/weil-index-identities/PLAN.md": "389e68efadccef22312dc9f58cc1c96b234efdcf2d101c738bc93f2af890fb83",
+    "docs/tasks/weil-index-identities/STATUS.md": "b68dd4139d3e1e0567970b8571312d8f76dc175369802aaab16d91c60f8d497e",
+    "docs/tasks/weil-index-identities/REVIEW_TARGET.sha256.json": "bcf7e9e144a5b7ad06ef4492ab86707d8b2b7ce5c7dcb0de7c7b2283b29992ab",
+    "docs/tasks/weil-index-identities/VERIFICATION.json": "79e16e79fe5c4068763a7fa118131063a5acfbd37082c89e04a3c6dc6647ba7c",
+    "docs/tasks/weil-index-identities/REVIEW.md": "7a2baa4bd931900baec53d5d025dede9ee29e130ccf26652e13bc6bf1d56cbbe"
+  }
+}

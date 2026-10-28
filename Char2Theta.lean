@@ -1,5 +1,5 @@
 import Char2Theta.Section1.Clifford
-import Char2Theta.Section1.DyadicWeil
+import Char2Theta.Section1.DyadicMetaplectic
 
 /-!
 # 第一节 Notation and conventions：总入口与阅读顺序
@@ -14,7 +14,9 @@ import Char2Theta.Section1.DyadicWeil
 * `DyadicCharacter`：局部拓扑、导子、有限核障碍及光滑特征存在性。
 * `DyadicLatticeModel`：紧开格、局部／有限函数模型、delta 基和根算子。
 * `DyadicFourier`：Fourier 积分、有限限制、自对偶归一化、反演和 Plancherel。
-* `DyadicWeil`：完整 L² 上的酉算子、Gaussian 积分、Weil 指数与具体酉群关系。
+* `DyadicWeil`：完整 L² 酉算子、Gaussian 与 Weil 关系、光滑 Schrödinger 表示及协变。
+* `DyadicPfister`：有限域二次型、各向异性整数格与 Pfister 指数的局部算术。
+* `DyadicMetaplectic`：Gaussian 正规分解、实际群的唯一平方特征及导出核二阶约束。
 
 完整 metaplectic 覆盖、Weil 表示及原文的 `τ_L` 仍属待完成内容。
 `Audit.lean` 单独检查所有项目声明的公理依赖。

@@ -1,0 +1,37 @@
+{
+  "original": {
+    "files": {
+      "Char2Theta/Section1/Clifford.lean": "e8c9fd4be4c06ab7042a0860390c66ea230c7af837fe4df84271e95e2aaf30ad",
+      "Char2Theta/Section1/DyadicArithmetic.lean": "0ca92d787beafabdc5f6c83b2316374e15ca359fdc9386e79b1adee9415781ba",
+      "Char2Theta/Section1/DyadicCharacter.lean": "230771fdded49f581a9973d6c089441c8d73da056b91212f51b8f172f9812f29",
+      "Char2Theta/Section1/DyadicFourier.lean": "d4504458e7d55f53546fca43f74dd1ba58e35aa97f41dfe6b0c511de833ec93f",
+      "Char2Theta/Section1/DyadicLatticeModel.lean": "90acc4d293c300a3258a64d4d367881b0ba9e31ff9fa4e26de436bdac8e0aff9",
+      "Char2Theta/Section1/DyadicWeil.lean": "c06973018e875e399e5b1aaa6b3a7db975969a3fb1177614c8264bcf0d110a52",
+      "Char2Theta/Section1/FiniteBasics.lean": "4796e11bda7db9bda85974cb5e4cbaee5323ab6b88ed22ccab26c7af68fd2db4",
+      "Char2Theta.lean": "00cfc8ad05a570b853a91cfed3e3ffa7a429ce72023515a615825a96f2391d74"
+    },
+    "source_set_sha256": "dfecd5b6624370e382985d278ab413a6b030e6aa8799bf8b03174ffd94d99507"
+  },
+  "candidate": {
+    "files": {
+      "Char2Theta/Section1/Clifford.lean": "e8c9fd4be4c06ab7042a0860390c66ea230c7af837fe4df84271e95e2aaf30ad",
+      "Char2Theta/Section1/DyadicArithmetic.lean": "0ca92d787beafabdc5f6c83b2316374e15ca359fdc9386e79b1adee9415781ba",
+      "Char2Theta/Section1/DyadicCharacter.lean": "230771fdded49f581a9973d6c089441c8d73da056b91212f51b8f172f9812f29",
+      "Char2Theta/Section1/DyadicFourier.lean": "d4504458e7d55f53546fca43f74dd1ba58e35aa97f41dfe6b0c511de833ec93f",
+      "Char2Theta/Section1/DyadicLatticeModel.lean": "90acc4d293c300a3258a64d4d367881b0ba9e31ff9fa4e26de436bdac8e0aff9",
+      "Char2Theta/Section1/DyadicWeil.lean": "4eae6ef2a0802a70a16d5d1fbde3ff0a2531d37d5251f80eb13de3bf7d20f819",
+      "Char2Theta/Section1/FiniteBasics.lean": "4796e11bda7db9bda85974cb5e4cbaee5323ab6b88ed22ccab26c7af68fd2db4",
+      "Char2Theta.lean": "00cfc8ad05a570b853a91cfed3e3ffa7a429ce72023515a615825a96f2391d74",
+      "README.md": "e6b7bcce0f150e48321bc84f3e5d13f151a0d23e79e76005ac76be72c7cd2b9e",
+      "docs/tasks/metaplectic-surjectivity/PLAN.md": "8abd355583d76b0ff834e51a3ba591095a5ee2f2c34c32b5a55d2c4bdb7ada5a",
+      "harness/tasks/metaplectic-surjectivity.json": "3ad7435b848e3b768155ac07491c9ac1f693f5352346a095ba4b18b8e333ce90",
+      "harness/tasks.json": "30afadcc1d920434a419e2b402f16d91f9b64425185376671b2e7695e76c2be5",
+      "docs/Char2Theta.pdf": "72b87df00a4f1026d83162ae55318ec7918fc45fd164556b5bdcb7086c8cfddc",
+      "lean-toolchain": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e",
+      "lake-manifest.json": "b2463f1eb88a58669c907eead78567c2a98bbc14f97cf8d8bab48289e3eae2fb",
+      "docs/tasks/metaplectic-surjectivity/Checks.lean": "c74fab057f6d376468c586e2c2047cd132b5bde6143415f27db58db54a77d305",
+      "docs/tasks/metaplectic-surjectivity/IndependentChecks.lean": "143da1d3b7551cfe7da668554e991a7b8f3d5f3cf12c3624253cd3fd7b9d18f4"
+    },
+    "source_set_sha256": "5d3db0eb7c2ecd8067dc1c15acaaf61f9fb82ba877270dfb07f5ebf72f82aba0"
+  }
+}

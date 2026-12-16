@@ -1,0 +1,152 @@
+{
+  "schema": "char2theta-verification/v1",
+  "task": "full-pauli",
+  "date": "2026-11-07",
+  "project_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "status": "VERIFIED",
+  "target_count": 14,
+  "imported_project_modules": 17,
+  "full_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/trusted-delivery",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/trusted-delivery/runs/20261107-020109-109bb476/result.json",
+    "result_sha256": "f6d18484599fa75360c153f4c6cf17a291e38426af4fea3e4c1fc62fe491b695",
+    "stage_results": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/trusted-delivery/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicMetaplectic.lean",
+          "Char2Theta/Section1/DyadicPfister.lean",
+          "Char2Theta/Section1/DyadicTopology.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean",
+          "Char2Theta/Section2/CanonicalRoots.lean",
+          "Char2Theta/Section2/Cocycle.lean",
+          "Char2Theta/Section2/FixedVectors.lean",
+          "Char2Theta/Section2/LatticeRepresentation.lean",
+          "Char2Theta/Section2/LevelFour.lean",
+          "Char2Theta/Section3/Heisenberg.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/trusted-delivery/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.Dyadic.fullPauliCenter_character",
+          "Char2Theta.Dyadic.latticeHeisenbergCenter_mem_centralKernel",
+          "Char2Theta.Dyadic.fullPauliCenter_injective",
+          "Char2Theta.Dyadic.fullPauliLabel_surjective",
+          "Char2Theta.Dyadic.fullPauli_exact",
+          "Char2Theta.Dyadic.fullPauliCenter_central",
+          "Char2Theta.Dyadic.latticeHeisenberg_commutator_detects_label",
+          "Char2Theta.Dyadic.fullPauli_center_eq",
+          "Char2Theta.Dyadic.card_fullPauli",
+          "Char2Theta.Dyadic.latticeHeisenbergRepresentation_center_eq_one",
+          "Char2Theta.Dyadic.latticeHeisenbergRepresentation_ker",
+          "Char2Theta.Dyadic.fullPauliRepresentation_injective",
+          "Char2Theta.Dyadic.fullPauliRepresentation_mk",
+          "Char2Theta.Dyadic.fullPauliRepresentation_center"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/trusted-delivery/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ]
+  },
+  "proof_contract_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/baseline-1",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/baseline-1/runs/20261107-015630-b99e847a/result.json",
+    "result_sha256": "19b9005fb236fd769f7d9e41ab250f01e02290e8a7fa47e001d3015938032120"
+  },
+  "refined_baseline": "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/baseline-2",
+  "final_target_types_identical_to_refined_baseline": true,
+  "formalization_refinement": {
+    "unchanged_targets": 11,
+    "strengthened_targets": [
+      "Char2Theta.Dyadic.latticeHeisenbergCenter_mem_centralKernel",
+      "Char2Theta.Dyadic.fullPauliLabel_surjective",
+      "Char2Theta.Dyadic.latticeHeisenberg_commutator_detects_label"
+    ],
+    "reason": "Removed unused FiniteDimensional hypotheses from three auxiliary algebraic theorems. All fourteen proof bodies are unchanged."
+  },
+  "all_14_proof_bodies_unchanged": true,
+  "trusted_programs_identical": true,
+  "previous_mathematical_declarations_unchanged": true,
+  "audit": {
+    "declaration_count": 2429,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/trusted-delivery/runs/20261107-020109-109bb476/03-audit.log",
+    "audit_file_unchanged": true
+  },
+  "lean_lsp": {
+    "requests_responses": "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/lsp.jsonl",
+    "final_diagnostics": "complete, no errors or warnings",
+    "shutdown_exit_code": 0,
+    "shutdown_cleanup_warning": "Upstream Python asyncio emitted Event loop is closed.",
+    "stderr_log": "/Users/zheli/科研/AI4MATH/review/char2theta_full_pauli_20261107/lsp-stderr.log"
+  },
+  "delivery_files_sha256": {
+    "README.md": "9c424b1982dc2b290b64f4150abfa6f1ed635e9cdff507b03819aebd75e85afa",
+    "harness/tasks.json": "3f015205e9b8c060f035917a6dac10e94d01cc31f27c8437e0aff8035b0467ca",
+    "Char2Theta/Section3/Heisenberg.lean": "f1bbd5505b4518a4a00218f6177080fc8e6de225395650657e4b30558ec867f4",
+    "harness/tasks/full-pauli.json": "b35a7e7148c636101cdea1a49e9334b81dd063ef291c06076cadacae2287af1c",
+    "docs/tasks/full-pauli/PLAN.md": "380b5c6b89528da18f423e67440479d9fef9a88d3d94f32e9d8357e2e78a2a59",
+    "docs/tasks/full-pauli/FORMALIZATION.md": "3b664b4a2b0f850ed75730d3caec30adb2d1e4a08b2da57c5a464504fee4a858",
+    "docs/tasks/full-pauli/STATUS.md": "d2af868cd4993606d6f0fee68c96c9c04f6605183bc9b327fe5c19acf297055b"
+  },
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "independent_review_report": "REVIEW.md",
+  "scope_limits": [
+    "Equation (3.1), the exact kernel of the original lattice action, and its faithful descent are covered.",
+    "The standard dn-qubit Pauli isomorphism, formula (3.2), the Weil normalization action, and later Chapter 3 results remain subsequent tasks.",
+    "Classical choice is used; no executable finite-group enumeration is claimed.",
+    "The pinned dependency cache was reused; mathlib was not rebuilt from source."
+  ],
+  "git_head": "288ff63f6711a7eff0ad44c3617587c31714f940",
+  "commit_performed": false,
+  "push_performed": false
+}

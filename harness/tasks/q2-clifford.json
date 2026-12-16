@@ -1,0 +1,81 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "q2-clifford",
+  "description": "PDF p. 9 (4.1). Ordered, cumulative proof checkpoints for parameters, the actual Pauli kernel, the short exact sequence and the center. All four statement types are frozen at stage zero.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.Q2.G",
+      "module": "Char2Theta.Section4.Q2Clifford"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.standardCoordinates",
+      "module": "Char2Theta.Section4.Q2Clifford"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.pauliOperator",
+      "module": "Char2Theta.Section4.Q2Clifford"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.parameters",
+      "module": "Char2Theta.Section4.Q2Clifford"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.pauli_kernel",
+      "module": "Char2Theta.Section4.Q2Clifford"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.equation_4_1",
+      "module": "Char2Theta.Section4.Q2Clifford"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.center_eq_mu4",
+      "module": "Char2Theta.Section4.Q2Clifford"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section4/Q2Clifford.lean",
+      "declaration": "parameters"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Clifford.lean",
+      "declaration": "pauli_kernel"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Clifford.lean",
+      "declaration": "equation_4_1"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Clifford.lean",
+      "declaration": "center_eq_mu4"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "docs/tasks/global-review/COVERAGE.md",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "harness/tasks/q2-clifford.json"
+  ]
+}

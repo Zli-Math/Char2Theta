@@ -1,0 +1,61 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "relative-orders",
+  "description": "PDF p. 8, Corollary 3.4, relative orders in (3.6). See docs/tasks/relative-orders/PLAN.md.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.symplecticMap_card_ker_of_square_zero",
+      "module": "Char2Theta.Section3.GroupOrders"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_card_mod_maximalIdeal_pow",
+      "module": "Char2Theta.Section3.GroupOrders"
+    },
+    {
+      "name": "Char2Theta.Dyadic.corollary_3_4_relative_orders",
+      "module": "Char2Theta.Section3.GroupOrders"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/GroupOrders.lean",
+      "declaration": "symplecticMap_card_ker_of_square_zero"
+    },
+    {
+      "file": "Char2Theta/Section3/GroupOrders.lean",
+      "declaration": "symplectic_card_mod_maximalIdeal_pow"
+    },
+    {
+      "file": "Char2Theta/Section3/GroupOrders.lean",
+      "declaration": "corollary_3_4_relative_orders"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/relative-orders.json",
+    "docs/tasks/relative-orders/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md"
+  ]
+}

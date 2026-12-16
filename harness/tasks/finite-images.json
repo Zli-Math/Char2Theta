@@ -1,0 +1,101 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "finite-images",
+  "description": "PDF p. 10, end of §4.1.2 and opening of §4.2: both table rows, faithfulness threshold, strict cover/image orders, unramified Pauli exact sequence and finite Clifford inclusion.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.Q2.small_rank_table",
+      "module": "Char2Theta.Section4.FiniteImages"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.levelFourTau_injective_iff",
+      "module": "Char2Theta.Section4.FiniteImages"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.weilImage_card_lt_cover",
+      "module": "Char2Theta.Section4.FiniteImages"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.reduction_kernel",
+      "module": "Char2Theta.Section4.FiniteImages"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.pauli_exact",
+      "module": "Char2Theta.Section4.FiniteImages"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.pauli_matrix",
+      "module": "Char2Theta.Section4.FiniteImages"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.clifford_inclusion",
+      "module": "Char2Theta.Section4.FiniteImages"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section4/FiniteImages.lean",
+      "declaration": "small_rank_table"
+    },
+    {
+      "file": "Char2Theta/Section4/FiniteImages.lean",
+      "declaration": "levelFourTau_injective_iff"
+    },
+    {
+      "file": "Char2Theta/Section4/FiniteImages.lean",
+      "declaration": "weilImage_card_lt_cover"
+    },
+    {
+      "file": "Char2Theta/Section4/FiniteImages.lean",
+      "declaration": "reduction_kernel"
+    },
+    {
+      "file": "Char2Theta/Section4/FiniteImages.lean",
+      "declaration": "pauli_exact"
+    },
+    {
+      "file": "Char2Theta/Section4/FiniteImages.lean",
+      "declaration": "pauli_matrix"
+    },
+    {
+      "file": "Char2Theta/Section4/FiniteImages.lean",
+      "declaration": "clifford_inclusion"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "harness/tasks/q2-clifford.json",
+    "docs/tasks/q2-normalizer/PLAN.md",
+    "harness/tasks/q2-normalizer.json",
+    "harness/README.md",
+    "docs/tasks/q2-weyl/PLAN.md",
+    "harness/tasks/q2-weyl.json",
+    "harness/tasks/q2-gates.json",
+    "docs/tasks/q2-gates/PLAN.md",
+    "harness/tasks/q2-kernel.json",
+    "docs/tasks/q2-kernel/PLAN.md",
+    "harness/tasks/finite-images.json",
+    "docs/tasks/finite-images/PLAN.md"
+  ]
+}

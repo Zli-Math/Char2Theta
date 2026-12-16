@@ -1,0 +1,54 @@
+{
+  "schema": "char2theta-verification/v1",
+  "task": "chapter1-interfaces",
+  "lean": "v4.32.0",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "git_head": "288ff63f6711a7eff0ad44c3617587c31714f940",
+  "target_count": 25,
+  "module_count": 11,
+  "audited_declarations": 1956,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "candidate_run": "/Users/zheli/科研/AI4MATH/review/char2theta_chapter1_20261104/trusted-v2/runs/20261104-202141-facc3296",
+  "candidate_status": "VERIFIED",
+  "actual_run": "/Users/zheli/科研/AI4MATH/review/char2theta_chapter1_20261104/trusted-delivery/runs/20261104-204105-ab020020",
+  "actual_status": "VERIFIED",
+  "lsp": {
+    "raw_requests_responses": "/Users/zheli/科研/AI4MATH/review/char2theta_chapter1_20261104/lsp.jsonl",
+    "stderr": "/Users/zheli/科研/AI4MATH/review/char2theta_chapter1_20261104/lsp-stderr.log",
+    "shutdown_result": "/Users/zheli/科研/AI4MATH/review/char2theta_chapter1_20261104/lsp-shutdown.json",
+    "shutdown_exit_code": 0,
+    "stderr_bytes": 0,
+    "final_added_section_diagnostics": {
+      "Clifford.lean": [],
+      "DyadicTopology.lean": []
+    },
+    "diagnostic_version": "Proof-identical version before the single O1 docstring correction; delivered source is checked by the complete actual-root harness."
+  },
+  "limits": [
+    "Pinned existing mathlib caches used; not a clean rebuild of mathlib.",
+    "Two unchanged unused-section-variable warnings remain in earlier proofs.",
+    "Coverage and mathematical scope are reviewed separately from kernel/contract checks."
+  ],
+  "committed": false,
+  "pushed": false,
+  "independent_candidate_run": "/Users/zheli/科研/AI4MATH/review/char2theta_chapter1_20261104/trusted-v2/runs/20261104-202725-c0199d31",
+  "review_comment_correction": {
+    "location": "Char2Theta/Section1/DyadicTopology.lean:891",
+    "old": "The uniformizer level is distinct from the rational-integer levels.",
+    "new": "The uniformizer level is defined separately from the rational-integer levels.",
+    "mathematical_declarations_unchanged": true
+  },
+  "actual_all_commands_exit_zero": true,
+  "actual_no_timeouts": true,
+  "active_state": "/Users/zheli/科研/AI4MATH/review/char2theta_chapter1_20261104/trusted-delivery",
+  "review_target_manifest_sha256": "e03f8544d923d8a46873d603b8875c1d410b174a517ce9893c63aa50a79cf4fc",
+  "final_source_sha256": {
+    "Char2Theta/Section1/Clifford.lean": "b29f084ae8638c65c6d265ed5a1a43b6a74d5642cbad5ee6be6719c91a6728d6",
+    "Char2Theta/Section1/DyadicTopology.lean": "142df8194979d92222279a37b9956ee36215789d7268be0c98dd9b4538e87935"
+  }
+}

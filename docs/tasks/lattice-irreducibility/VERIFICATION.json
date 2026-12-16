@@ -1,0 +1,175 @@
+{
+  "schema": "char2theta-verification/v1",
+  "task": "lattice-irreducibility",
+  "date": "2026-11-05",
+  "project_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "status": "VERIFIED",
+  "target_count": 20,
+  "imported_project_modules": 13,
+  "full_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/trusted-delivery",
+    "run": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/trusted-delivery/runs/20261105-045246-4f082d27",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/trusted-delivery/runs/20261105-045246-4f082d27/result.json",
+    "result_sha256": "aac1bb5cf60b63ebffe15abbafdbebc71ad94bea01f6790088153d130befb9e9",
+    "stage_results": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/trusted-delivery/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicMetaplectic.lean",
+          "Char2Theta/Section1/DyadicPfister.lean",
+          "Char2Theta/Section1/DyadicTopology.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean",
+          "Char2Theta/Section2/CanonicalRoots.lean",
+          "Char2Theta/Section2/LatticeRepresentation.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/trusted-delivery/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.Dyadic.submodule_single_mem_of_separating_multipliers",
+          "Char2Theta.Dyadic.symplectic_local_symmetric_pivot",
+          "Char2Theta.Dyadic.square_congr_four_iff_congr_two",
+          "Char2Theta.Dyadic.integral_longRoot_phases_separate",
+          "Char2Theta.Dyadic.latticeSubmodule_delta_mem",
+          "Char2Theta.Dyadic.tauL_weyl_delta_ne_zero",
+          "Char2Theta.Dyadic.tauL_isIrreducible",
+          "Char2Theta.Dyadic.exists_unit_rankOneWeilDefect_neg_one",
+          "Char2Theta.Dyadic.local_matrix_unit_column",
+          "Char2Theta.Dyadic.local_matrix_block_reduction",
+          "Char2Theta.Dyadic.local_matrix_diagonal_reduction",
+          "Char2Theta.Dyadic.local_symplectic_mem_of_upper_lower",
+          "Char2Theta.Dyadic.symmetric_matrix_root_decomposition",
+          "Char2Theta.Dyadic.integralIntertwinerRootGroup_symmetric",
+          "Char2Theta.Dyadic.integralIntertwinerRootGroup_projection_surjective",
+          "Char2Theta.Dyadic.integralIntertwinerRootGroup_weyl",
+          "Char2Theta.Dyadic.integralIntertwinerRootGroup_diagonal",
+          "Char2Theta.Dyadic.integralIntertwinerRootGroup_neg_one",
+          "Char2Theta.Dyadic.integralIntertwinerRootGroup_le_canonical",
+          "Char2Theta.Dyadic.integralCanonicalRoots_generate"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/trusted-delivery/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ]
+  },
+  "audit": {
+    "declaration_count": 2180,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/trusted-delivery/runs/20261105-045246-4f082d27/03-audit.log",
+    "audit_file_unchanged": true
+  },
+  "candidate_proof_contract_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v6",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v6/runs/20261105-044546-418cdd2c/result.json",
+    "status": "VERIFIED",
+    "source_copy": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/verified-v6.lean",
+    "source_sha256": "55f49ddaf49e5c5eaf8363d407327a6360edd79ed5b96f518b824003d7c34a3d"
+  },
+  "elaborated_targets": {
+    "status": "IDENTICAL",
+    "target_count": 20,
+    "compared": "all target names, kinds, owning modules and elaborated types",
+    "proof_baseline": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v6/baseline.json",
+    "delivery_baseline": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/trusted-delivery/baseline.json",
+    "trusted_programs_identical": true,
+    "mathematical_source_after_module_overview_identical": true
+  },
+  "lean_lsp": {
+    "requests_responses": "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/lsp.jsonl",
+    "diagnosed_source_sha256": "e6f7cfa71579ebe5fef9f2e3c11611fbb085abc7ff986d106f3e493b6e65067f",
+    "shutdown": {
+      "chunk_id": "37aec4",
+      "wall_time_seconds": 0.14741275,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    }
+  },
+  "independent_review_report": "REVIEW.md",
+  "delivery_files_sha256": {
+    "Char2Theta.lean": "da96163d00a87fc1b97abd36994e34631dc57a303307ed99c583dd89ac640d6b",
+    "README.md": "4ce1aadcc4a21e8ad099bd3a4dc035212f3af1d25ac556db4e38f3fb33354f8e",
+    "harness/tasks.json": "467eafd42382cdde16d7292ef435c332b16d3ba96eab9eda1819f274ac99ac63",
+    "Char2Theta/Section2/LatticeRepresentation.lean": "e6f7cfa71579ebe5fef9f2e3c11611fbb085abc7ff986d106f3e493b6e65067f",
+    "harness/tasks/lattice-irreducibility.json": "4d404dcdb1fa02f6474327ff7ced326a1a6949d2ebe386af6f2bec47e376027b",
+    "docs/tasks/lattice-irreducibility/PLAN.md": "8b14b4d6dac36226bd2521d048bcb6635f5bd3a326aaa2ea6c6615816eb93afe",
+    "docs/tasks/lattice-irreducibility/STATUS.md": "a184cd7c053bd2afe24ad4ba116e71b6d7c41240a7cf24d58d50f479ff811cc9",
+    "docs/tasks/lattice-irreducibility/FORMALIZATION.md": "9eb798529bf34f987b0ca7862e4b9b345c4926cf49c97af96b29222072678b42"
+  },
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "git_head": "288ff63f6711a7eff0ad44c3617587c31714f940",
+  "commit_performed": false,
+  "push_performed": false,
+  "source_assumptions": {
+    "integral_generation": "0 < n, as specified on source PDF page 3; existing dyadic field and conductor assumptions",
+    "irreducibility": "existing dyadic field and conductor assumptions; includes n=0",
+    "unramified_assumption": false
+  },
+  "scope_limits": [
+    "full deep-congruence splitting",
+    "Equation (2.6)",
+    "Proposition 2.3"
+  ],
+  "historical_baselines": {
+    "locations": [
+      "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v1",
+      "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v2",
+      "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v3",
+      "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v4",
+      "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v5",
+      "/Users/zheli/科研/AI4MATH/review/char2theta_lattice_generation_20261105/baseline-v6"
+    ],
+    "formalization_record": "FORMALIZATION.md",
+    "v1_status": "Initialization failed; no successful baseline was claimed.",
+    "v2_v3": "The original conductor condition was explicitly included in the phase-separation statement after Lean section inference omitted it.",
+    "lsp_failed_attempts_preserved": true
+  }
+}

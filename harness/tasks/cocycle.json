@@ -1,0 +1,155 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "cocycle",
+  "description": "The normalized factor set of (2.6) and its nonzero complex-unit H² class.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.CentralExtension.normalizedSection_one",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.inl_factor",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.factor_mul_section",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.factor_normalized",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.factor_cocycle",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.commute_of_factor_symmetric",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.inl_transition",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.factor_change_section",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.cohomologyClass_section_independent",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.CentralExtension.cohomologyClass_ne_zero",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourCocycle_spec",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourCocycle_normalized",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourCocycle_identity",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourCohomologyClass_eq_section",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourCohomologyClass_ne_zero",
+      "module": "Char2Theta.Section2.LevelFour"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "normalizedSection_one"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "inl_factor"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "factor_mul_section"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "factor_normalized"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "factor_cocycle"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "commute_of_factor_symmetric"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "inl_transition"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "factor_change_section"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "cohomologyClass_section_independent"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "cohomologyClass_ne_zero"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourCocycle_spec"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourCocycle_normalized"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourCocycle_identity"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourCohomologyClass_eq_section"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourCohomologyClass_ne_zero"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/cocycle.json"
+  ]
+}

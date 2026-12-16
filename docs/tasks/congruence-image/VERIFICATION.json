@@ -1,0 +1,191 @@
+{
+  "schema": "char2theta-verification/v1",
+  "task": "congruence-image",
+  "date": "2026-11-07",
+  "project_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "status": "VERIFIED",
+  "target_count": 47,
+  "imported_project_modules": 18,
+  "full_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/trusted-delivery",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/trusted-delivery/runs/20261107-045424-ab5876b3/result.json",
+    "result_sha256": "3622f4d02ddcb410e8e22174f7f5b58531ccfa9219704f341bbc1df8734e5b40",
+    "stage_results": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/trusted-delivery/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicMetaplectic.lean",
+          "Char2Theta/Section1/DyadicPfister.lean",
+          "Char2Theta/Section1/DyadicTopology.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean",
+          "Char2Theta/Section2/CanonicalRoots.lean",
+          "Char2Theta/Section2/Cocycle.lean",
+          "Char2Theta/Section2/FixedVectors.lean",
+          "Char2Theta/Section2/LatticeRepresentation.lean",
+          "Char2Theta/Section2/LevelFour.lean",
+          "Char2Theta/Section3/CongruenceImage.lean",
+          "Char2Theta/Section3/Heisenberg.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/trusted-delivery/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.Dyadic.heisenberg_scaled_mul",
+          "Char2Theta.Dyadic.heisenberg_scaled_inv",
+          "Char2Theta.Dyadic.heisenbergScaled_map_symplectic",
+          "Char2Theta.Dyadic.residueIdealLayer_half_mem_iff",
+          "Char2Theta.Dyadic.congruenceUniformizerPower_sq_mem",
+          "Char2Theta.Dyadic.congruenceUniformizerPower_square_odd",
+          "Char2Theta.Dyadic.congruenceCentralIdeal_phase_pow",
+          "Char2Theta.Dyadic.exists_congruence_phase_square_ne_one",
+          "Char2Theta.Dyadic.congruenceCentralIdeal_phase_surjective",
+          "Char2Theta.Dyadic.latticeUnit_ext",
+          "Char2Theta.Dyadic.latticeScalar_apply",
+          "Char2Theta.Dyadic.latticePauliX_finite",
+          "Char2Theta.Dyadic.latticePauliZ_finite",
+          "Char2Theta.Dyadic.latticePauliX_add",
+          "Char2Theta.Dyadic.latticePauliZ_add",
+          "Char2Theta.Dyadic.latticePauliX_zero",
+          "Char2Theta.Dyadic.latticePauliZ_zero",
+          "Char2Theta.Dyadic.heisenbergLattice_unit_factor",
+          "Char2Theta.Dyadic.latticePauliX_mem_pauliJ",
+          "Char2Theta.Dyadic.latticePauliZ_mem_pauliJ",
+          "Char2Theta.Dyadic.mem_pauliJ_iff",
+          "Char2Theta.Dyadic.latticeScalar_mem_pauliJ_iff",
+          "Char2Theta.Dyadic.pauliJ_eq_closure",
+          "Char2Theta.Dyadic.mem_metaplecticReductionTwo_ker",
+          "Char2Theta.Dyadic.latticeWeilLevelTwoOperators_eq",
+          "Char2Theta.Dyadic.tauL_heisenberg_conjugate",
+          "Char2Theta.Dyadic.latticeWeilImage_le_pauliJ_normalizer",
+          "Char2Theta.Dyadic.tauL_longRoot_two_unit",
+          "Char2Theta.Dyadic.tauL_negativeLongRoot_two_unit",
+          "Char2Theta.Dyadic.integralLongRoot_matrix",
+          "Char2Theta.Dyadic.integralLongRoot_two_mem",
+          "Char2Theta.Dyadic.integralNegativeLongRoot_two_mem",
+          "Char2Theta.Dyadic.latticePauliX_mem_levelTwo",
+          "Char2Theta.Dyadic.latticePauliZ_mem_levelTwo",
+          "Char2Theta.Dyadic.tauL_longRoot_conjugate_X",
+          "Char2Theta.Dyadic.levelTwoOperators_conjugate_mem",
+          "Char2Theta.Dyadic.tauL_epsilon_unit",
+          "Char2Theta.Dyadic.latticeScalar_two_mem_levelTwo",
+          "Char2Theta.Dyadic.latticeScalar_four_mem_levelTwo_of_odd",
+          "Char2Theta.Dyadic.pauliJ_le_levelTwo",
+          "Char2Theta.Dyadic.congruent_integral_lifts_modTwo",
+          "Char2Theta.Dyadic.levelTwo_le_pauliJ",
+          "Char2Theta.Dyadic.latticeWeilLevelTwoOperators_eq_pauliJ",
+          "Char2Theta.Dyadic.metaplecticLevelTwo_tauL_image",
+          "Char2Theta.Dyadic.latticeWeilLevelTwo_scalar_iff",
+          "Char2Theta.Dyadic.latticeWeilLevelTwo_scalar_even",
+          "Char2Theta.Dyadic.latticeWeilLevelTwo_scalar_odd"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/trusted-delivery/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ]
+  },
+  "candidate_full_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/baseline-05",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/baseline-05/runs/20261107-044412-e5adbf2c/result.json",
+    "result_sha256": "b003e2ea75ec421654886f1a96be176203ac1a89a22e758e3fc134151e408d3d"
+  },
+  "final_proof_contract_stage": {
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/baseline-04/runs/20261107-043139-bdf86f60/result.json",
+    "status": "STAGE_PASSED",
+    "scope": "contract only; full acceptance recorded separately"
+  },
+  "refinement": {
+    "retained_target_types_byte_identical": 47,
+    "retained_declarations_and_proof_bodies_byte_identical": 47,
+    "removed_new_unused_proved_helpers": [
+      "Char2Theta.Dyadic.heisenberg_scaled_factor",
+      "Char2Theta.Dyadic.residueIdealLayer_half_square_even"
+    ],
+    "history": "See FORMALIZATION.md and preserved baseline-01 through baseline-05."
+  },
+  "trusted_programs_identical": true,
+  "previous_mathematical_source_files_unchanged": true,
+  "audit": {
+    "declaration_count": 2661,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/trusted-delivery/runs/20261107-045424-ab5876b3/03-audit.log",
+    "audit_file_unchanged": true
+  },
+  "lean_lsp": {
+    "requests_responses": "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/lsp.jsonl",
+    "final_diagnostics": "complete, no errors or warnings",
+    "stderr_log": "/Users/zheli/科研/AI4MATH/review/char2theta_congruence_image_20261107/lsp-stderr-current.log",
+    "shutdown_exit_code": 0,
+    "shutdown_cleanup_warning": null,
+    "fallback": "One earlier command-line diagnostic failed on an intermediate proof; its output is preserved in diagnostics-main.log. It is not final evidence."
+  },
+  "delivery_files_sha256": {
+    "Char2Theta.lean": "440df9bb67b7adb48948a3f44972e33e1e558c7936fbb8ab9f59b173438ca064",
+    "README.md": "22c95c0b0b07f8590c713cfdc168f1ab6836a5e849e3d903e27dc2d6e442aaff",
+    "harness/tasks.json": "03fa0777e90a89d0be2eebf214a8836c0bf6c7534c51dfe6ee7180a9e01fc792",
+    "Char2Theta/Section3/CongruenceImage.lean": "134444a1f16e99f9d60861a578e5c8d38065c61b777a75557adea33a19eb5361",
+    "harness/tasks/congruence-image.json": "11af18fd9ff4e3ade9faaaf593b60b967d4035be25a52e744299d2997657fce8",
+    "docs/tasks/congruence-image/PLAN.md": "5c664cc102febb04f5abc06a35b3d67cc578300a76f171c9166cb8fc1f0914cf",
+    "docs/tasks/congruence-image/FORMALIZATION.md": "1a9cba4c90ba67cca00730e643c634c8b5bbb49fa182885b0f3749717961ef8b",
+    "docs/tasks/congruence-image/STATUS.md": "33701f28de46d5a78a90274f475f284cd254400dcc1575ad47036f1dfa9b1a80"
+  },
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "independent_review_report": "REVIEW.md",
+  "scope_limits": [
+    "The actual image tau_L(Ktilde(2))=P_J and both scalar parity cases are proved at the original positive rank.",
+    "The order formula of Theorem 3.2, the full Weil-image center of Theorem 3.3, Corollary 3.4 counts and kernel rank, and Theorem 3.5 decomposition remain open.",
+    "Equations (3.3)-(3.5) using Hilbert symbols and traces were not separately formalized; the proof uses actual Heisenberg covariance.",
+    "Classical choice is used; no executable coordinate algorithm is claimed.",
+    "The pinned dependency cache was reused; mathlib was not rebuilt from source."
+  ],
+  "git_head": "288ff63f6711a7eff0ad44c3617587c31714f940",
+  "commit_performed": false,
+  "push_performed": false
+}

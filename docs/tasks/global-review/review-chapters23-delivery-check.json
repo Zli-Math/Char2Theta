@@ -1,0 +1,159 @@
+{
+  "delivered_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "archive_root": "/Users/zheli/科研/AI4MATH/review/char2theta_global_review_20261107",
+  "run": "/Users/zheli/科研/AI4MATH/review/char2theta_global_review_20261107/trusted-delivery/runs/20261107-063052-d5188183",
+  "result_sha256": "45173942650e0f85572e2c0c71c680514585efd592d094a58d6d4c6fbad6dcb2",
+  "baseline_sha256": "fc4b8ca40ba687a01a972e933a763dc1a0820f45ed9d32aa8271a22f0f707a4a",
+  "verification_sha256": "1aaadadc8fda80d673ccff190d1bf111e3843ebe4f5c972016da2e86ebd0a20a",
+  "result_status": "VERIFIED",
+  "result_error": null,
+  "stage_results": [
+    {
+      "stage": "inspect-imports",
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "build",
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "inspect-environment",
+      "exit_code": 0,
+      "timed_out": false
+    },
+    {
+      "stage": "audit",
+      "exit_code": 0,
+      "timed_out": false
+    }
+  ],
+  "contracts": {
+    "count": 231,
+    "delivery_mismatches": [],
+    "saved_baseline_source_mismatches": []
+  },
+  "original_source_mismatches": [],
+  "manifest_mismatches": [],
+  "protected_unchanged": {
+    "Audit.lean": true,
+    "harness/Inspect.lean": true,
+    "scripts/harness.py": true,
+    "scripts/check.sh": true,
+    "lake-manifest.json": true,
+    "lakefile.toml": true,
+    "lean-toolchain": true
+  },
+  "trusted_snapshot_checks": {
+    "checker.py": {
+      "matches_baseline_digest": true,
+      "matches_original": true
+    },
+    "Inspect.lean": {
+      "matches_baseline_digest": true,
+      "matches_original": true
+    },
+    "Audit.lean": {
+      "matches_baseline_digest": true,
+      "matches_original": true
+    }
+  },
+  "environment": {
+    "count": 1437,
+    "matches_frozen_types_and_modules": true,
+    "project_modules": 16,
+    "source_modules_missing": []
+  },
+  "original_type_comparison": {
+    "retained": 1437,
+    "byte_identical": 1399,
+    "binder_name_only": 38,
+    "binder_name_only_names": [
+      "Char2Theta.CentralExtension.cocycle",
+      "Char2Theta.CentralExtension.cohomologyClass",
+      "Char2Theta.CentralExtension.cohomologyClass_ne_zero",
+      "Char2Theta.CentralExtension.cohomologyClass_section_independent",
+      "Char2Theta.CentralExtension.commute_of_factor_symmetric",
+      "Char2Theta.CentralExtension.factor",
+      "Char2Theta.CentralExtension.factor_change_section",
+      "Char2Theta.CentralExtension.factor_cocycle",
+      "Char2Theta.CentralExtension.factor_mul_section",
+      "Char2Theta.CentralExtension.factor_normalized",
+      "Char2Theta.CentralExtension.inl_factor",
+      "Char2Theta.CentralExtension.inl_transition",
+      "Char2Theta.CentralExtension.normalizedSection",
+      "Char2Theta.CentralExtension.normalizedSection_one",
+      "Char2Theta.CentralExtension.transition",
+      "Char2Theta.CentralExtension.trivialCoefficients",
+      "Char2Theta.Dyadic.exists_anticommuting_root_parameters",
+      "Char2Theta.Dyadic.integralLongRoot_mem_levelFourSharp",
+      "Char2Theta.Dyadic.integralLongRoot_projection_matrices",
+      "Char2Theta.Dyadic.lattice_mem_of_integral_fourier_support",
+      "Char2Theta.Dyadic.levelFourCocycle",
+      "Char2Theta.Dyadic.levelFourCocycle_identity",
+      "Char2Theta.Dyadic.levelFourCocycle_normalized",
+      "Char2Theta.Dyadic.levelFourCocycle_spec",
+      "Char2Theta.Dyadic.levelFourCohomologyClass",
+      "Char2Theta.Dyadic.levelFourCohomologyClass_eq_section",
+      "Char2Theta.Dyadic.levelFourCohomologyClass_ne_zero",
+      "Char2Theta.Dyadic.levelFourComplexCocycle",
+      "Char2Theta.Dyadic.levelFourComplexCoefficients",
+      "Char2Theta.Dyadic.levelFourGroupExtension",
+      "Char2Theta.Dyadic.levelFourSetSection",
+      "Char2Theta.Dyadic.levelFourSharp_fixed_iff",
+      "Char2Theta.Dyadic.levelFour_exists_sign_commutator",
+      "Char2Theta.Dyadic.levelFour_extension_nonsplit",
+      "Char2Theta.Dyadic.levelFour_kernel_le_commutator",
+      "Char2Theta.Dyadic.longRoot_fixed_integral_support",
+      "Char2Theta.Dyadic.negativeLongRoot_lattice_translation",
+      "Char2Theta.Dyadic.residue_character_frobenius_adjoint"
+    ],
+    "other_differences": [],
+    "moved_module_count": 39,
+    "removed": [
+      "Char2Theta.Dyadic.LatticeGeneratorFormula",
+      "Char2Theta.Dyadic.LatticeGeneratorFormula.stable",
+      "Char2Theta.Dyadic.invariant_inverse_of_finiteDimensional",
+      "Char2Theta.Dyadic.invariant_of_group_generators",
+      "Char2Theta.Dyadic.latticeLongRootRepresentation",
+      "Char2Theta.Dyadic.latticeRepresentationOfGenerators",
+      "Char2Theta.Dyadic.latticeRepresentationOfGenerators_apply",
+      "Char2Theta.Dyadic.latticeShearRepresentation",
+      "Char2Theta.Dyadic.latticeShortRootRepresentation",
+      "Char2Theta.Dyadic.latticeSubrepresentationOfGenerators",
+      "Char2Theta.Dyadic.lattice_stable_of_generatorFormulas",
+      "Char2Theta.Dyadic.localFourierOperator_generatorFormula"
+    ],
+    "agrees_with_archived_evidence": true
+  },
+  "build_warnings": {
+    "count": 13,
+    "all_found_in_delivery_log": true,
+    "all_found_in_original_build_log_after_line_normalization": true,
+    "original_logs": [
+      "/Users/zheli/科研/AI4MATH/review/char2theta_global_review_20261107/baseline-01/runs/20261107-050653-21b2886a/01-build.log"
+    ],
+    "unmatched_delivery": [],
+    "unmatched_original": []
+  },
+  "audit_log": "Audited 2631 declarations from Char2Theta modules (including private and generated declarations): only propext, Classical.choice, Quot.sound allowed.",
+  "candidate_baseline03": {
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_global_review_20261107/baseline-03/runs/20261107-062747-71819234/result.json",
+    "result_hash_matches": true,
+    "status": "VERIFIED"
+  },
+  "evidence_hashes": {
+    "evidence/type-comparison.json": "f103beb67e8631172f1cdde8bf366fe8ff84637e2b47a8b4c00b937b1015fde5",
+    "evidence/code-token-comparison.json": "753f74ec140e980c8bb4a0085ac613a09ce2b256eb0481c2116f5a4ba174a7dc",
+    "evidence/final-build-warnings.json": "2ad5264a32c23a99de82c0345004d290067308c56aab07ca2f2d6b4a8a82ebea",
+    "trusted-delivery/runs/20261107-063052-d5188183/02-inspect-environment.log": "50ecab42735b26eb983e6acc66df8c12211727aa9f5e4da6dc56ba767cd44cff",
+    "trusted-delivery/runs/20261107-063052-d5188183/03-audit.log": "9d261c60bafa22db2262f7b9c1666c2c98499d8307da386717604b3357acee79",
+    "trusted-delivery/runs/20261107-063052-d5188183/00-inspect-imports.log": "1d7403e73cce93427d65921f9b7c153068f04cb909411c420c55ef4471e1ea3e",
+    "trusted-delivery/runs/20261107-063052-d5188183/01-build.log": "208c43ad5b95f3fff7d395b22814ddf0d020831b0c1d2e6e7f3fe3d92f649fee"
+  },
+  "verification_result_hash_matches": true,
+  "verification_type_comparison_matches_external_evidence": true,
+  "source_check_sha256": "36e09021c9c288c83851b47f7b96656f269fdcd61217c2fbe4f388afe8058381",
+  "target_check_sha256": "b273b293cb31ab3df396d7c1c499114992e9af6de3eb1013c63e5ab6ec8d0d0f"
+}

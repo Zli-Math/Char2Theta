@@ -1,0 +1,178 @@
+{
+  "schema": "char2theta-verification/v1",
+  "task": "canonical-roots",
+  "date": "2026-11-04",
+  "project_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "status": "VERIFIED",
+  "target_count": 37,
+  "imported_project_modules": 12,
+  "full_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/trusted-delivery",
+    "run": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/trusted-delivery/runs/20261104-215359-fce7af7f",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/trusted-delivery/runs/20261104-215359-fce7af7f/result.json",
+    "result_sha256": "20e63421a3abec49f8a913d65fa6bbe9a16879fb92fe847097e418f13013d790",
+    "stage_results": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/trusted-delivery/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicMetaplectic.lean",
+          "Char2Theta/Section1/DyadicPfister.lean",
+          "Char2Theta/Section1/DyadicTopology.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean",
+          "Char2Theta/Section2/CanonicalRoots.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/trusted-delivery/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.Dyadic.rootShearLinear_zero",
+          "Char2Theta.Dyadic.rootShearLinear_add",
+          "Char2Theta.Dyadic.rootShearLinear_conjugate",
+          "Char2Theta.Dyadic.rootShearLinear_scale",
+          "Char2Theta.Dyadic.metaplecticKernel_sq",
+          "Char2Theta.Dyadic.metaplectic_additive_lift_unique",
+          "Char2Theta.Dyadic.localIntertwinerLinearChange_refl",
+          "Char2Theta.Dyadic.localIntertwinerRootShear_mem_derived",
+          "Char2Theta.Dyadic.canonicalDifferenceRoot_projection",
+          "Char2Theta.Dyadic.canonicalLongRoot_projection",
+          "Char2Theta.Dyadic.canonicalShortRoot_projection",
+          "Char2Theta.Dyadic.omegaPsi_canonicalDifferenceRoot",
+          "Char2Theta.Dyadic.omegaPsi_canonicalShortRoot",
+          "Char2Theta.Dyadic.omegaPsi_canonicalLongRoot",
+          "Char2Theta.Dyadic.canonicalDifferenceRoot_operator",
+          "Char2Theta.Dyadic.canonicalQuadraticRoot_operator",
+          "Char2Theta.Dyadic.omegaPsi_canonicalDifferenceRoot_lattice",
+          "Char2Theta.Dyadic.omegaPsi_canonicalShortRoot_lattice",
+          "Char2Theta.Dyadic.omegaPsi_canonicalLongRoot_lattice",
+          "Char2Theta.Dyadic.canonicalNegativeQuadraticRoot_conjugate",
+          "Char2Theta.Dyadic.omegaPsi_canonicalNegativeQuadraticRoot",
+          "Char2Theta.Dyadic.omegaPsi_canonicalWeyl",
+          "Char2Theta.Dyadic.rootShearLinear_apply_single",
+          "Char2Theta.Dyadic.rootShearLinear_transpose",
+          "Char2Theta.Dyadic.rootShearLinear_symm",
+          "Char2Theta.Dyadic.canonicalDifferenceRoot_matrix",
+          "Char2Theta.Dyadic.canonicalLongRoot_matrix",
+          "Char2Theta.Dyadic.canonicalShortRoot_matrix",
+          "Char2Theta.Dyadic.canonicalNegativeQuadraticRoot_matrix",
+          "Char2Theta.Dyadic.canonicalDifferenceRoot_mem_K",
+          "Char2Theta.Dyadic.canonicalLongRoot_mem_K",
+          "Char2Theta.Dyadic.canonicalShortRoot_mem_K",
+          "Char2Theta.Dyadic.tauL_canonicalDifferenceRoot",
+          "Char2Theta.Dyadic.tauL_canonicalLongRoot",
+          "Char2Theta.Dyadic.tauL_canonicalShortRoot",
+          "Char2Theta.Dyadic.canonicalWeyl_eq_scalar_fourier",
+          "Char2Theta.Dyadic.canonicalNegativeQuadraticRoot_weyl"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/trusted-delivery/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ]
+  },
+  "audit": {
+    "declaration_count": 2044,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/trusted-delivery/runs/20261104-215359-fce7af7f/03-audit.log",
+    "audit_file_unchanged": true
+  },
+  "elaborated_targets": {
+    "comparison_file": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/target-comparison.json",
+    "status": "IDENTICAL",
+    "target_count": 37,
+    "compared": "all target names, kinds, owning modules and elaborated types",
+    "v4_baseline_sha256": "c3e99a1f1743960c2c56b79e08ae1b8534af1c53d297c677fad5163c3c598c57",
+    "delivery_baseline_sha256": "a3dbcffc969c1492a28de1e65f3cf79d0551eca71e38d71e5f9eac4c1a98b5b6",
+    "trusted_check_programs_unchanged": true
+  },
+  "candidate_proof_contract_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/baseline-v4",
+    "run": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/baseline-v4/runs/20261104-214112-67b532f0",
+    "status": "VERIFIED",
+    "source_sha256": "65c7b09f9785fa747fd13915a327f1a94df3f7493ba790a9b4683dca87159500"
+  },
+  "delivery_changes_since_candidate": "Two line wraps, entry module overview, task metadata and added documentation protection; mathematical target records unchanged.",
+  "lean_lsp": {
+    "requests_responses": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/lsp.jsonl",
+    "shutdown": {
+      "chunk_id": "3201b3",
+      "wall_time_seconds": 0.140815625,
+      "exit_code": 0,
+      "original_token_count": 2,
+      "output": "STOP\r\n"
+    },
+    "diagnosed_source_sha256": "65c7b09f9785fa747fd13915a327f1a94df3f7493ba790a9b4683dca87159500"
+  },
+  "independent_compile": {
+    "log": "/Users/zheli/科研/AI4MATH/review/char2theta_roots_20261104/reviewer-compile.log",
+    "exit_code": 0,
+    "source_sha256": "65c7b09f9785fa747fd13915a327f1a94df3f7493ba790a9b4683dca87159500"
+  },
+  "independent_review_report": "REVIEW.md",
+  "delivery_files_sha256": {
+    "Char2Theta.lean": "1d9760a7a76d6ce0d83ae98974dbb8bb3f74b19bb84482f5462c51b1d7ba915a",
+    "Char2Theta/Section2/CanonicalRoots.lean": "daabe7678db3ffff643d3a542c2b3998ff71b80491d93ce587cc449a0d0e03ca",
+    "README.md": "c1e4ecc01c297e10c82542ad32c027953da6e12ff036a21c7ec12671c4baf5aa",
+    "harness/tasks.json": "8db33625639d0360d4275b8c22f444a115ad89b4aa9170af90b1e2d4ae971e47",
+    "harness/tasks/canonical-roots.json": "2e1ddae58d109eaa769dbe4158c2e0222d252243ea9c20e7198b0f65c335ca14",
+    "docs/tasks/canonical-roots/PLAN.md": "8eb33cf8c92311598a64f053f8c9ef05297d920dd0c9b9ae4a9b0f082b41a8cb",
+    "docs/tasks/canonical-roots/STATUS.md": "d72e2e82cd659720410e04a7c42b7200dc2207fbc4260c4ba0c4dbd09d5ea31e"
+  },
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "git_head": "288ff63f6711a7eff0ad44c3617587c31714f940",
+  "commit_performed": false,
+  "push_performed": false,
+  "scope_limits": [
+    "parameter congruence descent",
+    "negative-root integral API",
+    "integral root generation",
+    "Proposition 2.1 irreducibility",
+    "deep-congruence splitting",
+    "subsequent quotient identifications"
+  ]
+}

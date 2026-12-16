@@ -1,0 +1,147 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "q2-kernel",
+  "description": "PDF p. 10, §4.1.2. Projection, matrix image and elementary rank of the actual representation kernel; finite cover and image orders.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.Q2.kernel_projection_injective",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.integral_projection_matrix",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.difference_projection",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.realized_add",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.realized_sum",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.realized_off_diagonal",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.realized_diagonal_pair",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.realized_trace_zero",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.realized_alternating",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.kernel_blocks_card",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.proposition_4_1_image",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.proposition_4_1_rank",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.level_four_orders",
+      "module": "Char2Theta.Section4.Q2Kernel"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "kernel_projection_injective"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "integral_projection_matrix"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "difference_projection"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "realized_add"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "realized_sum"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "realized_off_diagonal"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "realized_diagonal_pair"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "realized_trace_zero"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "realized_alternating"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "kernel_blocks_card"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "proposition_4_1_image"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "proposition_4_1_rank"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Kernel.lean",
+      "declaration": "level_four_orders"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "harness/tasks/q2-clifford.json",
+    "docs/tasks/q2-normalizer/PLAN.md",
+    "harness/tasks/q2-normalizer.json",
+    "harness/README.md",
+    "docs/tasks/q2-weyl/PLAN.md",
+    "harness/tasks/q2-weyl.json",
+    "harness/tasks/q2-gates.json",
+    "docs/tasks/q2-gates/PLAN.md",
+    "harness/tasks/q2-kernel.json",
+    "docs/tasks/q2-kernel/PLAN.md"
+  ]
+}

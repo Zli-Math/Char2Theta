@@ -29,11 +29,14 @@ class HarnessIntegration(unittest.TestCase):
         cls.base = Path(cls.temp.name)
         cls.root = cls.base / "candidate"
         cls.state = cls.base / "trusted"
-        for rel in ("Char2Theta", "scripts", "harness"):
+        for rel in ("Char2Theta", "scripts", "harness", "docs"):
             (cls.root / rel).mkdir(parents=True, exist_ok=True)
         cls.file = cls.root / "Char2Theta/Basic.lean"
         cls.file.write_text(SOURCE)
         (cls.root / "Char2Theta.lean").write_text("import Char2Theta.Basic\n")
+        (cls.root / "docs/Char2Theta.pdf").write_bytes(b"fixture source: anchor equals two")
+        (cls.root / "harness/SourceContracts.lean").write_text(
+            "import Char2Theta\nexample : Char2Theta.anchor = 2 := rfl\n")
         shutil.copy2(PROJECT / "lean-toolchain", cls.root / "lean-toolchain")
         shutil.copy2(PROJECT / "Audit.lean", cls.root / "Audit.lean")
         shutil.copy2(PROJECT / "harness/Inspect.lean", cls.root / "harness/Inspect.lean")
@@ -78,11 +81,6 @@ class HarnessIntegration(unittest.TestCase):
             raise AssertionError(f"Expected exit {expected}, got {result.returncode}\n{result.stdout}")
         return result.stdout
 
-    def build(self):
-        result = subprocess.run(["lake", "build"], cwd=self.root, text=True,
-                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=60)
-        self.assertEqual(result.returncode, 0, result.stdout)
-
     def mutate(self, old, new):
         self.assertIn(old, SOURCE)
         self.file.write_text(SOURCE.replace(old, new))
@@ -98,6 +96,14 @@ class HarnessIntegration(unittest.TestCase):
     def test_definition_change_rejected(self):
         self.mutate("def anchor : Nat := 2", "def anchor : Nat := 3")
         self.assertIn("Frozen", self.cli("check", "--stage", "contract"))
+
+    def test_buildable_model_disagrees_with_source_at_init(self):
+        # The candidate still builds and proves its own theorem, but fails the external statement.
+        self.file.write_text(SOURCE.replace("Nat := 2", "Nat := 3").replace("anchor = 2", "anchor = 3"))
+        rejected = self.base / "different-model"
+        output = self.cli("init", "--task", str(self.task), "--state", str(rejected))
+        self.assertIn("source-semantics: exit", output)
+        self.assertFalse((rejected / "baseline.json").exists())
 
     def test_unlisted_proof_change_rejected(self):
         self.mutate("  rfl", "  simp [anchor]")
@@ -119,14 +125,12 @@ class HarnessIntegration(unittest.TestCase):
         (self.root / "Standalone.lean").write_text("theorem extra : True := by trivial\n")
         self.assertIn("top-level Lean source", self.cli("check", "--stage", "static"))
 
-    def test_removed_target_checked_after_build(self):
+    def test_removed_target_checked_after_edit(self):
         self.file.write_text(SOURCE.replace("theorem target : True := by\n  trivial\n", ""))
-        self.build()
         self.assertIn("target missing", self.cli("check", "--stage", "environment"))
 
-    def test_changed_elaborated_type_checked_after_build(self):
+    def test_changed_elaborated_type_checked_after_edit(self):
         self.mutate("theorem target : True := by\n  trivial", "theorem target : 1 = 1 := by\n  rfl")
-        self.build()
         self.assertIn("target type changed", self.cli("check", "--stage", "environment"))
 
     def test_sorry_rejected_by_real_axiom_audit(self):
@@ -135,7 +139,6 @@ class HarnessIntegration(unittest.TestCase):
 
     def test_custom_axiom_rejected_by_original_audit(self):
         self.file.write_text(SOURCE.replace("namespace Char2Theta", "namespace Char2Theta\naxiom injected : False"))
-        self.build()
         self.assertIn("injected", self.cli("check", "--stage", "audit"))
 
     def test_candidate_checker_tamper_rejected_by_snapshot(self):

@@ -1,0 +1,195 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "lattice-irreducibility",
+  "description": "Integral canonical-root generation of the original metaplectic K and Proposition 2.1 irreducibility.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.submodule_single_mem_of_separating_multipliers",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_local_symmetric_pivot",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.square_congr_four_iff_congr_two",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integral_longRoot_phases_separate",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeSubmodule_delta_mem",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_weyl_delta_ne_zero",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_isIrreducible",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_unit_rankOneWeilDefect_neg_one",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.local_matrix_unit_column",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.local_matrix_block_reduction",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.local_matrix_diagonal_reduction",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.local_symplectic_mem_of_upper_lower",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symmetric_matrix_root_decomposition",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralIntertwinerRootGroup_symmetric",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralIntertwinerRootGroup_projection_surjective",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralIntertwinerRootGroup_weyl",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralIntertwinerRootGroup_diagonal",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralIntertwinerRootGroup_neg_one",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralIntertwinerRootGroup_le_canonical",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralCanonicalRoots_generate",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "submodule_single_mem_of_separating_multipliers"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "symplectic_local_symmetric_pivot"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "square_congr_four_iff_congr_two"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "integral_longRoot_phases_separate"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "latticeSubmodule_delta_mem"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "tauL_weyl_delta_ne_zero"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "tauL_isIrreducible"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "exists_unit_rankOneWeilDefect_neg_one"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "local_matrix_unit_column"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "local_matrix_block_reduction"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "local_matrix_diagonal_reduction"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "local_symplectic_mem_of_upper_lower"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "symmetric_matrix_root_decomposition"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "integralIntertwinerRootGroup_symmetric"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "integralIntertwinerRootGroup_projection_surjective"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "integralIntertwinerRootGroup_weyl"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "integralIntertwinerRootGroup_diagonal"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "integralIntertwinerRootGroup_neg_one"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "integralIntertwinerRootGroup_le_canonical"
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "integralCanonicalRoots_generate"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/lattice-irreducibility.json"
+  ]
+}

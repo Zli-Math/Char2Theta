@@ -1,0 +1,203 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "heisenberg-quotient",
+  "description": "The actual integral Heisenberg quotient, its center character, and descent of the lattice action.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.heisenberg_deep_mul",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenberg_deep_inv",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenberg_deep_conj",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenbergDeep_le_label_ker",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenberg_center_mem_deep",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergCenter_mk",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergCenter_injective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergLabel_surjective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenberg_exact",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergCenter_central",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralHeisenbergInclusion_injective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.mem_integralHeisenbergInclusion_range",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.two_mul_mem_four_iff",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenberg_center_eq",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeCentralCharacter_surjective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeCentralCharacter_not_injective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenbergDeep_fixed_iff",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralHeisenberg_lattice_stable",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenbergDeep_le_lattice_ker",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergRepresentation_mk",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergRepresentation_center",
+      "module": "Char2Theta.Section3.Heisenberg"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenberg_deep_mul"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenberg_deep_inv"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenberg_deep_conj"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenbergDeep_le_label_ker"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenberg_center_mem_deep"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergCenter_mk"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergCenter_injective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergLabel_surjective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenberg_exact"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergCenter_central"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "integralHeisenbergInclusion_injective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "mem_integralHeisenbergInclusion_range"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "two_mul_mem_four_iff"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenberg_center_eq"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeCentralCharacter_surjective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeCentralCharacter_not_injective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenbergDeep_fixed_iff"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "integralHeisenberg_lattice_stable"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenbergDeep_le_lattice_ker"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergRepresentation_mk"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergRepresentation_center"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/heisenberg-quotient.json"
+  ]
+}

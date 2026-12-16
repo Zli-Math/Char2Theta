@@ -1488,3 +1488,59 @@ theorem projectiveSymplectic_mk (N : ℕ) (U : Clifford N) :
 
 end
 end Char2Theta
+
+/-! ## Orthogonal versus symplectic labels in §1.2
+
+The anisotropic binary exception is equality of the two sets of linear automorphisms.
+The hyperbolic binary plane supplies a nondegenerate example where the orthogonal
+condition is strictly stronger than preservation of the polar form.
+-/
+
+namespace Char2Theta.Heisenberg₂
+
+/-- In the anisotropic binary plane, the orthogonal and symplectic automorphisms coincide. -/
+theorem anisotropicPlane_orthogonal_eq_symplectic :
+    {g : (Fin 2 → F₂) ≃ₗ[F₂] (Fin 2 → F₂) | ∀ x, anisotropicPlaneQ (g x) = anisotropicPlaneQ x} =
+      {g | ∀ x y, QuadraticMap.polar anisotropicPlaneQ (g x) (g y) =
+        QuadraticMap.polar anisotropicPlaneQ x y} := by
+  ext g
+  constructor
+  · intro hg x y
+    change ∀ x, anisotropicPlaneQ (g x) = anisotropicPlaneQ x at hg
+    simp only [QuadraticMap.polar, ← g.map_add, hg]
+  · intro _ x
+    exact anisotropicPlaneQ_invariant g x
+
+/-- The polar form of the anisotropic binary plane is nondegenerate. -/
+theorem anisotropicPlane_polar_nondegenerate :
+    ∀ x : Fin 2 → F₂, (∀ y, QuadraticMap.polar anisotropicPlaneQ x y = 0) → x = 0 := by
+  decide
+
+/-- The binary hyperbolic form `Q(x,y) = xy`. -/
+def hyperbolicPlaneQ : QuadraticForm F₂ (Fin 2 → F₂) :=
+  ( !![0, 1; 0, 0] : Matrix (Fin 2) (Fin 2) F₂).toQuadraticForm'
+
+/-- This counterexample also has a nondegenerate alternating polar form. -/
+theorem hyperbolicPlane_polar_nondegenerate :
+    ∀ x : Fin 2 → F₂, (∀ y, QuadraticMap.polar hyperbolicPlaneQ x y = 0) → x = 0 := by
+  decide
+
+/-- A symplectic linear automorphism need not preserve the hyperbolic quadratic form. -/
+theorem hyperbolicPlane_symplectic_not_orthogonal :
+    ∃ g : (Fin 2 → F₂) ≃ₗ[F₂] (Fin 2 → F₂),
+      (∀ x y, QuadraticMap.polar hyperbolicPlaneQ (g x) (g y) =
+        QuadraticMap.polar hyperbolicPlaneQ x y) ∧
+      ¬∀ x, hyperbolicPlaneQ (g x) = hyperbolicPlaneQ x := by
+  let f : Module.End F₂ (Fin 2 → F₂) := Matrix.toLin' !![1, 1; 0, 1]
+  have hf : Function.Involutive f := by
+    change ∀ x, f (f x) = x
+    decide
+  let g := LinearEquiv.ofInvolutive f hf
+  refine ⟨g, ?_, ?_⟩
+  · change ∀ x y, QuadraticMap.polar hyperbolicPlaneQ (f x) (f y) =
+      QuadraticMap.polar hyperbolicPlaneQ x y
+    decide
+  · change ¬∀ x, hyperbolicPlaneQ (f x) = hyperbolicPlaneQ x
+    decide
+
+end Char2Theta.Heisenberg₂

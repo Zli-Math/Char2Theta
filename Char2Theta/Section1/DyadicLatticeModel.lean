@@ -1,6 +1,5 @@
 import Char2Theta.Section1.DyadicCharacter
 import Mathlib.LinearAlgebra.SymplecticGroup
-import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.RepresentationTheory.Subrepresentation
 
 /-!
@@ -9,12 +8,11 @@ import Mathlib.RepresentationTheory.Subrepresentation
 本文件集中格与表示的约定、坐标格紧开性、Schwartz–Bruhat 空间及局部子空间 `S_L`。
 构造 `S_L` 与有限商 `(𝒪/2𝒪)^n` 上函数空间的同构，证明 delta 基和维数 `q^(en)`，
 再构造有限 Fourier、局部相位与坐标剪切，证明根算子的稳定性和有限坐标公式。
-最后给出从实际环境表示及生成元公式构造限制表示的条件性接口。
 
 主要入口：`latticeEquivFinite`、`latticeDeltaBasis`、`localLatticeSpace_finrank`、
-`finiteFourier`、`latticeLongRoot`、`latticeShortRoot`、`latticeShear`、
-`latticeRepresentationOfGenerators`。该接口要求已有环境表示，尚未据此构造
-具体 metaplectic 群、完整 Weil 表示或原文的 `τ_L`。
+`finiteFourier`、`latticeLongRoot`、`latticeShortRoot`、`latticeShear`。
+实际 Weil 作用及格稳定性见 `DyadicWeil`，原文 `τ_L` 接口见 `DyadicTopology`；
+本文件中的根算子在 `Section2.CanonicalRoots` 中识别为规范提升的作用。
 -/
 
 set_option autoImplicit false
@@ -953,36 +951,6 @@ theorem latticeLongRoot_apply (i : Fin n) (t : Integers F) (f : LocalLatticeSpac
 theorem latticeShortRoot_apply (i j : Fin n) (t : Integers F) (f : LocalLatticeSpace F n) (z : Fin n → F) :
     (latticeShortRoot F n ψ hψ i j t f).val.val z = (ψ (2 * (t : F) * z i * z j) : ℂ) * f.val.val z := rfl
 
-/-- The long-root family satisfies the additive parameter law on actual local functions. -/
-def latticeLongRootRepresentation (i : Fin n) :
-    Representation ℂ (Multiplicative (Integers F)) (LocalLatticeSpace F n) where
-  toFun t := (latticeLongRoot F n ψ hψ i t.toAdd).toLinearMap
-  map_one' := by
-    ext f z
-    change (ψ ((0 : F) * z i ^ 2) : ℂ) * f.val.val z = f.val.val z
-    simp
-  map_mul' t s := by
-    ext f z
-    change (ψ (((t.toAdd : F) + (s.toAdd : F)) * z i ^ 2) : ℂ) * f.val.val z =
-      (ψ ((t.toAdd : F) * z i ^ 2) : ℂ) *
-        ((ψ ((s.toAdd : F) * z i ^ 2) : ℂ) * f.val.val z)
-    simp [add_mul, ψ.map_add_eq_mul, mul_assoc]
-
-/-- The upper short-root family also gives a representation of the additive parameter group. -/
-def latticeShortRootRepresentation (i j : Fin n) :
-    Representation ℂ (Multiplicative (Integers F)) (LocalLatticeSpace F n) where
-  toFun t := (latticeShortRoot F n ψ hψ i j t.toAdd).toLinearMap
-  map_one' := by
-    ext f z
-    change (ψ (2 * (0 : F) * z i * z j) : ℂ) * f.val.val z = f.val.val z
-    simp
-  map_mul' t s := by
-    ext f z
-    change (ψ (2 * ((t.toAdd : F) + (s.toAdd : F)) * z i * z j) : ℂ) * f.val.val z =
-      (ψ (2 * (t.toAdd : F) * z i * z j) : ℂ) *
-        ((ψ (2 * (s.toAdd : F) * z i * z j) : ℂ) * f.val.val z)
-    simp [mul_add, add_mul, ψ.map_add_eq_mul, mul_assoc]
-
 /-- The restricted long-root operator has the stated finite coordinate formula. -/
 theorem latticeLongRoot_finite (i : Fin n) (t : Integers F) (f : LocalLatticeSpace F n)
     (x : Fin n → Integers F) :
@@ -1108,145 +1076,12 @@ theorem latticeShear_apply (i j : Fin n) (hij : i ≠ j) (t : Integers F)
     (f : LocalLatticeSpace F n) (z : Fin n → F) :
     (latticeShear F n i j hij t f).val.val z = f.val.val (rootShear F n i j hij t z) := rfl
 
-/-- The coordinate-shear family gives a representation of its additive parameter group. -/
-def latticeShearRepresentation (i j : Fin n) (hij : i ≠ j) :
-    Representation ℂ (Multiplicative (Integers F)) (LocalLatticeSpace F n) where
-  toFun t := (latticeShear F n i j hij t.toAdd).toLinearMap
-  map_one' := by
-    ext f z
-    change f.val.val (rootShear F n i j hij 0 z) = f.val.val z
-    congr 1
-    ext k
-    by_cases hk : k = j <;> simp [rootShear, hk]
-  map_mul' t s := by
-    ext f z
-    change f.val.val (rootShear F n i j hij ((t.toAdd : F) + (s.toAdd : F)) z) =
-      f.val.val (rootShear F n i j hij s.toAdd (rootShear F n i j hij t.toAdd z))
-    congr 1
-    ext k
-    by_cases hk : k = j <;> simp [rootShear, hk, hij]
-    ring
-
 /-- Coordinate formula after passing to the finite quotient model. -/
 theorem latticeShear_finite (i j : Fin n) (hij : i ≠ j) (t : Integers F)
     (f : LocalLatticeSpace F n) (x : Fin n → Integers F) :
     latticeEquivFinite F n (latticeShear F n i j hij t f) (reduceVector F n x) =
       latticeEquivFinite F n f (reduceVector F n (integralRootShear F n i j t x)) := by
   simp
-
-end
-end Char2Theta.Dyadic
-
-/-!
-## Restricting an ambient representation using the lattice generator formulas
-
-This is a conditional construction: the input is an actual representation of a
-specified group, a proof that the specified elements generate that group, and
-proofs of their operator formulas. In particular it does not supply the local
-metaplectic cover, the Weil representation, or its Fourier restriction formula.
-Once those inputs are available for the inverse image of `Sp(L)`, the output is
-the restriction called `τ_L` in §1.3, on the original local function subspace.
--/
-
-namespace Char2Theta.Dyadic
-noncomputable section
-
-section Restriction
-variable {G V : Type*} [Group G] [AddCommGroup V] [Module ℂ V]
-  (ρ : Representation ℂ G V) (U : Submodule ℂ V) [FiniteDimensional ℂ U]
-
-/-- On a finite-dimensional invariant subspace, invariance under an invertible
-ambient operator also implies invariance under its inverse. -/
-theorem invariant_inverse_of_finiteDimensional (g : G)
-    (h : ∀ v ∈ U, ρ g v ∈ U) : ∀ v ∈ U, ρ g⁻¹ v ∈ U := by
-  let T : U →ₗ[ℂ] U := (ρ g).restrict (fun v hv => h v hv)
-  have hi : Function.Injective T := by
-    intro u v huv
-    apply Subtype.ext
-    exact (ρ.apply_bijective g).injective (congrArg Subtype.val huv)
-  intro v hv
-  obtain ⟨u, hu⟩ := LinearMap.surjective_of_injective hi ⟨v, hv⟩
-  have he : ρ g u.val = v := congrArg Subtype.val hu
-  rw [← he, ← Module.End.mul_apply, ← map_mul, inv_mul_cancel, map_one]
-  exact u.property
-
-/-- Forward invariance on group generators suffices for a finite-dimensional
-subspace; no additional inverse-invariance hypothesis is needed. -/
-theorem invariant_of_group_generators (S : Set G) (hS : Subgroup.closure S = ⊤)
-    (h : ∀ g ∈ S, ∀ v ∈ U, ρ g v ∈ U) : ∀ g : G, ∀ v ∈ U, ρ g v ∈ U := by
-  intro g
-  have hg : g ∈ Subgroup.closure S := by rw [hS]; trivial
-  induction hg using Subgroup.closure_induction with
-  | mem g hg => exact h g hg
-  | one => intro v hv; simpa using hv
-  | mul g k _ _ hg hk =>
-    intro v hv
-    simpa only [map_mul, Module.End.mul_apply] using hg _ (hk v hv)
-  | inv g _ hg => exact invariant_inverse_of_finiteDimensional ρ U g hg
-
-end Restriction
-
-variable (F : Type*) [NormedField F] [NormedAlgebra ℚ_[2] F]
-  [FiniteDimensional ℚ_[2] F] (n : ℕ)
-  (ψ : AddChar F ℂˣ) (hψ : HasConductorFour (Integers F).toSubring ψ)
-
-/-- Operator formulas sufficient for lattice stability. The Fourier case is an
-explicit equality on `S_L` to be proved for an ambient Fourier operator; the
-invertibility of the finite transform alone does not establish that equality. -/
-inductive LatticeGeneratorFormula (T : Module.End ℂ (SchwartzBruhat (Fin n → F))) : Prop
-  | longRoot (i : Fin n) (t : Integers F)
-      (h : T = (longRootOperator F n ψ hψ i t).toLinearMap)
-  | shortRoot (i j : Fin n) (t : Integers F)
-      (h : T = (shortRootOperator F n ψ hψ i j t).toLinearMap)
-  | shear (i j : Fin n) (hij : i ≠ j) (t : Integers F)
-      (h : T = (shearOperator F n i j hij t).toLinearMap)
-  | fourier (c : ℂˣ)
-      (h : ∀ f : LocalLatticeSpace F n, T f.val = (latticeFiniteFourier F n ψ hψ c f).val)
-  | scalar (c : ℂ) (h : T = c • LinearMap.id)
-
-/-- Each listed formula preserves the support and periodicity defining `S_L`. -/
-theorem LatticeGeneratorFormula.stable
-    {T : Module.End ℂ (SchwartzBruhat (Fin n → F))}
-    (h : LatticeGeneratorFormula F n ψ hψ T)
-    (f : SchwartzBruhat (Fin n → F)) (hf : f ∈ LocalLatticeSpace F n) :
-    T f ∈ LocalLatticeSpace F n := by
-  cases h with
-  | longRoot i t h => rw [h]; exact longRootOperator_stable F n ψ hψ i t f hf
-  | shortRoot i j t h => rw [h]; exact shortRootOperator_stable F n ψ hψ i j t f hf
-  | shear i j hij t h => rw [h]; exact shearOperator_stable F n i j hij t f hf
-  | fourier c h => rw [h ⟨f, hf⟩]; exact (latticeFiniteFourier F n ψ hψ c ⟨f, hf⟩).property
-  | scalar c h => rw [h]; exact (LocalLatticeSpace F n).smul_mem c hf
-
-variable {G : Type*} [Group G] (ω : Representation ℂ G (SchwartzBruhat (Fin n → F)))
-  (S : Set G) (hS : Subgroup.closure S = ⊤)
-  (hform : ∀ g ∈ S, LatticeGeneratorFormula F n ψ hψ (ω g))
-
-include hS hform in
-/-- Conditional stability for an ambient representation with verified generator
-formulas. No existence of such a representation is asserted here. -/
-theorem lattice_stable_of_generatorFormulas (g : G)
-    (f : SchwartzBruhat (Fin n → F)) (hf : f ∈ LocalLatticeSpace F n) :
-    ω g f ∈ LocalLatticeSpace F n :=
-  invariant_of_group_generators ω (LocalLatticeSpace F n) S hS
-    (fun g hg f hf => (hform g hg).stable F n ψ hψ f hf) g f hf
-
-/-- The original lattice submodule as a mathlib subrepresentation, conditional
-on the ambient representation, generation, and formula inputs. -/
-def latticeSubrepresentationOfGenerators : Subrepresentation ω where
-  toSubmodule := LocalLatticeSpace F n
-  apply_mem_toSubmodule g _ hf :=
-    lattice_stable_of_generatorFormulas F n ψ hψ ω S hS hform g _ hf
-
-/-- The restriction construction that will give `τ_L` after an actual local Weil
-representation and its generator formulas have been supplied. -/
-def latticeRepresentationOfGenerators : Representation ℂ G (LocalLatticeSpace F n) :=
-  (latticeSubrepresentationOfGenerators F n ψ hψ ω S hS hform).toRepresentation
-
-/-- The inclusion into local Schwartz–Bruhat functions intertwines the restricted
-representation with the given ambient representation. -/
-@[simp]
-theorem latticeRepresentationOfGenerators_apply (g : G) (f : LocalLatticeSpace F n) :
-    (latticeRepresentationOfGenerators F n ψ hψ ω S hS hform g f).val = ω g f.val := rfl
 
 end
 end Char2Theta.Dyadic

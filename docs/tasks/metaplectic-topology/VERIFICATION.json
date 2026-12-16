@@ -1,0 +1,56 @@
+{
+  "schema": "char2theta-task-verification/v1",
+  "date": "2026-11-04",
+  "task": "metaplectic-topology",
+  "source_base_commit": "288ff63f6711a7eff0ad44c3617587c31714f940",
+  "status": "VERIFIED",
+  "actual_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "actual_run": "/Users/zheli/科研/AI4MATH/review/char2theta_topology_20261104/trusted-final/runs/20261104-141406-e9d1c471",
+  "candidate_run": "/Users/zheli/科研/AI4MATH/review/char2theta_topology_20261104/trusted-review/runs/20261104-140947-b34f88ef",
+  "lean_version": "4.32.0",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "imported_project_modules": 11,
+  "checked_targets": 25,
+  "audited_project_declarations": 1910,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "review_target_sha256": {
+    "Char2Theta.lean": "0599475884d04b802090da05794069f81d7cfe8c8cdc068be6eae4fdfd378505",
+    "Char2Theta/Section1/DyadicTopology.lean": "8160f2097ad148ea02ff5ebc1f787a237de2d076d91ab87d57fe8f33bf6a9797",
+    "README.md": "cea03b926d88361ffe0c14968cf2f67200a4fb2cd48072b1aac37a379025ad04",
+    "harness/tasks.json": "eb64c012ac2974d8855f4250989df6ce47cd3192ea12451cd8292203b777dc36",
+    "harness/tasks/metaplectic-topology.json": "5522a81957aa0ab9cdae88e0907cd70e4c3866b699245d9dbb0e44318b26124d",
+    "docs/tasks/metaplectic-topology/PLAN.md": "5d0263ff3e4de689b93bdfd750ca9114dabcfe406c373b9556277e2a4eb32009",
+    "docs/tasks/metaplectic-topology/STATUS.md": "35cf3d0d689cacc097d836ca708b4167422f799b94acb2a6c9b76da8a967ae33"
+  },
+  "actual_source_matches_review_target": true,
+  "all_commands_exit_zero": true,
+  "timed_out": false,
+  "new_linter_warning": {
+    "file": "Char2Theta/Section1/DyadicTopology.lean",
+    "line": 182,
+    "kind": "unusedSectionVars",
+    "detail": "symplecticBigCell_coordinates_continuous retains unused finite-dimensional instance; optional interface cleanup"
+  },
+  "lsp": {
+    "method": "project-pinned lean-lsp-mcp via stdio relay",
+    "raw_log": "/Users/zheli/科研/AI4MATH/review/char2theta_topology_20261104/lsp.jsonl",
+    "raw_log_scope": "MCP requests and responses only; no original shutdown stderr or process-exit record.",
+    "shutdown_session_observation": {
+      "source": "conversation tool output; not a separately archived original process record",
+      "exit_code_observed": 0,
+      "warning_observed": "upstream asyncio Event loop is closed during transport cleanup",
+      "original_record_archived": false
+    }
+  },
+  "git_commit_created": false,
+  "git_push_performed": false,
+  "limits": [
+    "Uses the existing pinned Mathlib dependency cache, not a clean rebuild of all dependencies.",
+    "Independent mathematical review scope is recorded in REVIEW.md.",
+    "This task does not claim completion of all interfaces in section 1.3."
+  ]
+}

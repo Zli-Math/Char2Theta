@@ -1,0 +1,114 @@
+{
+  "prove": {
+    "run": "20261217-040250-7d1773ab",
+    "status": "VERIFIED",
+    "stages": [
+      {
+        "stage": "inspect-header-commands",
+        "exit_code": 0
+      },
+      {
+        "stage": "inspect-imports",
+        "exit_code": 0
+      },
+      {
+        "stage": "build",
+        "exit_code": 0
+      },
+      {
+        "stage": "elaborate-headers",
+        "exit_code": 0
+      },
+      {
+        "stage": "inspect-header-progress",
+        "exit_code": 0
+      },
+      {
+        "stage": "inspect-environment",
+        "exit_code": 0
+      },
+      {
+        "stage": "inspect-progress",
+        "exit_code": 0
+      },
+      {
+        "stage": "source-semantics",
+        "exit_code": 0
+      },
+      {
+        "stage": "audit",
+        "exit_code": 0
+      }
+    ],
+    "audit": "Audited 3551 declarations from Char2Theta modules (including private and generated declarations): only propext, Classical.choice, Quot.sound allowed."
+  },
+  "checkpoints": [
+    {
+      "run": "20261217-035608-ff519ee2",
+      "completed": 0,
+      "last": null,
+      "status": "IN_PROGRESS"
+    },
+    {
+      "run": "20261217-035654-ab77210a",
+      "completed": 1,
+      "last": "Char2Theta.Dyadic.RamifiedLabels.irreducible_of_block_dimension",
+      "status": "IN_PROGRESS"
+    },
+    {
+      "run": "20261217-035723-945add7a",
+      "completed": 2,
+      "last": "Char2Theta.Dyadic.RamifiedLabels.weight_stable",
+      "status": "IN_PROGRESS"
+    },
+    {
+      "run": "20261217-035802-44758c5e",
+      "completed": 3,
+      "last": "Char2Theta.Dyadic.RamifiedLabels.weight_irreducible",
+      "status": "IN_PROGRESS"
+    },
+    {
+      "run": "20261217-040039-c087dcb4",
+      "completed": 4,
+      "last": "Char2Theta.Dyadic.RamifiedLabels.weights_inequivalent",
+      "status": "IN_PROGRESS"
+    },
+    {
+      "run": "20261217-040153-2b1bf252",
+      "completed": 5,
+      "last": "Char2Theta.Dyadic.RamifiedLabels.weight_constituents",
+      "status": "PROOFS_CHECKED"
+    }
+  ],
+  "delivery": {
+    "run": "20261217-041246-b228c3f5",
+    "status": "VERIFIED",
+    "stages": [
+      {
+        "stage": "inspect-imports",
+        "exit_code": 0
+      },
+      {
+        "stage": "build",
+        "exit_code": 0
+      },
+      {
+        "stage": "inspect-environment",
+        "exit_code": 0
+      },
+      {
+        "stage": "source-semantics",
+        "exit_code": 0
+      },
+      {
+        "stage": "audit",
+        "exit_code": 0
+      }
+    ],
+    "audit": "Audited 3569 declarations from Char2Theta modules (including private and generated declarations): only propext, Classical.choice, Quot.sound allowed."
+  },
+  "modules": 35,
+  "targets": 1660,
+  "contracts": 143,
+  "existing_harness_tests": 22
+}

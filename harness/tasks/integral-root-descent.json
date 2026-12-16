@@ -1,0 +1,325 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "integral-root-descent",
+  "description": "Integral root parameter descent, actual negative-root lattice action, finite quotient representations and deep-unit torus words (2.4).",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.rootParameter_congr",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.rootRepresentationMod_mk",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.canonicalRootWeylWord_neg_one",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.canonicalRootTorusWord_one",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.canonicalRootTorusWord_trivial",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeLongRoot_add_four",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeShortRoot_add_two",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeShear_add_two",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_longRoot_congr",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_shortRoot_congr",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_differenceRoot_congr",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.modTwo_eq_of_modFour_eq",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.canonicalWeyl_mem_K",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localFourierEquiv_lattice",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localFourierEquiv_symm_lattice",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_integralCanonicalWeyl",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralCanonicalNegativeLongRoot_val",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralCanonicalNegativeShortRoot_val",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeLongRoot",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeShortRoot",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeLongRoot_congr",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeShortRoot_congr",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_longRoot_parameter_ideal",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.longRootRepresentationMod_mk",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_shortRoot_parameter_ideal",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.shortRootRepresentationMod_mk",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_differenceRoot_parameter_ideal",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.differenceRootRepresentationMod_mk",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeLongRoot_parameter_ideal",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.negativeLongRootRepresentationMod_mk",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeShortRoot_parameter_ideal",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.negativeShortRootRepresentationMod_mk",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_longRootTorus_deepUnit",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_shortRootTorus_deepUnit",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_differenceRootTorus_deepUnit",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauLOperator_apply",
+      "module": "Char2Theta.Section2.CanonicalRoots"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "rootParameter_congr"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "rootRepresentationMod_mk"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "canonicalRootWeylWord_neg_one"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "canonicalRootTorusWord_one"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "canonicalRootTorusWord_trivial"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "latticeLongRoot_add_four"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "latticeShortRoot_add_two"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "latticeShear_add_two"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_longRoot_congr"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_shortRoot_congr"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_differenceRoot_congr"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "modTwo_eq_of_modFour_eq"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "canonicalWeyl_mem_K"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "localFourierEquiv_lattice"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "localFourierEquiv_symm_lattice"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_integralCanonicalWeyl"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "integralCanonicalNegativeLongRoot_val"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "integralCanonicalNegativeShortRoot_val"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_negativeLongRoot"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_negativeShortRoot"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_negativeLongRoot_congr"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_negativeShortRoot_congr"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_longRoot_parameter_ideal"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "longRootRepresentationMod_mk"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_shortRoot_parameter_ideal"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "shortRootRepresentationMod_mk"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_differenceRoot_parameter_ideal"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "differenceRootRepresentationMod_mk"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_negativeLongRoot_parameter_ideal"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "negativeLongRootRepresentationMod_mk"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_negativeShortRoot_parameter_ideal"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "negativeShortRootRepresentationMod_mk"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_longRootTorus_deepUnit"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_shortRootTorus_deepUnit"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauL_differenceRootTorus_deepUnit"
+    },
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "declaration": "tauLOperator_apply"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/integral-root-descent.json",
+    "docs/tasks/integral-root-descent/PLAN.md",
+    "README.md",
+    "harness/tasks.json",
+    "docs/tasks/integral-root-descent/STATUS.md"
+  ]
+}

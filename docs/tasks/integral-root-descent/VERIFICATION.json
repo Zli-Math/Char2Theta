@@ -1,0 +1,183 @@
+{
+  "schema": "char2theta-verification/v1",
+  "task": "integral-root-descent",
+  "date": "2026-11-05",
+  "project_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "status": "VERIFIED",
+  "target_count": 36,
+  "imported_project_modules": 12,
+  "full_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/trusted-delivery",
+    "run": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/trusted-delivery/runs/20261105-014330-20a63040",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/trusted-delivery/runs/20261105-014330-20a63040/result.json",
+    "result_sha256": "d3652ffc8ddfe06aa7e9024b8eef7c1ae8f69bbb741bafa248b4749457ef7bdf",
+    "stage_results": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/trusted-delivery/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicMetaplectic.lean",
+          "Char2Theta/Section1/DyadicPfister.lean",
+          "Char2Theta/Section1/DyadicTopology.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean",
+          "Char2Theta/Section2/CanonicalRoots.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/trusted-delivery/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.Dyadic.rootParameter_congr",
+          "Char2Theta.Dyadic.rootRepresentationMod_mk",
+          "Char2Theta.Dyadic.canonicalRootWeylWord_neg_one",
+          "Char2Theta.Dyadic.canonicalRootTorusWord_one",
+          "Char2Theta.Dyadic.canonicalRootTorusWord_trivial",
+          "Char2Theta.Dyadic.latticeLongRoot_add_four",
+          "Char2Theta.Dyadic.latticeShortRoot_add_two",
+          "Char2Theta.Dyadic.latticeShear_add_two",
+          "Char2Theta.Dyadic.tauL_longRoot_congr",
+          "Char2Theta.Dyadic.tauL_shortRoot_congr",
+          "Char2Theta.Dyadic.tauL_differenceRoot_congr",
+          "Char2Theta.Dyadic.modTwo_eq_of_modFour_eq",
+          "Char2Theta.Dyadic.canonicalWeyl_mem_K",
+          "Char2Theta.Dyadic.localFourierEquiv_lattice",
+          "Char2Theta.Dyadic.localFourierEquiv_symm_lattice",
+          "Char2Theta.Dyadic.tauL_integralCanonicalWeyl",
+          "Char2Theta.Dyadic.integralCanonicalNegativeLongRoot_val",
+          "Char2Theta.Dyadic.integralCanonicalNegativeShortRoot_val",
+          "Char2Theta.Dyadic.tauL_negativeLongRoot",
+          "Char2Theta.Dyadic.tauL_negativeShortRoot",
+          "Char2Theta.Dyadic.tauL_negativeLongRoot_congr",
+          "Char2Theta.Dyadic.tauL_negativeShortRoot_congr",
+          "Char2Theta.Dyadic.tauL_longRoot_parameter_ideal",
+          "Char2Theta.Dyadic.longRootRepresentationMod_mk",
+          "Char2Theta.Dyadic.tauL_shortRoot_parameter_ideal",
+          "Char2Theta.Dyadic.shortRootRepresentationMod_mk",
+          "Char2Theta.Dyadic.tauL_differenceRoot_parameter_ideal",
+          "Char2Theta.Dyadic.differenceRootRepresentationMod_mk",
+          "Char2Theta.Dyadic.tauL_negativeLongRoot_parameter_ideal",
+          "Char2Theta.Dyadic.negativeLongRootRepresentationMod_mk",
+          "Char2Theta.Dyadic.tauL_negativeShortRoot_parameter_ideal",
+          "Char2Theta.Dyadic.negativeShortRootRepresentationMod_mk",
+          "Char2Theta.Dyadic.tauL_longRootTorus_deepUnit",
+          "Char2Theta.Dyadic.tauL_shortRootTorus_deepUnit",
+          "Char2Theta.Dyadic.tauL_differenceRootTorus_deepUnit",
+          "Char2Theta.Dyadic.tauLOperator_apply"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/trusted-delivery/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ]
+  },
+  "audit": {
+    "declaration_count": 2109,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/trusted-delivery/runs/20261105-014330-20a63040/03-audit.log",
+    "audit_file_unchanged": true
+  },
+  "candidate_proof_contract_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/baseline-v2",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/baseline-v2/runs/20261105-012449-b0e795bf/result.json",
+    "status": "VERIFIED",
+    "source_sha256": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf"
+  },
+  "elaborated_targets": {
+    "status": "IDENTICAL",
+    "target_count": 36,
+    "compared": "all target names, kinds, owning modules and elaborated types",
+    "proof_baseline": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/baseline-v2/baseline.json",
+    "delivery_baseline": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/trusted-delivery/baseline.json",
+    "trusted_programs_identical": true
+  },
+  "v1_v2_definitionally_equal": {
+    "target_count": 35,
+    "method": "Iff.rfl for each old and new proposition, with identical binders",
+    "source": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/ContractEquivalence.lean",
+    "source_sha256": "ddd6f279fbb4aa79831910cf3e0bb59b8b6dd1e2aa5f02d4537caa7b00ac9bc4",
+    "executed_source": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/ContractEquivalenceFull.lean",
+    "executed_source_sha256": "b289f614a8786837f9f89bed1da19039de6b543d548fea4444d20673daf26a9c",
+    "included_project_source_sha256": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf",
+    "log": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/contract-equivalence.log",
+    "exit_code": 0
+  },
+  "lean_lsp": {
+    "requests_responses": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/lsp.jsonl",
+    "diagnosed_source_sha256": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf",
+    "shutdown": {
+      "chunk_id": "a62f29",
+      "wall_time_seconds": 0.368156333,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    }
+  },
+  "independent_review_report": "REVIEW.md",
+  "delivery_files_sha256": {
+    "Char2Theta/Section2/CanonicalRoots.lean": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf",
+    "README.md": "dc9e8b0778e336f83e6d87b44b84e0abc51f282d1d89f13b4bf4e3919ca66b48",
+    "harness/tasks.json": "98155c1fcdaafbf08acd8581aa2e48896ed01ce2d44cacce79c373cc1a6cb3d9",
+    "harness/tasks/integral-root-descent.json": "8348190965d68f964bccc65375216a60c24ea38412922122ddf90094cc273bae",
+    "docs/tasks/integral-root-descent/PLAN.md": "26be5f8545b71b41690568d9ae9053e178051e12a677310033c32ede5d9f21fa",
+    "docs/tasks/integral-root-descent/STATUS.md": "8b948875d4ae5ad297b0e35d8638dd11a0ddb6e490e443c440babe26a948490b"
+  },
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "git_head": "288ff63f6711a7eff0ad44c3617587c31714f940",
+  "commit_performed": false,
+  "push_performed": false,
+  "scope_limits": [
+    "integral root generation",
+    "Proposition 2.1 irreducibility",
+    "full deep-congruence splitting",
+    "Equation (2.6)",
+    "Proposition 2.3"
+  ],
+  "historical_incomplete_run": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_integral_roots_20261105/baseline-v1",
+    "reason": "Initial build timed out at 1800 seconds; no baseline created. Module-export symbol frequency traversal was observed in process samples."
+  }
+}

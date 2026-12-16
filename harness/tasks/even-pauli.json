@@ -1,0 +1,61 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "even-pauli",
+  "description": "PDF p. 8, remark after Theorem 3.3: J² = 0 and the actual level-two operators commute for even ramification. See docs/tasks/even-pauli/PLAN.md.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.residueIdealLayer_half_sq_of_even",
+      "module": "Char2Theta.Section3.WeilCenter"
+    },
+    {
+      "name": "Char2Theta.Dyadic.pauliJ_isMulCommutative_of_even",
+      "module": "Char2Theta.Section3.WeilCenter"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticLevelTwo_tauL_image_isMulCommutative_of_even",
+      "module": "Char2Theta.Section3.WeilCenter"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/WeilCenter.lean",
+      "declaration": "residueIdealLayer_half_sq_of_even"
+    },
+    {
+      "file": "Char2Theta/Section3/WeilCenter.lean",
+      "declaration": "pauliJ_isMulCommutative_of_even"
+    },
+    {
+      "file": "Char2Theta/Section3/WeilCenter.lean",
+      "declaration": "metaplecticLevelTwo_tauL_image_isMulCommutative_of_even"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/even-pauli.json",
+    "docs/tasks/even-pauli/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "weil-center",
+  "description": "Theorem 3.3, PDF p. 8: center of the full Weil operator image. See docs/tasks/weil-center/PLAN.md.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.latticeScalar_commute",
+      "module": "Char2Theta.Section3.WeilCenter"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_scalar_modTwo",
+      "module": "Char2Theta.Section3.WeilCenter"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilImage_central_isScalar",
+      "module": "Char2Theta.Section3.WeilCenter"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilImage_center",
+      "module": "Char2Theta.Section3.WeilCenter"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/WeilCenter.lean",
+      "declaration": "latticeScalar_commute"
+    },
+    {
+      "file": "Char2Theta/Section3/WeilCenter.lean",
+      "declaration": "tauL_scalar_modTwo"
+    },
+    {
+      "file": "Char2Theta/Section3/WeilCenter.lean",
+      "declaration": "latticeWeilImage_central_isScalar"
+    },
+    {
+      "file": "Char2Theta/Section3/WeilCenter.lean",
+      "declaration": "latticeWeilImage_center"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/weil-center.json",
+    "docs/tasks/weil-center/PLAN.md"
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "congruence-image",
+  "description": "Theorem 3.2: congruence image and parity of central scalars.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.heisenberg_scaled_mul",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenberg_scaled_inv",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenbergScaled_map_symplectic",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residueIdealLayer_half_mem_iff",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.congruenceUniformizerPower_sq_mem",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.congruenceUniformizerPower_square_odd",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.congruenceCentralIdeal_phase_pow",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_congruence_phase_square_ne_one",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.congruenceCentralIdeal_phase_surjective",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeUnit_ext",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeScalar_apply",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliX_finite",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliZ_finite",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliX_add",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliZ_add",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliX_zero",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliZ_zero",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenbergLattice_unit_factor",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliX_mem_pauliJ",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliZ_mem_pauliJ",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.mem_pauliJ_iff",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeScalar_mem_pauliJ_iff",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.pauliJ_eq_closure",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.mem_metaplecticReductionTwo_ker",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilLevelTwoOperators_eq",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_heisenberg_conjugate",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilImage_le_pauliJ_normalizer",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_longRoot_two_unit",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeLongRoot_two_unit",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralLongRoot_matrix",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralLongRoot_two_mem",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralNegativeLongRoot_two_mem",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliX_mem_levelTwo",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliZ_mem_levelTwo",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_longRoot_conjugate_X",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwoOperators_conjugate_mem",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_epsilon_unit",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeScalar_two_mem_levelTwo",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeScalar_four_mem_levelTwo_of_odd",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.pauliJ_le_levelTwo",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.congruent_integral_lifts_modTwo",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwo_le_pauliJ",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilLevelTwoOperators_eq_pauliJ",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticLevelTwo_tauL_image",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilLevelTwo_scalar_iff",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilLevelTwo_scalar_even",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilLevelTwo_scalar_odd",
+      "module": "Char2Theta.Section3.CongruenceImage"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "heisenberg_scaled_mul"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "heisenberg_scaled_inv"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "heisenbergScaled_map_symplectic"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "residueIdealLayer_half_mem_iff"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "congruenceUniformizerPower_sq_mem"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "congruenceUniformizerPower_square_odd"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "congruenceCentralIdeal_phase_pow"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "exists_congruence_phase_square_ne_one"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "congruenceCentralIdeal_phase_surjective"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeUnit_ext"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeScalar_apply"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliX_finite"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliZ_finite"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliX_add"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliZ_add"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliX_zero"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliZ_zero"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "heisenbergLattice_unit_factor"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliX_mem_pauliJ"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliZ_mem_pauliJ"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "mem_pauliJ_iff"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeScalar_mem_pauliJ_iff"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "pauliJ_eq_closure"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "mem_metaplecticReductionTwo_ker"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeWeilLevelTwoOperators_eq"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "tauL_heisenberg_conjugate"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeWeilImage_le_pauliJ_normalizer"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "tauL_longRoot_two_unit"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "tauL_negativeLongRoot_two_unit"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "integralLongRoot_matrix"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "integralLongRoot_two_mem"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "integralNegativeLongRoot_two_mem"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliX_mem_levelTwo"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticePauliZ_mem_levelTwo"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "tauL_longRoot_conjugate_X"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "levelTwoOperators_conjugate_mem"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "tauL_epsilon_unit"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeScalar_two_mem_levelTwo"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeScalar_four_mem_levelTwo_of_odd"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "pauliJ_le_levelTwo"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "congruent_integral_lifts_modTwo"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "levelTwo_le_pauliJ"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeWeilLevelTwoOperators_eq_pauliJ"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "metaplecticLevelTwo_tauL_image"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeWeilLevelTwo_scalar_iff"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeWeilLevelTwo_scalar_even"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "declaration": "latticeWeilLevelTwo_scalar_odd"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/congruence-image.json"
+  ]
+}

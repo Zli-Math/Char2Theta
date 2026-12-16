@@ -1,0 +1,55 @@
+{
+  "public_target_check": [
+    {
+      "file": "Char2Theta/Section2/CanonicalRoots.lean",
+      "explicit_public_count": 100,
+      "missing_or_wrong_target": []
+    },
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "explicit_public_count": 26,
+      "missing_or_wrong_target": []
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "explicit_public_count": 78,
+      "missing_or_wrong_target": []
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceImage.lean",
+      "explicit_public_count": 56,
+      "missing_or_wrong_target": []
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "explicit_public_count": 128,
+      "missing_or_wrong_target": []
+    }
+  ],
+  "all_project_modules_reachable": true,
+  "project_modules": 15,
+  "raw_word_hits": {
+    "Char2Theta/Section2/CanonicalRoots.lean": [],
+    "Char2Theta/Section2/LatticeRepresentation.lean": [],
+    "Char2Theta/Section2/LevelFour.lean": [
+      "admit"
+    ],
+    "Char2Theta/Section3/CongruenceImage.lean": [],
+    "Char2Theta/Section3/Heisenberg.lean": []
+  },
+  "word_hit_review": "The only raw hit is English admit in a docstring at LevelFour.lean:214; no proof command sorry/admit, axiom declaration, or native_decide was found.",
+  "final_delivery": {
+    "root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+    "archive_root": "/Users/zheli/科研/AI4MATH/review/char2theta_global_review_20261107",
+    "scoped_target_count": 388,
+    "all_scoped_targets_in_checked_environment_with_correct_modules": true,
+    "source_sha256": {
+      "Char2Theta/Section2/CanonicalRoots.lean": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf",
+      "Char2Theta/Section2/LatticeRepresentation.lean": "7f02c3006b62c2a586aef5cd274aa5c78db591ddf0f72f17b0087715daa0e39f",
+      "Char2Theta/Section2/LevelFour.lean": "b16f29a663aa295f1631e4efde611e7ff3a7fc2fcfe181580a50d70710f75b65",
+      "Char2Theta/Section3/Heisenberg.lean": "bcea75df399e72bb593dfd7bd84686eced66dc05cda6d5b4e38dc97746dc10ac",
+      "Char2Theta/Section3/CongruenceImage.lean": "134444a1f16e99f9d60861a578e5c8d38065c61b777a75557adea33a19eb5361"
+    },
+    "integrity_task_sha256": "8d1848fc7163ab3ecb0604ce4798342280df0f800cca2566f874632e34b6763c"
+  }
+}

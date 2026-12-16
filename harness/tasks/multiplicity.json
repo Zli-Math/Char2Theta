@@ -1,0 +1,138 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "multiplicity",
+  "description": "PDF p. 9, §§3.3.1–3.3.2. Validate five frozen statement types, the constructed model, and the obstruction.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.MultiplicityHom",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.multiplicityIsotype",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.ResidueMultiplicityModel",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticResidueReduction",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwoInK",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwoMultiplicity",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwoIsotype",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.LatticeMultiplicityModel",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.unramifiedMultiplicityModel",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.unramified_residue_quotient",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.equation_3_8",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.lattice_self_multiplicity",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwo_nonscalar_in_residue_kernel",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.lattice_no_projective_descent",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.ResidueMultiplicityModel.action",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.ResidueMultiplicityModel.conjugation",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.ResidueMultiplicityModel.evaluation",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.ResidueMultiplicityModel.evaluation_tmul",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.ResidueMultiplicityModel.equivariant",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.HasTrivialSelfMultiplicity",
+      "module": "Char2Theta.Section3.Multiplicity"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/Multiplicity.lean",
+      "declaration": "unramified_residue_quotient"
+    },
+    {
+      "file": "Char2Theta/Section3/Multiplicity.lean",
+      "declaration": "equation_3_8"
+    },
+    {
+      "file": "Char2Theta/Section3/Multiplicity.lean",
+      "declaration": "lattice_self_multiplicity"
+    },
+    {
+      "file": "Char2Theta/Section3/Multiplicity.lean",
+      "declaration": "levelTwo_nonscalar_in_residue_kernel"
+    },
+    {
+      "file": "Char2Theta/Section3/Multiplicity.lean",
+      "declaration": "lattice_no_projective_descent"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/multiplicity-statements.json",
+    "docs/tasks/multiplicity/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md",
+    "harness/tasks/multiplicity.json"
+  ]
+}

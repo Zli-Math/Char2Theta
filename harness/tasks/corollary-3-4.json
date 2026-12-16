@@ -1,0 +1,61 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "corollary-3-4",
+  "description": "PDF p. 8, Corollary 3.4, (3.6) first line and (3.7). See docs/tasks/corollary-3-4/PLAN.md.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.symplectic_card_finite_field",
+      "module": "Char2Theta.Section3.GroupOrders"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourTau_ker_sq",
+      "module": "Char2Theta.Section3.GroupOrders"
+    },
+    {
+      "name": "Char2Theta.Dyadic.corollary_3_4_kernel",
+      "module": "Char2Theta.Section3.GroupOrders"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/GroupOrders.lean",
+      "declaration": "symplectic_card_finite_field"
+    },
+    {
+      "file": "Char2Theta/Section3/GroupOrders.lean",
+      "declaration": "levelFourTau_ker_sq"
+    },
+    {
+      "file": "Char2Theta/Section3/GroupOrders.lean",
+      "declaration": "corollary_3_4_kernel"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/corollary-3-4.json",
+    "docs/tasks/corollary-3-4/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "ramified-quadratic-coefficients",
+  "description": "68-page monograph, §7.2 and Eq. (8.1), p. 23: integers, quotient coordinates, scaled trace and conductor for the ramified quadratic field.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.integral_basis",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.varpi_uniformizer",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.local_parameters",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.scaled_trace",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.trace_dual_integers",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.mod_two_coordinates",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.mod_four_coordinates",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.psi_conductor",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedQuadratic.binary_second_coordinate",
+      "module": "Char2Theta.Section4.RamifiedQuadraticCoefficients"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "integral_basis"
+    },
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "varpi_uniformizer"
+    },
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "local_parameters"
+    },
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "scaled_trace"
+    },
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "trace_dual_integers"
+    },
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "mod_two_coordinates"
+    },
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "mod_four_coordinates"
+    },
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "psi_conductor"
+    },
+    {
+      "file": "Char2Theta/Section4/RamifiedQuadraticCoefficients.lean",
+      "declaration": "binary_second_coordinate"
+    }
+  ],
+  "protected_files": [
+    ".agents/skills/char2theta-proof/SKILL.md",
+    ".codex/config.toml",
+    "AGENTS.md",
+    "Audit.lean",
+    "README.md",
+    "docs/Char2Theta.pdf",
+    "docs/Char2Theta_monograph_68p.pdf",
+    "docs/tasks/congruence-order/PLAN.md",
+    "docs/tasks/corollary-3-4/PLAN.md",
+    "docs/tasks/even-pauli/PLAN.md",
+    "docs/tasks/finite-images/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md",
+    "docs/tasks/global-review/PLAN.md",
+    "docs/tasks/global-review/STATUS.md",
+    "docs/tasks/multiplicity/PLAN.md",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "docs/tasks/q2-gates/PLAN.md",
+    "docs/tasks/q2-kernel/PLAN.md",
+    "docs/tasks/q2-normalizer/PLAN.md",
+    "docs/tasks/q2-weyl/PLAN.md",
+    "docs/tasks/ramified-quadratic-coefficients/PLAN.md",
+    "docs/tasks/relative-orders/PLAN.md",
+    "docs/tasks/restriction/PLAN.md",
+    "docs/tasks/unramified-clifford-labels/PLAN.md",
+    "docs/tasks/unramified-symplectic-strict/PLAN.md",
+    "docs/tasks/weil-center/PLAN.md",
+    "harness/Inspect.lean",
+    "harness/README.md",
+    "harness/SourceContracts.lean",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "harness/tasks.json",
+    "harness/tasks/cocycle.json",
+    "harness/tasks/congruence-image.json",
+    "harness/tasks/congruence-order.json",
+    "harness/tasks/corollary-3-4.json",
+    "harness/tasks/even-pauli.json",
+    "harness/tasks/finite-images.json",
+    "harness/tasks/fixed-vectors.json",
+    "harness/tasks/global-review.json",
+    "harness/tasks/multiplicity-statements.json",
+    "harness/tasks/multiplicity.json",
+    "harness/tasks/q2-clifford.json",
+    "harness/tasks/q2-gates.json",
+    "harness/tasks/q2-kernel.json",
+    "harness/tasks/q2-normalizer.json",
+    "harness/tasks/q2-weyl.json",
+    "harness/tasks/ramified-quadratic-coefficients.json",
+    "harness/tasks/relative-orders.json",
+    "harness/tasks/restriction.json",
+    "harness/tasks/unramified-clifford-labels.json",
+    "harness/tasks/unramified-symplectic-strict.json",
+    "harness/tasks/weil-center.json",
+    "harness/vendor/lean4-skills.lock.json",
+    "lake-manifest.json",
+    "lakefile.toml",
+    "lean-toolchain",
+    "scripts/check.sh",
+    "scripts/codex-proof.py",
+    "scripts/harness.py",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "tests/test_harness.py"
+  ]
+}

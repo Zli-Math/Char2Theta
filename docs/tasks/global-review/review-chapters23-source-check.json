@@ -1,0 +1,132 @@
+{
+  "candidate_sha256": {
+    "Char2Theta/Section2/CanonicalRoots.lean": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf",
+    "Char2Theta/Section2/LatticeRepresentation.lean": "7f02c3006b62c2a586aef5cd274aa5c78db591ddf0f72f17b0087715daa0e39f",
+    "Char2Theta/Section2/LevelFour.lean": "b16f29a663aa295f1631e4efde611e7ff3a7fc2fcfe181580a50d70710f75b65",
+    "Char2Theta/Section3/Heisenberg.lean": "bcea75df399e72bb593dfd7bd84686eced66dc05cda6d5b4e38dc97746dc10ac",
+    "Char2Theta/Section3/CongruenceImage.lean": "134444a1f16e99f9d60861a578e5c8d38065c61b777a75557adea33a19eb5361",
+    "Char2Theta.lean": "0fdb7a6d7c87adf6c417b6108ce98c859e300acc562e244470bd275381fa7b73",
+    "README.md": "d8b41b437998b0d9321b9e19451bccf8fbb1c61a22fc7f19fc26a9af0358a5f7",
+    "docs/tasks/global-review/COVERAGE.md": "54c3c0f846a1a2c5580e79e5508e9fc43343a72380e82dbd6c608fd5d7f44f1b",
+    "harness/tasks.json": "84e4688436d08e28fab778a71dba2aad94624cbbf843601f16feeb2e4b3a0ad6",
+    "harness/tasks/cocycle.json": "860ae02dd49b6a353b2630993abab41fdcbee75d3395138f588e7598753a0976",
+    "harness/tasks/fixed-vectors.json": "9443f5b077f79b80fb04928a8510093b40913d4e26698f55a172d0de30987c8c",
+    "harness/tasks/global-review.json": "8d1848fc7163ab3ecb0604ce4798342280df0f800cca2566f874632e34b6763c",
+    "docs/Char2Theta.pdf": "72b87df00a4f1026d83162ae55318ec7918fc45fd164556b5bdcb7086c8cfddc"
+  },
+  "source_comparison": {
+    "Char2Theta/Section2/CanonicalRoots.lean": {
+      "original_parts": [
+        "Char2Theta/Section2/CanonicalRoots.lean"
+      ],
+      "equal_excluding_comments_imports_and_repeated_options": true,
+      "token_count": 8971
+    },
+    "Char2Theta/Section2/LatticeRepresentation.lean": {
+      "original_parts": [
+        "Char2Theta/Section2/LatticeRepresentation.lean"
+      ],
+      "equal_excluding_comments_imports_and_repeated_options": true,
+      "token_count": 8773
+    },
+    "Char2Theta/Section2/LevelFour.lean": {
+      "original_parts": [
+        "Char2Theta/Section2/LevelFour.lean",
+        "Char2Theta/Section2/FixedVectors.lean",
+        "Char2Theta/Section2/Cocycle.lean"
+      ],
+      "equal_excluding_comments_imports_and_repeated_options": true,
+      "token_count": 10725
+    },
+    "Char2Theta/Section3/Heisenberg.lean": {
+      "original_parts": [
+        "Char2Theta/Section3/Heisenberg.lean"
+      ],
+      "equal_excluding_comments_imports_and_repeated_options": true,
+      "token_count": 10328
+    },
+    "Char2Theta/Section3/CongruenceImage.lean": {
+      "original_parts": [
+        "Char2Theta/Section3/CongruenceImage.lean"
+      ],
+      "equal_excluding_comments_imports_and_repeated_options": true,
+      "token_count": 7580
+    }
+  },
+  "cocycle_task_change_is_only_path_migration": true,
+  "fixed-vectors_task_change_is_only_path_migration": true,
+  "task_targets": {
+    "scoped_count": 388,
+    "duplicate_names": 0,
+    "removed_module_references": [],
+    "all_module_paths_exist": true,
+    "editable_proofs": []
+  },
+  "protected_unchanged": {
+    "Audit.lean": true,
+    "harness/Inspect.lean": true,
+    "scripts/harness.py": true,
+    "scripts/check.sh": true,
+    "lake-manifest.json": true,
+    "lakefile.toml": true,
+    "lean-toolchain": true
+  },
+  "original_sha256": {
+    "Char2Theta/Section2/CanonicalRoots.lean": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf",
+    "Char2Theta/Section2/Cocycle.lean": "0dbfe3dfbb367d03c669a208a84624a81a6f0f5169b229b106016aefe38a3ef6",
+    "Char2Theta/Section2/FixedVectors.lean": "9c3f79ccdd9c411a68e7bd0e59350cbcc1041934860036df7bd94428477a7433",
+    "Char2Theta/Section2/LatticeRepresentation.lean": "7f02c3006b62c2a586aef5cd274aa5c78db591ddf0f72f17b0087715daa0e39f",
+    "Char2Theta/Section2/LevelFour.lean": "c47cf8c033f0bf5b814690400b0dafa814b438c4b51b392e3c9393d7eae0156f",
+    "Char2Theta/Section3/CongruenceImage.lean": "134444a1f16e99f9d60861a578e5c8d38065c61b777a75557adea33a19eb5361",
+    "Char2Theta/Section3/Heisenberg.lean": "9c1237118ccd10d9336df1584bd9534035ce87d6ef06119197b6c64c2b977f8b"
+  },
+  "previous_candidate_sha256_v1": {
+    "Char2Theta/Section2/CanonicalRoots.lean": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf",
+    "Char2Theta/Section2/LatticeRepresentation.lean": "7f02c3006b62c2a586aef5cd274aa5c78db591ddf0f72f17b0087715daa0e39f",
+    "Char2Theta/Section2/LevelFour.lean": "b16f29a663aa295f1631e4efde611e7ff3a7fc2fcfe181580a50d70710f75b65",
+    "Char2Theta/Section3/Heisenberg.lean": "bcea75df399e72bb593dfd7bd84686eced66dc05cda6d5b4e38dc97746dc10ac",
+    "Char2Theta/Section3/CongruenceImage.lean": "134444a1f16e99f9d60861a578e5c8d38065c61b777a75557adea33a19eb5361",
+    "Char2Theta.lean": "0fdb7a6d7c87adf6c417b6108ce98c859e300acc562e244470bd275381fa7b73",
+    "README.md": "d8b41b437998b0d9321b9e19451bccf8fbb1c61a22fc7f19fc26a9af0358a5f7",
+    "docs/tasks/global-review/COVERAGE.md": "0160b2dbce23d9c7ca9de40f331ac7619e2b1d0ba03dbe97321e7479e20d0517",
+    "harness/tasks.json": "2f29e3bdce332bc3f8efa85391e27bef26717f2e0fc68357b252cee1165e52fd",
+    "harness/tasks/cocycle.json": "860ae02dd49b6a353b2630993abab41fdcbee75d3395138f588e7598753a0976",
+    "harness/tasks/fixed-vectors.json": "9443f5b077f79b80fb04928a8510093b40913d4e26698f55a172d0de30987c8c",
+    "harness/tasks/global-review.json": "8d1848fc7163ab3ecb0604ce4798342280df0f800cca2566f874632e34b6763c",
+    "docs/Char2Theta.pdf": "72b87df00a4f1026d83162ae55318ec7918fc45fd164556b5bdcb7086c8cfddc"
+  },
+  "revision_v2": {
+    "changed_files": [
+      "docs/tasks/global-review/COVERAGE.md",
+      "harness/tasks.json"
+    ],
+    "coverage_optional_P3_2": "addressed: both unnumbered assertions explicitly recorded as not separately packaged",
+    "optional_P3_1": "deferred to preserve existing proofs",
+    "mechanical_acceptance": "pending baseline-03 and delivered-root evidence; verified task metadata is not treated as evidence"
+  },
+  "delivered_sha256": {
+    "Char2Theta/Section2/CanonicalRoots.lean": "31f9b07b5af9c2d14171855a1faaeb66c43215eede8a301a345be512426a37cf",
+    "Char2Theta/Section2/LatticeRepresentation.lean": "7f02c3006b62c2a586aef5cd274aa5c78db591ddf0f72f17b0087715daa0e39f",
+    "Char2Theta/Section2/LevelFour.lean": "b16f29a663aa295f1631e4efde611e7ff3a7fc2fcfe181580a50d70710f75b65",
+    "Char2Theta/Section3/Heisenberg.lean": "bcea75df399e72bb593dfd7bd84686eced66dc05cda6d5b4e38dc97746dc10ac",
+    "Char2Theta/Section3/CongruenceImage.lean": "134444a1f16e99f9d60861a578e5c8d38065c61b777a75557adea33a19eb5361",
+    "Char2Theta.lean": "0fdb7a6d7c87adf6c417b6108ce98c859e300acc562e244470bd275381fa7b73",
+    "README.md": "d8b41b437998b0d9321b9e19451bccf8fbb1c61a22fc7f19fc26a9af0358a5f7",
+    "docs/tasks/global-review/COVERAGE.md": "54c3c0f846a1a2c5580e79e5508e9fc43343a72380e82dbd6c608fd5d7f44f1b",
+    "harness/tasks.json": "84e4688436d08e28fab778a71dba2aad94624cbbf843601f16feeb2e4b3a0ad6",
+    "harness/tasks/cocycle.json": "860ae02dd49b6a353b2630993abab41fdcbee75d3395138f588e7598753a0976",
+    "harness/tasks/fixed-vectors.json": "9443f5b077f79b80fb04928a8510093b40913d4e26698f55a172d0de30987c8c",
+    "harness/tasks/global-review.json": "8d1848fc7163ab3ecb0604ce4798342280df0f800cca2566f874632e34b6763c",
+    "docs/Char2Theta.pdf": "72b87df00a4f1026d83162ae55318ec7918fc45fd164556b5bdcb7086c8cfddc"
+  },
+  "revision_v3": {
+    "delivered_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+    "archive_root": "/Users/zheli/科研/AI4MATH/review/char2theta_global_review_20261107",
+    "version": "final delivery v3",
+    "coverage_hash": "54c3c0f846a1a2c5580e79e5508e9fc43343a72380e82dbd6c608fd5d7f44f1b",
+    "coverage_module_correction": "derivedIntertwinerProjection_surjective is in DyadicWeil.lean:2968; exact sign kernel remains in DyadicMetaplectic",
+    "mechanical_acceptance": "VERIFIED; checked actual file hashes and archived logs, details in review-chapters23-delivery-check.json",
+    "P3_1": "optional deferred",
+    "P3_2": "addressed"
+  }
+}

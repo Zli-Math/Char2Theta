@@ -1,0 +1,395 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "pauli-coordinates",
+  "description": "Pauli coordinates and formula (3.2), actual Weil covariance and image reduction, and the squaring adjoint of Lemma 3.1.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.binaryCharacterValue_spec",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.binaryCharacterValue_add",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.binaryLatticePairing_nondegenerate",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.binaryLattice_finrank",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.pauliCoordinates_pairing",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralPhaseLog_spec",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralPhaseLog_two",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralPauliMap_mul",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralPauliHom_deep",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliHom_center",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliHom_centralKernel",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliToPauli_label",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliToPauli_center",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliToPauli_bijective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.finitePauliZ_mul_X",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.finitePauliFunctionEquiv_X",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.finitePauliFunctionEquiv_Z",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.standardPauli_representation_apply",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergRepresentation_finite",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauliEquiv_intertwines",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenbergDeep_map_symplectic",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergSymplectic_center",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.heisenbergCentralKernel_map_symplectic",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticAction_modTwo",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliSymplectic_label",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_fullPauli_covariance",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_fullPauli_conjugate",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilImage_le_pauliNormalizer",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_kernel_modTwo",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilReduction_spec",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilReduction_surjective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeWeilReduction_exact",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.binaryCharacter_annihilator",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.binaryResiduePairing_nondegenerate",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residueSquareAdjoint_spec",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residueSquareAdjoint_mem_range",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residueIdealLayer_uniformizer",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residueIdealLayer_mk_mem",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.mul_uniformizer_pow_eq_zero_iff",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residueIdealLayer_annihilator",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residueSquare_eq_zero_iff",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residueSquareAdjoint_range",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeLongRoot_two_finite",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeLongRoot_two_finite",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_negativeLongRoot_two_finite_pos",
+      "module": "Char2Theta.Section3.Heisenberg"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "binaryCharacterValue_spec"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "binaryCharacterValue_add"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "binaryLatticePairing_nondegenerate"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "binaryLattice_finrank"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "pauliCoordinates_pairing"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "integralPhaseLog_spec"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "integralPhaseLog_two"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "integralPauliMap_mul"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "integralPauliHom_deep"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticePauliHom_center"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticePauliHom_centralKernel"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliToPauli_label"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliToPauli_center"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliToPauli_bijective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "finitePauliZ_mul_X"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "finitePauliFunctionEquiv_X"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "finitePauliFunctionEquiv_Z"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "standardPauli_representation_apply"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergRepresentation_finite"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticePauliEquiv_intertwines"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenbergDeep_map_symplectic"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergSymplectic_center"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "heisenbergCentralKernel_map_symplectic"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "symplecticAction_modTwo"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliSymplectic_label"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "tauL_fullPauli_covariance"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "tauL_fullPauli_conjugate"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeWeilImage_le_pauliNormalizer"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "tauL_kernel_modTwo"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeWeilReduction_spec"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeWeilReduction_surjective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeWeilReduction_exact"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "binaryCharacter_annihilator"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "binaryResiduePairing_nondegenerate"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "residueSquareAdjoint_spec"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "residueSquareAdjoint_mem_range"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "residueIdealLayer_uniformizer"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "residueIdealLayer_mk_mem"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "mul_uniformizer_pow_eq_zero_iff"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "residueIdealLayer_annihilator"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "residueSquare_eq_zero_iff"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "residueSquareAdjoint_range"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeLongRoot_two_finite"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "tauL_negativeLongRoot_two_finite"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "tauL_negativeLongRoot_two_finite_pos"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/pauli-coordinates.json"
+  ]
+}

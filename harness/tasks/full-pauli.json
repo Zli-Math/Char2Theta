@@ -1,0 +1,147 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "full-pauli",
+  "description": "The actual full Pauli quotient, its exact center and order, and its faithful original lattice action.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.fullPauliCenter_character",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergCenter_mem_centralKernel",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliCenter_injective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliLabel_surjective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauli_exact",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliCenter_central",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenberg_commutator_detects_label",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauli_center_eq",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.card_fullPauli",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergRepresentation_center_eq_one",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticeHeisenbergRepresentation_ker",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliRepresentation_injective",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliRepresentation_mk",
+      "module": "Char2Theta.Section3.Heisenberg"
+    },
+    {
+      "name": "Char2Theta.Dyadic.fullPauliRepresentation_center",
+      "module": "Char2Theta.Section3.Heisenberg"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliCenter_character"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergCenter_mem_centralKernel"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliCenter_injective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliLabel_surjective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauli_exact"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliCenter_central"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenberg_commutator_detects_label"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauli_center_eq"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "card_fullPauli"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergRepresentation_center_eq_one"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "latticeHeisenbergRepresentation_ker"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliRepresentation_injective"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliRepresentation_mk"
+    },
+    {
+      "file": "Char2Theta/Section3/Heisenberg.lean",
+      "declaration": "fullPauliRepresentation_center"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/full-pauli.json"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "fixed-vectors",
+  "description": "Propositions 2.3 and 2.4 on the original local and finite representations.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.integralLongRoot_mem_levelFourSharp",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.longRoot_fixed_integral_support",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.lattice_mem_of_integral_fourier_support",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourSharp_fixed_iff",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.residue_character_frobenius_adjoint",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.exists_anticommuting_root_parameters",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralLongRoot_projection_matrices",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.negativeLongRoot_lattice_translation",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFour_exists_sign_commutator",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFour_kernel_le_commutator",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFour_extension_nonsplit",
+      "module": "Char2Theta.Section2.LevelFour"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "integralLongRoot_mem_levelFourSharp"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "longRoot_fixed_integral_support"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "lattice_mem_of_integral_fourier_support"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourSharp_fixed_iff"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "residue_character_frobenius_adjoint"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "exists_anticommuting_root_parameters"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "integralLongRoot_projection_matrices"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "negativeLongRoot_lattice_translation"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFour_exists_sign_commutator"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFour_kernel_le_commutator"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFour_extension_nonsplit"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/fixed-vectors.json"
+  ]
+}

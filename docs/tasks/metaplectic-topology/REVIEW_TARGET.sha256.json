@@ -1,0 +1,9 @@
+{
+  "Char2Theta.lean": "0599475884d04b802090da05794069f81d7cfe8c8cdc068be6eae4fdfd378505",
+  "Char2Theta/Section1/DyadicTopology.lean": "8160f2097ad148ea02ff5ebc1f787a237de2d076d91ab87d57fe8f33bf6a9797",
+  "README.md": "cea03b926d88361ffe0c14968cf2f67200a4fb2cd48072b1aac37a379025ad04",
+  "harness/tasks.json": "eb64c012ac2974d8855f4250989df6ce47cd3192ea12451cd8292203b777dc36",
+  "harness/tasks/metaplectic-topology.json": "5522a81957aa0ab9cdae88e0907cd70e4c3866b699245d9dbb0e44318b26124d",
+  "docs/tasks/metaplectic-topology/PLAN.md": "5d0263ff3e4de689b93bdfd750ca9114dabcfe406c373b9556277e2a4eb32009",
+  "docs/tasks/metaplectic-topology/STATUS.md": "35cf3d0d689cacc097d836ca708b4167422f799b94acb2a6c9b76da8a967ae33"
+}

@@ -1,0 +1,23 @@
+{
+  "Char2Theta/Section1/Clifford.lean": "b29f084ae8638c65c6d265ed5a1a43b6a74d5642cbad5ee6be6719c91a6728d6",
+  "Char2Theta/Section1/DyadicArithmetic.lean": "0ca92d787beafabdc5f6c83b2316374e15ca359fdc9386e79b1adee9415781ba",
+  "Char2Theta/Section1/DyadicCharacter.lean": "230771fdded49f581a9973d6c089441c8d73da056b91212f51b8f172f9812f29",
+  "Char2Theta/Section1/DyadicFourier.lean": "d4504458e7d55f53546fca43f74dd1ba58e35aa97f41dfe6b0c511de833ec93f",
+  "Char2Theta/Section1/DyadicLatticeModel.lean": "90acc4d293c300a3258a64d4d367881b0ba9e31ff9fa4e26de436bdac8e0aff9",
+  "Char2Theta/Section1/DyadicMetaplectic.lean": "2ef587b64a3e2bd07f5d4a390ab7cc3221b28a98d64520cf8fd89eadad146581",
+  "Char2Theta/Section1/DyadicPfister.lean": "1bb90562650a7d6ff92397712003334246fcfada27aad261c58598f2500db196",
+  "Char2Theta/Section1/DyadicTopology.lean": "142df8194979d92222279a37b9956ee36215789d7268be0c98dd9b4538e87935",
+  "Char2Theta/Section1/DyadicWeil.lean": "4b971ec3101c4633fafced531566f5bffdef8bfa0275c6b89ad0304f0bd666a1",
+  "Char2Theta/Section1/FiniteBasics.lean": "4796e11bda7db9bda85974cb5e4cbaee5323ab6b88ed22ccab26c7af68fd2db4",
+  "Char2Theta.lean": "2ad05fd1a14af21354c95f23a00cf8b61fe086d5d043d5a9e3d8c280848a46f8",
+  "Audit.lean": "a5b23dbd2e19aba66953d744c0d2cc43a5511f9bce83e7bc94b6545d6185cf31",
+  "README.md": "b992eb9aee8661c72209ee5aee51c16e86028f45ef17a0d5ba04a224b685c97c",
+  "harness/tasks.json": "72c17689401e021bbc46c49c915ca40a4c293eed70f75cf0cbe1536df0fc48fd",
+  "harness/tasks/chapter1-interfaces.json": "6682c49818c436ddede1712c67e247185eeb93ed0d80d1989a918f67398cb1c1",
+  "docs/tasks/chapter1-interfaces/PLAN.md": "adfb73126e55452401337ff2fe705b3ca8fbb8af9c522a126a607196af66a1bf",
+  "docs/tasks/chapter1-interfaces/STATUS.md": "c3a168d0b1b499f7f181e592c00798081f8ebd8bf614f02bfe2f8cd59cf4c1fe",
+  "docs/tasks/chapter1-interfaces/COVERAGE.md": "76e22dd465116b00bd8ae7f799784c5424477ef1f60a786f65a40b67cc6fedc7",
+  "lean-toolchain": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e",
+  "lakefile.toml": "0f4423951dfe5a3a6b044508e8958b953c061a1a9e26e54914dced0d5f880341",
+  "lake-manifest.json": "b2463f1eb88a58669c907eead78567c2a98bbc14f97cf8d8bab48289e3eae2fb"
+}

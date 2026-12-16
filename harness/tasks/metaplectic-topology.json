@@ -1,0 +1,234 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "metaplectic-topology",
+  "description": "Topology of the original actual derived group, its twofold covering projection, and smoothness of the original Schwartz representation.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.continuous_representationTopology_iff",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.representationTopology_isTopologicalGroup",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.representationTopology_t2Space",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_isTopologicalGroup",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticBigCell_decomposition",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticBigCell_coordinates",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticBigCell_isOpenEmbedding",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticBigCell_coordinates_continuous",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.isSquare_mem_nhds_one",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.schwartzPullback_family_isLocallyConstant",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.quadraticPhase_family_isLocallyConstant",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.linearChange_family_isLocallyConstant",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.rankOneWeilSquareHom_isLocallyConstant",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwiner_mem_derived_iff_squareCharacter_eq_one",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSquareCharacter_bruhat",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerSchwartz_linearChange",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBruhatWord_isLocallyConstant",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.localIntertwinerBruhatWord_squareCharacter_isLocallyConstant",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerTopology_group",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwiner_local_section",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerProjection_isOpenMap",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerProjection_isCoveringMap",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerProjection_fiber_card",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerSchwartz_smooth",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.derivedIntertwinerSchwartz_genuine",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "continuous_representationTopology_iff"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "representationTopology_isTopologicalGroup"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "representationTopology_t2Space"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "symplectic_isTopologicalGroup"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "symplecticBigCell_decomposition"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "symplecticBigCell_coordinates"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "symplecticBigCell_isOpenEmbedding"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "symplecticBigCell_coordinates_continuous"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "isSquare_mem_nhds_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "schwartzPullback_family_isLocallyConstant"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "quadraticPhase_family_isLocallyConstant"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "linearChange_family_isLocallyConstant"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "rankOneWeilSquareHom_isLocallyConstant"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "localIntertwiner_mem_derived_iff_squareCharacter_eq_one"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "localIntertwinerSquareCharacter_bruhat"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "localIntertwinerSchwartz_linearChange"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "localIntertwinerBruhatWord_isLocallyConstant"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "localIntertwinerBruhatWord_squareCharacter_isLocallyConstant"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "derivedIntertwinerTopology_group"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "derivedIntertwiner_local_section"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "derivedIntertwinerProjection_isOpenMap"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "derivedIntertwinerProjection_isCoveringMap"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "derivedIntertwinerProjection_fiber_card"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "derivedIntertwinerSchwartz_smooth"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "derivedIntertwinerSchwartz_genuine"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/metaplectic-topology.json",
+    "docs/tasks/metaplectic-topology/PLAN.md"
+  ]
+}

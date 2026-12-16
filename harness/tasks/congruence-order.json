@@ -1,0 +1,68 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "congruence-order",
+  "description": "定理 3.2 的群阶。冻结实际像、标量与标签参数，仅开放四个计数证明体。",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.residueIdealLayer_card",
+      "module": "Char2Theta.Section3.CongruenceOrder"
+    },
+    {
+      "name": "Char2Theta.Dyadic.latticePauli_normalForm_injective",
+      "module": "Char2Theta.Section3.CongruenceOrder"
+    },
+    {
+      "name": "Char2Theta.Dyadic.pauliJ_card",
+      "module": "Char2Theta.Section3.CongruenceOrder"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticLevelTwo_tauL_image_card",
+      "module": "Char2Theta.Section3.CongruenceOrder"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/CongruenceOrder.lean",
+      "declaration": "residueIdealLayer_card"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceOrder.lean",
+      "declaration": "latticePauli_normalForm_injective"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceOrder.lean",
+      "declaration": "pauliJ_card"
+    },
+    {
+      "file": "Char2Theta/Section3/CongruenceOrder.lean",
+      "declaration": "metaplecticLevelTwo_tauL_image_card"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/congruence-order.json",
+    "docs/tasks/congruence-order/PLAN.md"
+  ]
+}

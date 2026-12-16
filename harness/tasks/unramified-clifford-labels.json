@@ -1,0 +1,140 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "unramified-clifford-labels",
+  "description": "68-page monograph, §7.2 p. 23: the Weil label diagram, residue-linearity and proper Clifford subgroup inclusions.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.Unramified.cliffordEmbedding_spec",
+      "module": "Char2Theta.Section4.UnramifiedCliffordLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.projectiveSymplectic_cliffordEmbedding",
+      "module": "Char2Theta.Section4.UnramifiedCliffordLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.cliffordEmbedding_label_range",
+      "module": "Char2Theta.Section4.UnramifiedCliffordLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.mem_residue_label_range_iff",
+      "module": "Char2Theta.Section4.UnramifiedCliffordLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.exists_clifford_lift_outside_weil",
+      "module": "Char2Theta.Section4.UnramifiedCliffordLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.cliffordEmbedding_ranges_lt_top",
+      "module": "Char2Theta.Section4.UnramifiedCliffordLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.weilMatrix_mem_q2_range",
+      "module": "Char2Theta.Section4.UnramifiedCliffordLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Unramified.cliffordEmbedding_range_lt_q2",
+      "module": "Char2Theta.Section4.UnramifiedCliffordLabels"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section4/UnramifiedCliffordLabels.lean",
+      "declaration": "cliffordEmbedding_spec"
+    },
+    {
+      "file": "Char2Theta/Section4/UnramifiedCliffordLabels.lean",
+      "declaration": "projectiveSymplectic_cliffordEmbedding"
+    },
+    {
+      "file": "Char2Theta/Section4/UnramifiedCliffordLabels.lean",
+      "declaration": "cliffordEmbedding_label_range"
+    },
+    {
+      "file": "Char2Theta/Section4/UnramifiedCliffordLabels.lean",
+      "declaration": "mem_residue_label_range_iff"
+    },
+    {
+      "file": "Char2Theta/Section4/UnramifiedCliffordLabels.lean",
+      "declaration": "exists_clifford_lift_outside_weil"
+    },
+    {
+      "file": "Char2Theta/Section4/UnramifiedCliffordLabels.lean",
+      "declaration": "cliffordEmbedding_ranges_lt_top"
+    },
+    {
+      "file": "Char2Theta/Section4/UnramifiedCliffordLabels.lean",
+      "declaration": "weilMatrix_mem_q2_range"
+    },
+    {
+      "file": "Char2Theta/Section4/UnramifiedCliffordLabels.lean",
+      "declaration": "cliffordEmbedding_range_lt_q2"
+    }
+  ],
+  "protected_files": [
+    ".agents/skills/char2theta-proof/SKILL.md",
+    ".codex/config.toml",
+    "AGENTS.md",
+    "Audit.lean",
+    "README.md",
+    "docs/Char2Theta.pdf",
+    "docs/Char2Theta_monograph_68p.pdf",
+    "docs/tasks/congruence-order/PLAN.md",
+    "docs/tasks/corollary-3-4/PLAN.md",
+    "docs/tasks/even-pauli/PLAN.md",
+    "docs/tasks/finite-images/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md",
+    "docs/tasks/global-review/PLAN.md",
+    "docs/tasks/global-review/STATUS.md",
+    "docs/tasks/multiplicity/PLAN.md",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "docs/tasks/q2-gates/PLAN.md",
+    "docs/tasks/q2-kernel/PLAN.md",
+    "docs/tasks/q2-normalizer/PLAN.md",
+    "docs/tasks/q2-weyl/PLAN.md",
+    "docs/tasks/relative-orders/PLAN.md",
+    "docs/tasks/restriction/PLAN.md",
+    "docs/tasks/unramified-clifford-labels/PLAN.md",
+    "docs/tasks/unramified-symplectic-strict/PLAN.md",
+    "docs/tasks/weil-center/PLAN.md",
+    "harness/Inspect.lean",
+    "harness/README.md",
+    "harness/SourceContracts.lean",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "harness/tasks.json",
+    "harness/tasks/cocycle.json",
+    "harness/tasks/congruence-image.json",
+    "harness/tasks/congruence-order.json",
+    "harness/tasks/corollary-3-4.json",
+    "harness/tasks/even-pauli.json",
+    "harness/tasks/finite-images.json",
+    "harness/tasks/fixed-vectors.json",
+    "harness/tasks/global-review.json",
+    "harness/tasks/multiplicity-statements.json",
+    "harness/tasks/multiplicity.json",
+    "harness/tasks/q2-clifford.json",
+    "harness/tasks/q2-gates.json",
+    "harness/tasks/q2-kernel.json",
+    "harness/tasks/q2-normalizer.json",
+    "harness/tasks/q2-weyl.json",
+    "harness/tasks/relative-orders.json",
+    "harness/tasks/restriction.json",
+    "harness/tasks/unramified-clifford-labels.json",
+    "harness/tasks/unramified-symplectic-strict.json",
+    "harness/tasks/weil-center.json",
+    "harness/vendor/lean4-skills.lock.json",
+    "lake-manifest.json",
+    "lakefile.toml",
+    "lean-toolchain",
+    "scripts/check.sh",
+    "scripts/codex-proof.py",
+    "scripts/harness.py",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "tests/test_harness.py"
+  ]
+}

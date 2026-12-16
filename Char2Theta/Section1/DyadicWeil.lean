@@ -6,11 +6,7 @@ import Mathlib.MeasureTheory.Function.Holder
 import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
 import Mathlib.Topology.MetricSpace.Ultra.Pi
 import Mathlib.LinearAlgebra.QuadraticForm.Radical
-import Mathlib.GroupTheory.Commutator.Basic
-import Mathlib.LinearAlgebra.Matrix.Transvection
 import Mathlib.LinearAlgebra.Matrix.Permutation
-import Mathlib.GroupTheory.Subgroup.Centralizer
-import Mathlib.GroupTheory.QuotientGroup.Basic
 import Mathlib.Topology.MetricSpace.Contracting
 
 /-!
@@ -38,20 +34,22 @@ import Mathlib.Topology.MetricSpace.Contracting
 根词的 Gaussian 标量。通过对称剪切生成完整辛群，进一步证明导出群投影满射；
 并精确刻画 Schrödinger 核、证明具体酉作用忠实，将投影核实现为酉中心化子中的子群。
 通过紧支撑 Schrödinger 积分及秩一算子分解，证明完整 L² 中心化子的标量性，
-将环境投影核识别为标量单位圆，并证明实际导出核中心性。核恰有两个元素的定理仍待完成。
+将环境投影核识别为标量单位圆，并证明实际导出核中心性。精确二符号核在
+`DyadicMetaplectic` 中证明，覆盖拓扑及原文接口在 `DyadicTopology` 中建立。
 
 秩一归一化指数另取 `γ(ax²)/γ(x²)`。一般 L² 元素由连续延拓定义，Gaussian
 通过紧域积分定义；未声称相应全空间积分逐点绝对收敛。末尾证明 Weil 指数的
 共轭与换元恒等式、平方类不变性、自对偶 Haar 的坐标乘积公式、对角乘法性及双曲平面
 指数为一。另给出二元型的显式换元关系，将秩一平方指数的乘法性准确归约为
-四维 Pfister 型的指数平方为一；该算术结论、实际交织群上的平方特征、规范提升的
-识别及完整 metaplectic 表示仍待完成。最后用压缩映射证明小参数二次方程有根，
+四维 Pfister 型的指数平方为一。该算术结论见 `DyadicPfister`，平方特征见
+`DyadicMetaplectic`，规范根提升见 `Section2.CanonicalRoots`。
+最后用压缩映射证明小参数二次方程有根，
 并据此建立各向异性二次型的极化估计和非阿基米德不等式，作为局部算术的准备。
 另将任意实际酉交织算子的作用限制到整个 Schwartz–Bruhat 空间，验证表示律、
 忠实性、标量作用、Schrödinger 协变及根算子公式。该表示定义在实际交织群及其
 导出子群上；另通过 Heisenberg 固定向量刻画证明整个整数辛群原像保持 `S_L`，
-构造环境交织群及实际导出子群的格表示。将这些表示识别为原文的 `ωψ` 与 `τ_L`
-仍需二重覆盖的核定理。
+构造环境交织群及实际导出子群的格表示。`DyadicTopology` 将这些同一作用命名为
+原文的 `ωψ` 与 `τ_L`。
 -/
 
 set_option autoImplicit false
@@ -1461,8 +1459,8 @@ end Char2Theta.Dyadic
 The central cocycle is the notes' pairing, without a factor one half. The existing
 Fourier, linear-change and quadratic-phase operators intertwine the resulting
 Schrödinger representation on both test functions and the full Hilbert space.
-These are concrete Heisenberg automorphisms and intertwiners; they do not yet
-construct the metaplectic double cover or its lattice representation.
+These concrete intertwiners are used below to construct the actual derived group
+and lattice action; `DyadicMetaplectic` proves its exact covering kernel.
 -/
 
 namespace Char2Theta.Dyadic
@@ -2317,10 +2315,10 @@ end Char2Theta.Dyadic
 ## Intertwining pairs and root words toward the metaplectic cover
 
 Pairs consist of an actual symplectic matrix and a unitary Schrödinger intertwiner.
-Their derived subgroup is the candidate in the derived-group construction of the
-metaplectic group. No assertion here identifies its kernel with `{±1}` or proves
-surjectivity onto the whole symplectic group. Upper and lower quadratic lifts are
-constructed inside this derived subgroup, and the standard Weyl root word has its
+Their derived subgroup is the concrete group used for the metaplectic cover.
+Surjectivity is proved below; `DyadicMetaplectic` identifies its kernel with `{±1}`.
+Upper and lower quadratic lifts are constructed inside this derived subgroup, and the
+standard Weyl root word has its
 Gaussian scalar determined without choosing a square root or discarding a phase.
 -/
 
@@ -2336,7 +2334,7 @@ local notation "U" => unitary (LocalL2 F n →L[ℂ] LocalL2 F n)
 local notation "ρ" => localSchrodingerL2Unitary F n ψ hψ
 local notation "α" => heisenbergSymplecticAction F n
 
-/-- Concrete covariant pairs; the scalar kernel has not yet been reduced to two elements. -/
+/-- Concrete covariant pairs, with the full unit circle as projection kernel. -/
 def localIntertwinerGroup : Subgroup (K F n × U) where
   carrier := {a | ∀ h, a.2 * ρ h = ρ (α a.1 h) * a.2}
   one_mem' := by intro h; simp
@@ -2489,11 +2487,11 @@ theorem localIntertwinerScalar_central (c : unitary ℂ) (a : LocalIntertwiner F
       (a.val.2 : LocalL2 F n →L[ℂ] LocalL2 F n) ((c : ℂ) • u)
     exact (map_smul _ _ _).symm
 
-/-- The concrete derived subgroup, pending the twofold-kernel and surjectivity theorems. -/
+/-- The actual derived subgroup; surjectivity is proved below, its kernel in `DyadicMetaplectic`. -/
 abbrev localIntertwinerDerived : Subgroup (LocalIntertwiner F n ψ hψ) :=
   commutator (LocalIntertwiner F n ψ hψ)
 
-/-- The candidate covering projection, obtained by restriction to the derived subgroup. -/
+/-- The covering projection, obtained by restriction to the actual derived subgroup. -/
 def derivedIntertwinerProjection : localIntertwinerDerived F n ψ hψ →* K F n :=
   (localIntertwinerProjection F n ψ hψ).comp (localIntertwinerDerived F n ψ hψ).subtype
 
@@ -3194,7 +3192,7 @@ theorem derivedIntertwinerKernelOperator_injective :
   apply localIntertwinerOperator_injective F ψ hψ n
   exact congrArg Subtype.val h
 
-/-- Exact remaining kernel problem: intersect the commutant with the derived operator image. -/
+/-- The derived kernel is the intersection of the commutant with the derived operator image. -/
 theorem derivedIntertwinerKernelOperator_range :
     (derivedIntertwinerKernelOperator F ψ hψ n).range =
       (derivedIntertwinerOperator F n ψ hψ).range.subgroupOf
@@ -3584,7 +3582,7 @@ theorem derivedIntertwinerKernel_scalar (a : localIntertwinerDerived F n ψ hψ)
   obtain ⟨c, hc⟩ := hm
   exact ⟨c, hc.symm⟩
 
-/-- The actual derived kernel is central; its cardinality requires a further theorem. -/
+/-- The actual derived kernel is central; its cardinality is proved in `DyadicMetaplectic`. -/
 theorem derivedIntertwinerKernel_central (a : localIntertwinerDerived F n ψ hψ)
     (ha : derivedIntertwinerProjection F n ψ hψ a = 1)
     (b : localIntertwinerDerived F n ψ hψ) : Commute a b := by
@@ -4240,7 +4238,7 @@ theorem localWeilIndex_pfister_mul_defect (a b : Fˣ) :
 
 /-- For each pair of coefficients, multiplicativity of `h` is equivalent to the
 square-one formula for the associated four-dimensional Pfister Weil index.
-This reduction does not assert either of these still-needed arithmetic conclusions. -/
+The arithmetic conclusions themselves are proved in `DyadicPfister`. -/
 theorem rankOneWeilSquare_mul_iff_pfister_sq (a b : Fˣ) :
     rankOneWeilSquare F ψ hψ (a * b) =
         rankOneWeilSquare F ψ hψ a * rankOneWeilSquare F ψ hψ b ↔
@@ -4387,8 +4385,8 @@ end Char2Theta.Dyadic
 Symmetric shears generate the full symplectic group. Their operators and Fourier preserve
 Schwartz–Bruhat functions; every other intertwiner with the same projection differs by a
 unit-modulus scalar. This gives an unconditional action of the actual intertwining group,
-and hence of its derived subgroup, on the original test-function space. Identifying the
-derived group with the twofold metaplectic cover remains a separate kernel theorem.
+and hence of its derived subgroup, on the original test-function space.
+`DyadicMetaplectic` proves the exact covering kernel of this same derived group.
 -/
 
 namespace Char2Theta.Dyadic
@@ -4745,7 +4743,7 @@ def integralDerivedIntertwinerInclusion : integralDerivedIntertwinerGroup F n ψ
   map_mul' _ _ := rfl
 
 /-- The lattice representation restricted to the actual derived group over `Sp(L)`.
-Identifying this group with the notes' `K̃` still requires the twofold-kernel theorem. -/
+`DyadicTopology` names this same group `metaplecticK` and its action `tauL`. -/
 def integralDerivedIntertwinerLatticeRepresentation :
     Representation ℂ (integralDerivedIntertwinerGroup F n ψ hψ) (LocalLatticeSpace F n) :=
   (integralIntertwinerLatticeRepresentation F n ψ hψ).comp

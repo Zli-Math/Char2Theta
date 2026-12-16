@@ -1,6 +1,4 @@
 import Char2Theta.Section1.DyadicPfister
-import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
-import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # 实际交织群的平方特征与二符号核（§1.3）

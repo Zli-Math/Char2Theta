@@ -1,0 +1,95 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "q2-weyl",
+  "description": "PDF pp. 9–10, §4.1.1. Actual canonical rank-one Weyl word, precise Hadamard phase and the odd-unit Weyl and torus formulas.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.Q2.weyl_rank_one_word",
+      "module": "Char2Theta.Section4.Q2Weyl"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.qubit_long_root",
+      "module": "Char2Theta.Section4.Q2Weyl"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.qubit_fourier",
+      "module": "Char2Theta.Section4.Q2Weyl"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.weyl_rank_one_product",
+      "module": "Char2Theta.Section4.Q2Weyl"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.hadamard_phase_calculation",
+      "module": "Char2Theta.Section4.Q2Weyl"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.equation_4_2",
+      "module": "Char2Theta.Section4.Q2Weyl"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.odd_unit_weyl_torus",
+      "module": "Char2Theta.Section4.Q2Weyl"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section4/Q2Weyl.lean",
+      "declaration": "weyl_rank_one_word"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Weyl.lean",
+      "declaration": "qubit_long_root"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Weyl.lean",
+      "declaration": "qubit_fourier"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Weyl.lean",
+      "declaration": "weyl_rank_one_product"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Weyl.lean",
+      "declaration": "hadamard_phase_calculation"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Weyl.lean",
+      "declaration": "equation_4_2"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Weyl.lean",
+      "declaration": "odd_unit_weyl_torus"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "harness/tasks/q2-clifford.json",
+    "docs/tasks/q2-normalizer/PLAN.md",
+    "harness/tasks/q2-normalizer.json",
+    "harness/README.md",
+    "docs/tasks/q2-weyl/PLAN.md",
+    "harness/tasks/q2-weyl.json"
+  ]
+}

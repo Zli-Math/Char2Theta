@@ -1,0 +1,148 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "ramified-eigenspace-labels",
+  "description": "68-page monograph, §6.3, pp. 21–22. Central displacement characters, quotient labels, and the internal decomposition of the original lattice space in Theorem 6.5.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.RamifiedLabels.mutual_annihilators",
+      "module": "Char2Theta.Section3.RamifiedEigenspaceLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedLabels.layer_displacement",
+      "module": "Char2Theta.Section3.RamifiedEigenspaceLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedLabels.labelChar_of_lift",
+      "module": "Char2Theta.Section3.RamifiedEigenspaceLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedLabels.label_count",
+      "module": "Char2Theta.Section3.RamifiedEigenspaceLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedLabels.labelChar_bijective",
+      "module": "Char2Theta.Section3.RamifiedEigenspaceLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedLabels.weight_finrank",
+      "module": "Char2Theta.Section3.RamifiedEigenspaceLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedLabels.weight_ne_bot",
+      "module": "Char2Theta.Section3.RamifiedEigenspaceLabels"
+    },
+    {
+      "name": "Char2Theta.Dyadic.RamifiedLabels.weights_internal",
+      "module": "Char2Theta.Section3.RamifiedEigenspaceLabels"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/RamifiedEigenspaceLabels.lean",
+      "declaration": "mutual_annihilators"
+    },
+    {
+      "file": "Char2Theta/Section3/RamifiedEigenspaceLabels.lean",
+      "declaration": "layer_displacement"
+    },
+    {
+      "file": "Char2Theta/Section3/RamifiedEigenspaceLabels.lean",
+      "declaration": "labelChar_of_lift"
+    },
+    {
+      "file": "Char2Theta/Section3/RamifiedEigenspaceLabels.lean",
+      "declaration": "label_count"
+    },
+    {
+      "file": "Char2Theta/Section3/RamifiedEigenspaceLabels.lean",
+      "declaration": "labelChar_bijective"
+    },
+    {
+      "file": "Char2Theta/Section3/RamifiedEigenspaceLabels.lean",
+      "declaration": "weight_finrank"
+    },
+    {
+      "file": "Char2Theta/Section3/RamifiedEigenspaceLabels.lean",
+      "declaration": "weight_ne_bot"
+    },
+    {
+      "file": "Char2Theta/Section3/RamifiedEigenspaceLabels.lean",
+      "declaration": "weights_internal"
+    }
+  ],
+  "protected_files": [
+    ".agents/skills/char2theta-proof/SKILL.md",
+    ".codex/config.toml",
+    "AGENTS.md",
+    "Audit.lean",
+    "README.md",
+    "docs/Char2Theta.pdf",
+    "docs/Char2Theta_monograph_68p.pdf",
+    "docs/tasks/congruence-order/PLAN.md",
+    "docs/tasks/corollary-3-4/PLAN.md",
+    "docs/tasks/even-pauli/PLAN.md",
+    "docs/tasks/finite-images/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md",
+    "docs/tasks/global-review/PLAN.md",
+    "docs/tasks/global-review/STATUS.md",
+    "docs/tasks/multiplicity/PLAN.md",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "docs/tasks/q2-gates/PLAN.md",
+    "docs/tasks/q2-kernel/PLAN.md",
+    "docs/tasks/q2-normalizer/PLAN.md",
+    "docs/tasks/q2-weyl/PLAN.md",
+    "docs/tasks/quadratic-field-image-table/PLAN.md",
+    "docs/tasks/ramified-eigenspace-labels/PLAN.md",
+    "docs/tasks/ramified-quadratic-coefficients/PLAN.md",
+    "docs/tasks/ramified-quadratic-operators/PLAN.md",
+    "docs/tasks/relative-orders/PLAN.md",
+    "docs/tasks/restriction/PLAN.md",
+    "docs/tasks/unramified-clifford-labels/PLAN.md",
+    "docs/tasks/unramified-symplectic-strict/PLAN.md",
+    "docs/tasks/weil-center/PLAN.md",
+    "harness/Inspect.lean",
+    "harness/README.md",
+    "harness/SourceContracts.lean",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "harness/tasks.json",
+    "harness/tasks/cocycle.json",
+    "harness/tasks/congruence-image.json",
+    "harness/tasks/congruence-order.json",
+    "harness/tasks/corollary-3-4.json",
+    "harness/tasks/even-pauli.json",
+    "harness/tasks/finite-images.json",
+    "harness/tasks/fixed-vectors.json",
+    "harness/tasks/global-review.json",
+    "harness/tasks/multiplicity-statements.json",
+    "harness/tasks/multiplicity.json",
+    "harness/tasks/q2-clifford.json",
+    "harness/tasks/q2-gates.json",
+    "harness/tasks/q2-kernel.json",
+    "harness/tasks/q2-normalizer.json",
+    "harness/tasks/q2-weyl.json",
+    "harness/tasks/quadratic-field-image-table.json",
+    "harness/tasks/ramified-eigenspace-labels.json",
+    "harness/tasks/ramified-quadratic-coefficients.json",
+    "harness/tasks/ramified-quadratic-operators.json",
+    "harness/tasks/relative-orders.json",
+    "harness/tasks/restriction.json",
+    "harness/tasks/unramified-clifford-labels.json",
+    "harness/tasks/unramified-symplectic-strict.json",
+    "harness/tasks/weil-center.json",
+    "harness/vendor/lean4-skills.lock.json",
+    "lake-manifest.json",
+    "lakefile.toml",
+    "lean-toolchain",
+    "scripts/check.sh",
+    "scripts/codex-proof.py",
+    "scripts/harness.py",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "tests/test_harness.py"
+  ]
+}

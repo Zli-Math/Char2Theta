@@ -1,0 +1,153 @@
+{
+  "schema": "char2theta-verification/v1",
+  "task": "fixed-vectors",
+  "date": "2026-11-07",
+  "project_root": "/Users/zheli/科研/AI4MATH/Char2Theta",
+  "status": "VERIFIED",
+  "target_count": 11,
+  "imported_project_modules": 15,
+  "full_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/trusted-delivery",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/trusted-delivery/runs/20261107-003730-a60b35a5/result.json",
+    "result_sha256": "17afaa8962060e56ce8dd1a3860931b715b1697879adde1559bbddeb1ebb5064",
+    "stage_results": [
+      {
+        "stage": "inspect-imports",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/trusted-delivery/Inspect.lean",
+          "imports",
+          "Char2Theta.lean",
+          "Char2Theta/Section1/Clifford.lean",
+          "Char2Theta/Section1/DyadicArithmetic.lean",
+          "Char2Theta/Section1/DyadicCharacter.lean",
+          "Char2Theta/Section1/DyadicFourier.lean",
+          "Char2Theta/Section1/DyadicLatticeModel.lean",
+          "Char2Theta/Section1/DyadicMetaplectic.lean",
+          "Char2Theta/Section1/DyadicPfister.lean",
+          "Char2Theta/Section1/DyadicTopology.lean",
+          "Char2Theta/Section1/DyadicWeil.lean",
+          "Char2Theta/Section1/FiniteBasics.lean",
+          "Char2Theta/Section2/CanonicalRoots.lean",
+          "Char2Theta/Section2/FixedVectors.lean",
+          "Char2Theta/Section2/LatticeRepresentation.lean",
+          "Char2Theta/Section2/LevelFour.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "build",
+        "command": [
+          "lake",
+          "build"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "inspect-environment",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--run",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/trusted-delivery/Inspect.lean",
+          "environment",
+          "Char2Theta",
+          "Char2Theta",
+          "Char2Theta.Dyadic.integralLongRoot_mem_levelFourSharp",
+          "Char2Theta.Dyadic.longRoot_fixed_integral_support",
+          "Char2Theta.Dyadic.lattice_mem_of_integral_fourier_support",
+          "Char2Theta.Dyadic.levelFourSharp_fixed_iff",
+          "Char2Theta.Dyadic.residue_character_frobenius_adjoint",
+          "Char2Theta.Dyadic.exists_anticommuting_root_parameters",
+          "Char2Theta.Dyadic.integralLongRoot_projection_matrices",
+          "Char2Theta.Dyadic.negativeLongRoot_lattice_translation",
+          "Char2Theta.Dyadic.levelFour_exists_sign_commutator",
+          "Char2Theta.Dyadic.levelFour_kernel_le_commutator",
+          "Char2Theta.Dyadic.levelFour_extension_nonsplit"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      },
+      {
+        "stage": "audit",
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/trusted-delivery/Audit.lean"
+        ],
+        "exit_code": 0,
+        "timed_out": false
+      }
+    ]
+  },
+  "proof_contract_check": {
+    "state": "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/baseline-4",
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/baseline-4/runs/20261107-002943-2ab54099/result.json",
+    "result_sha256": "7c3fcb3773a797e48f6547cd8e7ddc1c6e4a292abc4fe0dd6e721e50a464ab51"
+  },
+  "target_types_identical": true,
+  "trusted_programs_identical": true,
+  "proof_bodies_unchanged_after_verified_baseline": true,
+  "proposition_2_3_milestone": {
+    "target_count": 4,
+    "all_types_retained": true,
+    "result": "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/baseline-1/runs/20261107-000658-9acb3c32/result.json"
+  },
+  "previous_project_targets": {
+    "target_count": 26,
+    "changed": [],
+    "previous_baseline": "/Users/zheli/科研/AI4MATH/review/char2theta_level_four_20261106/trusted-delivery/baseline.json"
+  },
+  "audit": {
+    "declaration_count": 2279,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/trusted-delivery/runs/20261107-003730-a60b35a5/03-audit.log",
+    "audit_file_unchanged": true
+  },
+  "lean_lsp": {
+    "requests_responses": "/Users/zheli/科研/AI4MATH/review/char2theta_fixed_vectors_20261107/lsp.jsonl",
+    "final_diagnostics": "complete, no errors or warnings",
+    "source_sha256": "9c3f79ccdd9c411a68e7bd0e59350cbcc1041934860036df7bd94428477a7433",
+    "shutdown": {
+      "exit_code": 0,
+      "termination": "normal STOP request"
+    }
+  },
+  "delivery_files_sha256": {
+    "Char2Theta.lean": "b624810e1d24cbe307bf82bd8e592932c50e20a3b00707ad398281777b7d37ea",
+    "README.md": "6906fa7fdf0f699b3be0ffaeb87e40dcf3e59de19726506c5d4b96e485610c05",
+    "harness/tasks.json": "a77ad3e9e9342d99599d589d283f1628f11e05f7d7a1409b4e6f77206de21d2c",
+    "Char2Theta/Section2/FixedVectors.lean": "9c3f79ccdd9c411a68e7bd0e59350cbcc1041934860036df7bd94428477a7433",
+    "harness/tasks/fixed-vectors.json": "ba4945448728d768d4ff9827e9787b6df5829c6d74c99740a0052e2e892cc257",
+    "docs/tasks/fixed-vectors/PLAN.md": "84fc4e9d9449781990b466626636b652f410d534ea0d8bf70610f5cd661aded0",
+    "docs/tasks/fixed-vectors/STATUS.md": "b9d5443d1add2e9f303e81e3c81662c130e9316682d00cddedc5d06125e46e83",
+    "docs/tasks/fixed-vectors/FORMALIZATION.md": "781ff74a931b07bb6b4d961e0c5ecebaa08413a269701a40d146dab330411e72",
+    "docs/Lean_Formal_Math_Companion.lean": "fee0ed53e88bd6d9eb29050eebea02630521f0903362af9031ffc7178c1b12a0"
+  },
+  "toolchain": "leanprover/lean4:v4.32.0",
+  "mathlib_commit": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "independent_review_report": "REVIEW.md",
+  "teaching_document_move": {
+    "source": "Char2Theta/Section1/Lean_Formal_Math_Companion.lean",
+    "destination": "docs/Lean_Formal_Math_Companion.lean",
+    "bytes_identical": true,
+    "user_authorized": true
+  },
+  "scope_limits": [
+    "The subsequent group-cohomology class and cocycle interfaces have not been separately formalized."
+  ],
+  "git_head": "288ff63f6711a7eff0ad44c3617587c31714f940",
+  "commit_performed": false,
+  "push_performed": false
+}

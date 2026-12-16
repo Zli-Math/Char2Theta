@@ -606,13 +606,6 @@ theorem scaled_localFourierOperator_lattice_eq (γ : ℂˣ) (f : LocalLatticeSpa
       finiteFourier F ψ hψ n (latticeEquivFinite F n f)) y
   simp [latticeExtensionFun, Pi.smul_apply, smul_eq_mul, mul_assoc]
 
-/-- The Fourier case of the earlier generator interface is now discharged by an
-actual integral operator, with no assumed restriction formula. -/
-theorem localFourierOperator_generatorFormula :
-    LatticeGeneratorFormula F n ψ hψ
-      (localFourierOperator F n ψ hψ (latticeFourierHaar F n)) :=
-  .fourier (latticeFourierUnit F n) (localFourierOperator_lattice_eq F n ψ hψ)
-
 /-- The initial Haar normalization gives the integer lattice mass `N`. -/
 theorem latticeCountingHaar_real_integralLattice :
     (latticeCountingHaar F n).real (integralLattice F n) = latticeLabelCard F n := by

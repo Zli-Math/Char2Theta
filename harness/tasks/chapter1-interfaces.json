@@ -1,0 +1,234 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "chapter1-interfaces",
+  "description": "Complete the actual chapter-one interfaces, compact integral preimages, smooth genuine lattice representation and K-type convention.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.proper_of_compact_kernel",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralPolarizedEmbedding_injective",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralPolarizedEmbedding_range",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralPolarizedEmbedding_pairing",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplecticSpace_finrank",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.mem_integralSymplecticSubgroup_iff",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralSymplecticMap_continuous_injective",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralSymplecticSubgroup_compact_open",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.mem_metaplecticKlevel_iff",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticKlevel_le",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticKuniformizer_eq_residue",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticProjection_isProperMap",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticK_compact_open",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplectic_locallyProfinite",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauLInclusion_injective",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_smooth",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticEpsilon_mem_K",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_genuine",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_finrank",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.isKType_iff_nonzero",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Dyadic.isKType_of_tauL_occurrence",
+      "module": "Char2Theta.Section1.DyadicTopology"
+    },
+    {
+      "name": "Char2Theta.Heisenberg₂.anisotropicPlane_orthogonal_eq_symplectic",
+      "module": "Char2Theta.Section1.Clifford"
+    },
+    {
+      "name": "Char2Theta.Heisenberg₂.anisotropicPlane_polar_nondegenerate",
+      "module": "Char2Theta.Section1.Clifford"
+    },
+    {
+      "name": "Char2Theta.Heisenberg₂.hyperbolicPlane_polar_nondegenerate",
+      "module": "Char2Theta.Section1.Clifford"
+    },
+    {
+      "name": "Char2Theta.Heisenberg₂.hyperbolicPlane_symplectic_not_orthogonal",
+      "module": "Char2Theta.Section1.Clifford"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "proper_of_compact_kernel"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "integralPolarizedEmbedding_injective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "integralPolarizedEmbedding_range"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "integralPolarizedEmbedding_pairing"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "symplecticSpace_finrank"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "mem_integralSymplecticSubgroup_iff"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "integralSymplecticMap_continuous_injective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "integralSymplecticSubgroup_compact_open"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "mem_metaplecticKlevel_iff"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "metaplecticKlevel_le"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "metaplecticKuniformizer_eq_residue"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "metaplecticProjection_isProperMap"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "metaplecticK_compact_open"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "metaplectic_locallyProfinite"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "tauLInclusion_injective"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "tauL_smooth"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "metaplecticEpsilon_mem_K"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "tauL_genuine"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "tauL_finrank"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "isKType_iff_nonzero"
+    },
+    {
+      "file": "Char2Theta/Section1/DyadicTopology.lean",
+      "declaration": "isKType_of_tauL_occurrence"
+    },
+    {
+      "file": "Char2Theta/Section1/Clifford.lean",
+      "declaration": "anisotropicPlane_orthogonal_eq_symplectic"
+    },
+    {
+      "file": "Char2Theta/Section1/Clifford.lean",
+      "declaration": "anisotropicPlane_polar_nondegenerate"
+    },
+    {
+      "file": "Char2Theta/Section1/Clifford.lean",
+      "declaration": "hyperbolicPlane_polar_nondegenerate"
+    },
+    {
+      "file": "Char2Theta/Section1/Clifford.lean",
+      "declaration": "hyperbolicPlane_symplectic_not_orthogonal"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "harness/tasks/chapter1-interfaces.json",
+    "docs/tasks/chapter1-interfaces/PLAN.md"
+  ]
+}

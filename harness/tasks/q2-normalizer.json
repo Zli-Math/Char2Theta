@@ -1,0 +1,111 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "q2-normalizer",
+  "description": "PDF p. 9, conjugation by the actual Weil image, scalar factorization of the unitary normalizer and its projective quotient. Seven ordered proof checkpoints.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.Q2.standardSpace",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.operatorMatrix",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.weilMatrix",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.ProjectiveG",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.operatorMatrix_pauli",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.card_weilImage",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.unitary_of_pauli_covariance",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.exists_clifford_inclusion",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.conjugation_equiv",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.clifford_eq_scalar_mul",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.projective_clifford_equiv",
+      "module": "Char2Theta.Section4.Q2Normalizer"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section4/Q2Normalizer.lean",
+      "declaration": "operatorMatrix_pauli"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Normalizer.lean",
+      "declaration": "card_weilImage"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Normalizer.lean",
+      "declaration": "unitary_of_pauli_covariance"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Normalizer.lean",
+      "declaration": "exists_clifford_inclusion"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Normalizer.lean",
+      "declaration": "conjugation_equiv"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Normalizer.lean",
+      "declaration": "clifford_eq_scalar_mul"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Normalizer.lean",
+      "declaration": "projective_clifford_equiv"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "docs/tasks/global-review/COVERAGE.md",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "harness/tasks/q2-clifford.json",
+    "docs/tasks/q2-normalizer/PLAN.md",
+    "harness/tasks/q2-normalizer.json"
+  ]
+}

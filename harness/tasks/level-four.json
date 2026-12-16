@@ -1,0 +1,243 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "level-four",
+  "description": "The level-four normal splitting and the finite central extension of §2.2.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.local_symplectic_mem_of_shears_levi",
+      "module": "Char2Theta.Section2.LatticeRepresentation"
+    },
+    {
+      "name": "Char2Theta.Dyadic.local_symplecticMap_surjective",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.local_ring_symplectic_shears",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.local_ring_symplectic_root_matrices",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.symplectic_pullback_pair",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticIntegralProjection_spec",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticIntegralProjection_surjective",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.congruent_integral_lifts",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.tauL_epsilon_ne_one",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticIntegralProjection_ker_cases",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFour_unique_trivial_lift",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.mem_levelFourSharp_iff",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourSharpProjection_bijective",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourSection_spec",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticIntegralProjection_continuous",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourSharpEquiv_continuous",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourReduction_surjective",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourSign_mem_derived",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralSignLift_minus",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.integralSignLift_projection",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.equation_2_6",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourCentralSign_central",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourExtension_finite",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourTau_mk",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourTau_genuine",
+      "module": "Char2Theta.Section2.LevelFour"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelFourTau_isIrreducible",
+      "module": "Char2Theta.Section2.LevelFour"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section2/LatticeRepresentation.lean",
+      "declaration": "local_symplectic_mem_of_shears_levi"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "local_symplecticMap_surjective"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "local_ring_symplectic_shears"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "local_ring_symplectic_root_matrices"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "symplectic_pullback_pair"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "metaplecticIntegralProjection_spec"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "metaplecticIntegralProjection_surjective"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "congruent_integral_lifts"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "tauL_epsilon_ne_one"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "metaplecticIntegralProjection_ker_cases"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFour_unique_trivial_lift"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "mem_levelFourSharp_iff"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourSharpProjection_bijective"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourSection_spec"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "metaplecticIntegralProjection_continuous"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourSharpEquiv_continuous"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourReduction_surjective"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourSign_mem_derived"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "integralSignLift_minus"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "integralSignLift_projection"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "equation_2_6"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourCentralSign_central"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourExtension_finite"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourTau_mk"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourTau_genuine"
+    },
+    {
+      "file": "Char2Theta/Section2/LevelFour.lean",
+      "declaration": "levelFourTau_isIrreducible"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/level-four.json"
+  ]
+}

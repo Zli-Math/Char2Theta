@@ -1,0 +1,57 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "restriction",
+  "description": "PDF pp. 8–9, Theorem 3.5 and the irreducibility criterion in §§3.3.1–3.3.2. See docs/tasks/restriction/PLAN.md.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.HasMultiplicityFreeBlocks",
+      "module": "Char2Theta.Section3.Restriction"
+    },
+    {
+      "name": "Char2Theta.Dyadic.theorem_3_5",
+      "module": "Char2Theta.Section3.Restriction"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwoTau_irreducible_iff",
+      "module": "Char2Theta.Section3.Restriction"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section3/Restriction.lean",
+      "declaration": "theorem_3_5"
+    },
+    {
+      "file": "Char2Theta/Section3/Restriction.lean",
+      "declaration": "levelTwoTau_irreducible_iff"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/restriction.json",
+    "docs/tasks/restriction/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md"
+  ]
+}

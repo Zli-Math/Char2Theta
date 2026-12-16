@@ -1,0 +1,121 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "q2-gates",
+  "description": "PDF pp. 9–10, §4.1.1. Gaussian rational entries of all four canonical gate families and different positive-rank linear groups under real Hadamard replacement.",
+  "mode": "prove",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.Q2.bit_representatives",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.wire_phase_apply",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.controlled_gates_apply",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.wire_lower_two_apply",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.wire_lower_apply",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.wire_weyl_apply",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.canonical_generator_entries",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.wire_hadamard_apply",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.real_gate_phase",
+      "module": "Char2Theta.Section4.Q2Gates"
+    },
+    {
+      "name": "Char2Theta.Dyadic.Q2.hadamard_changes_group",
+      "module": "Char2Theta.Section4.Q2Gates"
+    }
+  ],
+  "editable_proofs": [
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "bit_representatives"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "wire_phase_apply"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "controlled_gates_apply"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "wire_lower_two_apply"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "wire_lower_apply"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "wire_weyl_apply"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "canonical_generator_entries"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "wire_hadamard_apply"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "real_gate_phase"
+    },
+    {
+      "file": "Char2Theta/Section4/Q2Gates.lean",
+      "declaration": "hadamard_changes_group"
+    }
+  ],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "docs/tasks/q2-clifford/PLAN.md",
+    "harness/tasks/q2-clifford.json",
+    "docs/tasks/q2-normalizer/PLAN.md",
+    "harness/tasks/q2-normalizer.json",
+    "harness/README.md",
+    "docs/tasks/q2-weyl/PLAN.md",
+    "harness/tasks/q2-weyl.json",
+    "harness/tasks/q2-gates.json",
+    "docs/tasks/q2-gates/PLAN.md"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "char2theta-task/v1",
+  "id": "multiplicity-statements",
+  "description": "Proof-free signed-off statement types in SourceContracts.lean for §3.3; see docs/tasks/multiplicity/PLAN.md.",
+  "mode": "integrity",
+  "root_module": "Char2Theta",
+  "source_dir": "Char2Theta",
+  "root_file": "Char2Theta.lean",
+  "targets": [
+    {
+      "name": "Char2Theta.Dyadic.MultiplicityHom",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.multiplicityIsotype",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.ResidueMultiplicityModel",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.metaplecticResidueReduction",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwoInK",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwoMultiplicity",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.levelTwoIsotype",
+      "module": "Char2Theta.Section3.Multiplicity"
+    },
+    {
+      "name": "Char2Theta.Dyadic.LatticeMultiplicityModel",
+      "module": "Char2Theta.Section3.Multiplicity"
+    }
+  ],
+  "editable_proofs": [],
+  "protected_files": [
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "Audit.lean",
+    "AGENTS.md",
+    "scripts/check.sh",
+    "scripts/harness.py",
+    "harness/Inspect.lean",
+    "harness/vendor/lean4-skills.lock.json",
+    "harness/lsp/pyproject.toml",
+    "harness/lsp/uv.lock",
+    "scripts/lean-lsp.sh",
+    "scripts/lean4-tool.sh",
+    "scripts/codex-proof.py",
+    ".codex/config.toml",
+    ".agents/skills/char2theta-proof/SKILL.md",
+    "docs/Char2Theta.pdf",
+    "README.md",
+    "harness/tasks.json",
+    "harness/tasks/multiplicity-statements.json",
+    "docs/tasks/multiplicity/PLAN.md",
+    "docs/tasks/global-review/COVERAGE.md"
+  ]
+}
